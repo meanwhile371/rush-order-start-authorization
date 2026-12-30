@@ -1,0 +1,17 @@
+/cache/
+/instances/
+/numeric/checks/
+/numeric/figures/
+*.zip
+*.dll
+*.exe
+*.obj
+*.lib
+*.exp
+*.pack
+.env*
+__pycache__/
+*.py[cod]
+/.venv/
+/results-*/
+/new-*/

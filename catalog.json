@@ -1,0 +1,5462 @@
+{
+  "exact": {
+    "HE01": {
+      "family": "HE",
+      "file": "instances/HE01.txt",
+      "group": "H01",
+      "m": 6,
+      "n": 6,
+      "sha": "7f42dd02aa7f390650a3f3af642740d20e16882a1caf39a26db88c201cf633cf"
+    },
+    "HE04": {
+      "family": "HE",
+      "file": "instances/HE04.txt",
+      "group": "H04",
+      "m": 5,
+      "n": 10,
+      "sha": "4ec4669fec8fc62641c792d5dbf7ad7216ad97ee02a807d193146ab79f4a4fbf"
+    },
+    "HE05": {
+      "family": "HE",
+      "file": "instances/HE05.txt",
+      "group": "H05",
+      "m": 5,
+      "n": 10,
+      "sha": "4318f7d9e72ae33fa78d353225a01f358b0cb5247851241f602f450772188aaa"
+    },
+    "HE06": {
+      "family": "HE",
+      "file": "instances/HE06.txt",
+      "group": "H06",
+      "m": 5,
+      "n": 10,
+      "sha": "cb51406f29c3b3965f4ad8caeda2cead43cb134297cbbdb927a26f7d546a5d6b"
+    },
+    "HE07": {
+      "family": "HE",
+      "file": "instances/HE07.txt",
+      "group": "H07",
+      "m": 5,
+      "n": 10,
+      "sha": "ecf46095f30c15bf6ed3328a028d747d5e65646b7ca7e90676bcc9f45a72edb3"
+    },
+    "HE08": {
+      "family": "HE",
+      "file": "instances/HE08.txt",
+      "group": "H08",
+      "m": 5,
+      "n": 10,
+      "sha": "35dc1c042e47585ceca537c1a6bc2d19c042998f8e4cbef73a04a7c8db685add"
+    },
+    "HE53": {
+      "family": "HE",
+      "file": "instances/HE53.txt",
+      "group": "H53",
+      "m": 6,
+      "n": 10,
+      "sha": "6ea808332fe97fb1996c31038d3ba15eef0724add5dd4113e64c7f4cf99f9399"
+    },
+    "HE54": {
+      "family": "HE",
+      "file": "instances/HE54.txt",
+      "group": "H54",
+      "m": 9,
+      "n": 8,
+      "sha": "ac15bdd7497e142067822363df99d064d8bb43ba1d545e9bb682f7eb3997c873"
+    },
+    "HE55": {
+      "family": "HE",
+      "file": "instances/HE55.txt",
+      "group": "H55",
+      "m": 7,
+      "n": 7,
+      "sha": "9d0fac777c09007526f432eb92bd7ca1fce796948ec760bd2adf1ff5b92f94a8"
+    },
+    "HE56": {
+      "family": "HE",
+      "file": "instances/HE56.txt",
+      "group": "H56",
+      "m": 8,
+      "n": 8,
+      "sha": "94f4de7692736b55939099b45e6b7156949f45818a4a47d4b52ff482d765c3c8"
+    },
+    "HR01": {
+      "family": "HR",
+      "file": "instances/HR01.txt",
+      "group": "H01",
+      "m": 6,
+      "n": 6,
+      "sha": "9278d0b1734b7e72ac09e77d3f8a6bdd786dddb32969e20bc6ba09f8c0beea1a"
+    },
+    "HR04": {
+      "family": "HR",
+      "file": "instances/HR04.txt",
+      "group": "H04",
+      "m": 5,
+      "n": 10,
+      "sha": "0823a6037afbffbeceb3ea96b66869788f0d87de1dc33f85c36ed67a1dc297fe"
+    },
+    "HR05": {
+      "family": "HR",
+      "file": "instances/HR05.txt",
+      "group": "H05",
+      "m": 5,
+      "n": 10,
+      "sha": "ffd000989d086f798a991cff2ef849b548f5745eceef5b2f51eccac2219689ee"
+    },
+    "HR06": {
+      "family": "HR",
+      "file": "instances/HR06.txt",
+      "group": "H06",
+      "m": 5,
+      "n": 10,
+      "sha": "624118d53f7a2e473444e8950a706c56345edf4406cdef643a01bb444cf9849d"
+    },
+    "HR07": {
+      "family": "HR",
+      "file": "instances/HR07.txt",
+      "group": "H07",
+      "m": 5,
+      "n": 10,
+      "sha": "917ba292a6dba0c397a439aeade0e8bd10e93bd650c3a3c4324e7999698fd67b"
+    },
+    "HR08": {
+      "family": "HR",
+      "file": "instances/HR08.txt",
+      "group": "H08",
+      "m": 5,
+      "n": 10,
+      "sha": "e380f01ae3bdc3d6bef8b136ae52e4394b7009de158420399567b98eef2f1411"
+    },
+    "HR53": {
+      "family": "HR",
+      "file": "instances/HR53.txt",
+      "group": "H53",
+      "m": 6,
+      "n": 10,
+      "sha": "fd735c95110cc349bea9298aa01f2c7a74ded90bdb5de9207fa4547d1cfce013"
+    },
+    "HR54": {
+      "family": "HR",
+      "file": "instances/HR54.txt",
+      "group": "H54",
+      "m": 9,
+      "n": 8,
+      "sha": "8b1b52f17f15cbfb51f8be954d9a42b3594a0e70cd55c90ee43c2950c82d8254"
+    },
+    "HR55": {
+      "family": "HR",
+      "file": "instances/HR55.txt",
+      "group": "H55",
+      "m": 7,
+      "n": 7,
+      "sha": "aed8d9284e2cab13dacefb112043bb7604670f778996ddb5a28bb5c93a906fa0"
+    },
+    "HR56": {
+      "family": "HR",
+      "file": "instances/HR56.txt",
+      "group": "H56",
+      "m": 8,
+      "n": 8,
+      "sha": "85f331bdfbb6187a914a72555ef47d10f210abb7c648c78b410f22f0c2425a82"
+    },
+    "HV01": {
+      "family": "HV",
+      "file": "instances/HV01.txt",
+      "group": "H01",
+      "m": 6,
+      "n": 6,
+      "sha": "d687135c1d3fa4de54db8172a816b9a55bc7977a8d072fdf8fa888e0d14fe20a"
+    },
+    "HV04": {
+      "family": "HV",
+      "file": "instances/HV04.txt",
+      "group": "H04",
+      "m": 5,
+      "n": 10,
+      "sha": "e1f495ec26f0b3daaaff9bd0c469c77eebcc68ab16220590530cffa6d4be83fd"
+    },
+    "HV05": {
+      "family": "HV",
+      "file": "instances/HV05.txt",
+      "group": "H05",
+      "m": 5,
+      "n": 10,
+      "sha": "5710382b1c66b0bee36de8b87c6df72a27f0a260382c4784d3c7aca74f612e26"
+    },
+    "HV06": {
+      "family": "HV",
+      "file": "instances/HV06.txt",
+      "group": "H06",
+      "m": 5,
+      "n": 10,
+      "sha": "a16603e9e235b8f1a5ee59cda9406cd4225dd0cfddc0b44f503af32dc2392765"
+    },
+    "HV07": {
+      "family": "HV",
+      "file": "instances/HV07.txt",
+      "group": "H07",
+      "m": 5,
+      "n": 10,
+      "sha": "fe53328b142d32512ec8056e9b59d76192ae7cb9ad5f3fddf1cb7a11547c630f"
+    },
+    "HV08": {
+      "family": "HV",
+      "file": "instances/HV08.txt",
+      "group": "H08",
+      "m": 5,
+      "n": 10,
+      "sha": "93f6f34b1f6d0c5b8b2f6575e9aabda1618ced122fae11c1b81f8c4bc19252cf"
+    },
+    "HV53": {
+      "family": "HV",
+      "file": "instances/HV53.txt",
+      "group": "H53",
+      "m": 6,
+      "n": 10,
+      "sha": "5b29111f0c31df1c5a1742820327012cbb59b38323249df001dc0ab654469adc"
+    },
+    "HV54": {
+      "family": "HV",
+      "file": "instances/HV54.txt",
+      "group": "H54",
+      "m": 9,
+      "n": 8,
+      "sha": "9b953391f008457fafcf37dd8f7b202680a0e1bf2d6b23acbe346225199e5d58"
+    },
+    "HV55": {
+      "family": "HV",
+      "file": "instances/HV55.txt",
+      "group": "H55",
+      "m": 7,
+      "n": 7,
+      "sha": "341ce80d2d4c23ffbe7316a4d117f7e8fe0b3769fe47b82d0f2d3b93b20bb8e8"
+    },
+    "HV56": {
+      "family": "HV",
+      "file": "instances/HV56.txt",
+      "group": "H56",
+      "m": 8,
+      "n": 8,
+      "sha": "d5eae60acb055cd2b0f06125cdc859b6681ea528f62523874d18c1d49377977e"
+    },
+    "M01": {
+      "family": "M",
+      "file": "instances/M01.txt",
+      "group": "M01",
+      "m": 6,
+      "n": 10,
+      "sha": "b762b41259c2806f54b85e82d0500cc78d5cceaf13db99028988066f135ee538"
+    },
+    "M02": {
+      "family": "M",
+      "file": "instances/M02.txt",
+      "group": "M02",
+      "m": 6,
+      "n": 10,
+      "sha": "268dfcf14fb9ed73fdcdffbc9eabb90d5b2e4fefd1a7f80c10ff986c1211290f"
+    },
+    "W00_000": {
+      "family": "S1",
+      "file": "instances/W00_000.txt",
+      "group": "W00_000",
+      "m": 5,
+      "n": 10,
+      "sha": "c84f084930ea3c45787978ff09150169af8fe1d3f1fc02f6e3187aaf8c53884d"
+    },
+    "W00_001": {
+      "family": "S1",
+      "file": "instances/W00_001.txt",
+      "group": "W00_001",
+      "m": 5,
+      "n": 10,
+      "sha": "f1e3704d4e986e12c67e3b3c79593fa7e03ce6010bb6c2c4e4adf47340cb1444"
+    },
+    "W00_002": {
+      "family": "S1",
+      "file": "instances/W00_002.txt",
+      "group": "W00_002",
+      "m": 5,
+      "n": 10,
+      "sha": "b5a9d83e351b1261adfd9467166b5d202d787cc406dd3a845fc5410357f23c70"
+    },
+    "W00_003": {
+      "family": "S1",
+      "file": "instances/W00_003.txt",
+      "group": "W00_003",
+      "m": 5,
+      "n": 10,
+      "sha": "170162565fa09ebfc8e59c7b84b5107adc40c4a3b6c975b941aac20767177b0f"
+    },
+    "W00_004": {
+      "family": "S1",
+      "file": "instances/W00_004.txt",
+      "group": "W00_004",
+      "m": 5,
+      "n": 10,
+      "sha": "ddae757eb757aa3f2d46a7935e3cc9deb9758a57f2a6b923d84e0dd82bf7f6f5"
+    },
+    "W00_005": {
+      "family": "S1",
+      "file": "instances/W00_005.txt",
+      "group": "W00_005",
+      "m": 5,
+      "n": 10,
+      "sha": "12e38a7f74bc29a606e12102af6365f741ac91192b18fe7afaecba3c5adeaf1d"
+    },
+    "W00_006": {
+      "family": "S1",
+      "file": "instances/W00_006.txt",
+      "group": "W00_006",
+      "m": 5,
+      "n": 10,
+      "sha": "9bd44ee837d04fed59614eea4d10cf89873d4b4f4beaef07d32afbb44d9d031e"
+    },
+    "W00_007": {
+      "family": "S1",
+      "file": "instances/W00_007.txt",
+      "group": "W00_007",
+      "m": 5,
+      "n": 10,
+      "sha": "bd7e5321777fb49e248ce1e59876ddb84289b0a84827513b50fa91f193269b23"
+    },
+    "W00_008": {
+      "family": "S1",
+      "file": "instances/W00_008.txt",
+      "group": "W00_008",
+      "m": 5,
+      "n": 10,
+      "sha": "b502340c1fcbbd52dc6942335662857b3cfb30c7e325b34f04f08bebfffaaefa"
+    },
+    "W00_009": {
+      "family": "S1",
+      "file": "instances/W00_009.txt",
+      "group": "W00_009",
+      "m": 5,
+      "n": 10,
+      "sha": "3de96073b74088093dc0b0a9722e13c3eeceaf36e020760509d7662a2083bd8c"
+    },
+    "W00_010": {
+      "family": "S1",
+      "file": "instances/W00_010.txt",
+      "group": "W00_010",
+      "m": 5,
+      "n": 10,
+      "sha": "4f923592f1241af168dec4f4990841e4f2ff4a563b5b8e14404f25f340aa86bc"
+    },
+    "W00_011": {
+      "family": "S1",
+      "file": "instances/W00_011.txt",
+      "group": "W00_011",
+      "m": 5,
+      "n": 10,
+      "sha": "248f53756fca7741a92e6137f295e4f56b86bc33e1af2dc3f2fed4b7b336d5f4"
+    },
+    "W00_012": {
+      "family": "S1",
+      "file": "instances/W00_012.txt",
+      "group": "W00_012",
+      "m": 5,
+      "n": 10,
+      "sha": "329d776284393ca97c45149fa965f4d26790109dd0d9b3de3f0277fdff4991ad"
+    },
+    "W00_013": {
+      "family": "S1",
+      "file": "instances/W00_013.txt",
+      "group": "W00_013",
+      "m": 5,
+      "n": 10,
+      "sha": "3150ed0ed80e188c0ea2617c8cfe817c74f59788b7b9dd32e8ccea51cf56a112"
+    },
+    "W00_014": {
+      "family": "S1",
+      "file": "instances/W00_014.txt",
+      "group": "W00_014",
+      "m": 5,
+      "n": 10,
+      "sha": "1a25ffa10bd2a9ae0837760c10adc025f1c966e785f1f28c579ee207888cc0fd"
+    },
+    "W00_015": {
+      "family": "S1",
+      "file": "instances/W00_015.txt",
+      "group": "W00_015",
+      "m": 5,
+      "n": 10,
+      "sha": "7f141a538aaea2ae9eaa2672c93d7316fbc96971c07fb830dea22de44075515c"
+    },
+    "W00_016": {
+      "family": "S1",
+      "file": "instances/W00_016.txt",
+      "group": "W00_016",
+      "m": 5,
+      "n": 10,
+      "sha": "37f4e85ef3f75acd4556f02e92465bf3b2fc430c81b01f0b849239d1766b8a85"
+    },
+    "W00_017": {
+      "family": "S1",
+      "file": "instances/W00_017.txt",
+      "group": "W00_017",
+      "m": 5,
+      "n": 10,
+      "sha": "fa1a7255b5f21d47e8cb3fd1e59a1792b1d30b189475c826a37e5ee78b400700"
+    },
+    "W00_018": {
+      "family": "S1",
+      "file": "instances/W00_018.txt",
+      "group": "W00_018",
+      "m": 5,
+      "n": 10,
+      "sha": "dab56f90d7d0687bac23c08aa49415ae80d065ded2c4339809935aa6e29b6517"
+    },
+    "W00_019": {
+      "family": "S1",
+      "file": "instances/W00_019.txt",
+      "group": "W00_019",
+      "m": 5,
+      "n": 10,
+      "sha": "bc19198ff27ecc771c6f34c7fb81d242799bf8af7539b2961a7f97e92c64527f"
+    },
+    "W00_020": {
+      "family": "S1",
+      "file": "instances/W00_020.txt",
+      "group": "W00_020",
+      "m": 5,
+      "n": 10,
+      "sha": "7d130c2f94dbf4199096fb374f8ff17318df15cf57a127f2683807a643f92b37"
+    },
+    "W00_021": {
+      "family": "S1",
+      "file": "instances/W00_021.txt",
+      "group": "W00_021",
+      "m": 5,
+      "n": 10,
+      "sha": "3c9e20f2b16b52bb7b58f9282c30dbd8d8b33e768cd5de4fc03cea85c2ac3360"
+    },
+    "W00_022": {
+      "family": "S1",
+      "file": "instances/W00_022.txt",
+      "group": "W00_022",
+      "m": 5,
+      "n": 10,
+      "sha": "628daa0c2ca1ef54465222a4de3526ab2cc4b4069ec0a018f094b57cfbd3ce1c"
+    },
+    "W00_023": {
+      "family": "S1",
+      "file": "instances/W00_023.txt",
+      "group": "W00_023",
+      "m": 5,
+      "n": 10,
+      "sha": "87dbecdb1b43378be95f7c2d3e8bf98bb0f66653b8bc1adc1df1a6a552be2e1f"
+    },
+    "W00_024": {
+      "family": "S1",
+      "file": "instances/W00_024.txt",
+      "group": "W00_024",
+      "m": 5,
+      "n": 10,
+      "sha": "54d0fbf5bd262027a360b4efa3f1b1d5461df344fb0a8d0a2235c6f521b20ba9"
+    },
+    "W00_025": {
+      "family": "S1",
+      "file": "instances/W00_025.txt",
+      "group": "W00_025",
+      "m": 5,
+      "n": 10,
+      "sha": "08d4ecc775bae27aad3f0bfbfcb8bc90f7f3bbcbb32f2f3648d409790c02e0ad"
+    },
+    "W00_026": {
+      "family": "S1",
+      "file": "instances/W00_026.txt",
+      "group": "W00_026",
+      "m": 5,
+      "n": 10,
+      "sha": "c25e67e4b6d0c2c26fed9da076219ba2cdbcd9120798ece9115f5f2361e9236f"
+    },
+    "W00_027": {
+      "family": "S1",
+      "file": "instances/W00_027.txt",
+      "group": "W00_027",
+      "m": 5,
+      "n": 10,
+      "sha": "eee096132437011f64003a8ebea18b6aab9951ad0956e6467614ecc61f688f77"
+    },
+    "W00_028": {
+      "family": "S1",
+      "file": "instances/W00_028.txt",
+      "group": "W00_028",
+      "m": 5,
+      "n": 10,
+      "sha": "e17a4da6c89b76dcde872f1f6730acdff6ee120ecd6eda2188cd4c800283adbe"
+    },
+    "W00_029": {
+      "family": "S1",
+      "file": "instances/W00_029.txt",
+      "group": "W00_029",
+      "m": 5,
+      "n": 10,
+      "sha": "d33f110795e116f42ff3ae523b9acc515cfa529463797b9d5a8f5ce8153bc211"
+    },
+    "W00_030": {
+      "family": "S1",
+      "file": "instances/W00_030.txt",
+      "group": "W00_030",
+      "m": 5,
+      "n": 10,
+      "sha": "72d9d4e4a1cf8b6f97de8b12029e00fefbbb59caf4eb12e691d08ea05f34dfa5"
+    },
+    "W00_031": {
+      "family": "S1",
+      "file": "instances/W00_031.txt",
+      "group": "W00_031",
+      "m": 5,
+      "n": 10,
+      "sha": "fc77302e341ff3601f6f54125d4119f884d7af627a231e5cb4e054e2712e7425"
+    },
+    "W00_032": {
+      "family": "S1",
+      "file": "instances/W00_032.txt",
+      "group": "W00_032",
+      "m": 5,
+      "n": 10,
+      "sha": "4e75be9c3225ca86876c91ae991a826936dd7fc52c7594ad5032f95b65d5bb10"
+    },
+    "W00_033": {
+      "family": "S1",
+      "file": "instances/W00_033.txt",
+      "group": "W00_033",
+      "m": 5,
+      "n": 10,
+      "sha": "665657e8f8b67a3ea9e73f9b0b94640e4d3a68cfa3756a7040a6cfc80407dd30"
+    },
+    "W00_034": {
+      "family": "S1",
+      "file": "instances/W00_034.txt",
+      "group": "W00_034",
+      "m": 5,
+      "n": 10,
+      "sha": "14963550f53ac07ebd2a7f050197c5d536c6fe46076d0f08339441b80a04481f"
+    },
+    "W00_035": {
+      "family": "S1",
+      "file": "instances/W00_035.txt",
+      "group": "W00_035",
+      "m": 5,
+      "n": 10,
+      "sha": "045158d81d762ab12a9998d70eeac0c73376f0668e08fb22bd5e5e492bbc15da"
+    },
+    "W00_036": {
+      "family": "S1",
+      "file": "instances/W00_036.txt",
+      "group": "W00_036",
+      "m": 5,
+      "n": 10,
+      "sha": "7c1826180baa30ec0025bcac70414e1f8ef980aaf9f816f66e63b6a8eedcf04c"
+    },
+    "W00_037": {
+      "family": "S1",
+      "file": "instances/W00_037.txt",
+      "group": "W00_037",
+      "m": 5,
+      "n": 10,
+      "sha": "49b4f46ebb8b6d4999b25aa7f9245667335616ea7c38a31eae1647db1a3b0774"
+    },
+    "W00_038": {
+      "family": "S1",
+      "file": "instances/W00_038.txt",
+      "group": "W00_038",
+      "m": 5,
+      "n": 10,
+      "sha": "a4fbeb71ab828c942953fa1434cc5ab3ca293bbbada92416664d048cd59903c1"
+    },
+    "W00_039": {
+      "family": "S1",
+      "file": "instances/W00_039.txt",
+      "group": "W00_039",
+      "m": 5,
+      "n": 10,
+      "sha": "cf41fc7f7a73d1a73909e79ec612b34e2d3ea1592c2aac6067bc192040e6d08d"
+    },
+    "W00_040": {
+      "family": "S1",
+      "file": "instances/W00_040.txt",
+      "group": "W00_040",
+      "m": 5,
+      "n": 10,
+      "sha": "c212f3d0c39b05edf98b8af5bd53a19f7d30603f3f8b1d18c446334156e682c1"
+    },
+    "W00_041": {
+      "family": "S1",
+      "file": "instances/W00_041.txt",
+      "group": "W00_041",
+      "m": 5,
+      "n": 10,
+      "sha": "2b4f2ce5ca0c590d41f9e57c4b2b21266dfe0481ef656e108be9dfee5842b601"
+    },
+    "W00_042": {
+      "family": "S1",
+      "file": "instances/W00_042.txt",
+      "group": "W00_042",
+      "m": 5,
+      "n": 10,
+      "sha": "f555c4720eb889dab09e5da6a10548b63a779b70ef3b4a79d9d6493334e82b75"
+    },
+    "W00_043": {
+      "family": "S1",
+      "file": "instances/W00_043.txt",
+      "group": "W00_043",
+      "m": 5,
+      "n": 10,
+      "sha": "5ceab7949775544634d2c5e1c0a5f7511d4c2ff39bdff107c3f5a0ba6b8c32bb"
+    },
+    "W00_044": {
+      "family": "S1",
+      "file": "instances/W00_044.txt",
+      "group": "W00_044",
+      "m": 5,
+      "n": 10,
+      "sha": "76fa2c855882e929ae504ae710bd8c6cb607598014512066256fda95fe1fd5ce"
+    },
+    "W00_045": {
+      "family": "S1",
+      "file": "instances/W00_045.txt",
+      "group": "W00_045",
+      "m": 5,
+      "n": 10,
+      "sha": "017efd392ddc75dbc04d4ba3c69b50aa176169ef2e9516851d1f23baa5da5de2"
+    },
+    "W00_046": {
+      "family": "S1",
+      "file": "instances/W00_046.txt",
+      "group": "W00_046",
+      "m": 5,
+      "n": 10,
+      "sha": "1efa024afad3f14413354ba09fa49d6c4be242bd440253363058b818489c95d7"
+    },
+    "W00_047": {
+      "family": "S1",
+      "file": "instances/W00_047.txt",
+      "group": "W00_047",
+      "m": 5,
+      "n": 10,
+      "sha": "300b9644443865dd8ea23a4e912601503dbea0d731ea1ad88c031d0acffd826c"
+    },
+    "W00_048": {
+      "family": "S1",
+      "file": "instances/W00_048.txt",
+      "group": "W00_048",
+      "m": 5,
+      "n": 10,
+      "sha": "f795f3dd15a2dcec1716a5547c3723e2304500a0219f68ae4eccda210c5d8012"
+    },
+    "W00_049": {
+      "family": "S1",
+      "file": "instances/W00_049.txt",
+      "group": "W00_049",
+      "m": 5,
+      "n": 10,
+      "sha": "95d3ec83a40a2bc990bc664c85a8be11e012f8d76906fb1e1fec2621cfe48a94"
+    },
+    "W00_050": {
+      "family": "S1",
+      "file": "instances/W00_050.txt",
+      "group": "W00_050",
+      "m": 5,
+      "n": 10,
+      "sha": "696f55726f88252f4b8e1c4916a6a8c4f1b5833211d9d6bb409b85010bbf0127"
+    },
+    "W00_051": {
+      "family": "S1",
+      "file": "instances/W00_051.txt",
+      "group": "W00_051",
+      "m": 5,
+      "n": 10,
+      "sha": "7b958fd474b1a5cf4ccde976c46ebe257c1a978e77541d87045845c16c0a8e9f"
+    },
+    "W00_052": {
+      "family": "S1",
+      "file": "instances/W00_052.txt",
+      "group": "W00_052",
+      "m": 5,
+      "n": 10,
+      "sha": "f066fcc411c63df52d9714ecf9e1624f16922bd716d25e2b3e585706e2760091"
+    },
+    "W00_053": {
+      "family": "S1",
+      "file": "instances/W00_053.txt",
+      "group": "W00_053",
+      "m": 5,
+      "n": 10,
+      "sha": "ee58252b1f02ba4561cc2ab9b1ca9d3badd3cd5b7205f797da5840ca1c71b4fb"
+    },
+    "W00_054": {
+      "family": "S1",
+      "file": "instances/W00_054.txt",
+      "group": "W00_054",
+      "m": 5,
+      "n": 10,
+      "sha": "d35780677b1362696571bd7f7b52d1bff2a40738568c49ee511d2786a6dc0196"
+    },
+    "W00_055": {
+      "family": "S1",
+      "file": "instances/W00_055.txt",
+      "group": "W00_055",
+      "m": 5,
+      "n": 10,
+      "sha": "c6d1ca10a7b0918b0ec17d0d5207c9ee6ff4d2ee1db57b1ab0cb7e57a6a642ae"
+    },
+    "W00_056": {
+      "family": "S1",
+      "file": "instances/W00_056.txt",
+      "group": "W00_056",
+      "m": 5,
+      "n": 10,
+      "sha": "98fede49d8b8361f4661d3d1fb8926c139caa89fc5cba1a9aa6e205c95ee4508"
+    },
+    "W00_057": {
+      "family": "S1",
+      "file": "instances/W00_057.txt",
+      "group": "W00_057",
+      "m": 5,
+      "n": 10,
+      "sha": "d96098625e9c4f56783aabd7cd975214b49abe484f0dd2219fef349b32782810"
+    },
+    "W00_058": {
+      "family": "S1",
+      "file": "instances/W00_058.txt",
+      "group": "W00_058",
+      "m": 5,
+      "n": 10,
+      "sha": "f0b17bee3375ff27bc75ad20a57801666427987823c3f93988d145404d37cc0b"
+    },
+    "W00_059": {
+      "family": "S1",
+      "file": "instances/W00_059.txt",
+      "group": "W00_059",
+      "m": 5,
+      "n": 10,
+      "sha": "ca38ea07796103837482ae9d68b21428cb009d4ad838a9b7745667532aacec42"
+    },
+    "W00_060": {
+      "family": "S1",
+      "file": "instances/W00_060.txt",
+      "group": "W00_060",
+      "m": 5,
+      "n": 10,
+      "sha": "63883a33157b9d237213ed80a43fc004c5a9d43f86af9340e8c768187d77705d"
+    },
+    "W00_061": {
+      "family": "S1",
+      "file": "instances/W00_061.txt",
+      "group": "W00_061",
+      "m": 5,
+      "n": 10,
+      "sha": "fe2e28bc80a4c8b9406f8fb7dd67a8f1e9ce5906671738d4b11f6021afe9b52d"
+    },
+    "W00_062": {
+      "family": "S1",
+      "file": "instances/W00_062.txt",
+      "group": "W00_062",
+      "m": 5,
+      "n": 10,
+      "sha": "e452b173bb4e4e63aa71e49ff6078a970f5fed4d2ceed4f9630d253e81142ed1"
+    },
+    "W00_063": {
+      "family": "S1",
+      "file": "instances/W00_063.txt",
+      "group": "W00_063",
+      "m": 5,
+      "n": 10,
+      "sha": "d719f8bb62de15c07b81b89fab015f0b386907dc22f92342a41443accdefa3e1"
+    },
+    "W00_064": {
+      "family": "S1",
+      "file": "instances/W00_064.txt",
+      "group": "W00_064",
+      "m": 5,
+      "n": 10,
+      "sha": "2d55cdba1997312e76f965581d751854e184fba15e29aad6ab206937e5da0f87"
+    },
+    "W00_065": {
+      "family": "S1",
+      "file": "instances/W00_065.txt",
+      "group": "W00_065",
+      "m": 5,
+      "n": 10,
+      "sha": "d1511031a6bb7e3deb52952aa17248e540fab0c27d7f04806aeaf7eb46106081"
+    },
+    "W00_066": {
+      "family": "S1",
+      "file": "instances/W00_066.txt",
+      "group": "W00_066",
+      "m": 5,
+      "n": 10,
+      "sha": "a45d003c6e5ef6729a107db0b408c6e4a38d289948b9845140c200eea1dc936f"
+    },
+    "W00_067": {
+      "family": "S1",
+      "file": "instances/W00_067.txt",
+      "group": "W00_067",
+      "m": 5,
+      "n": 10,
+      "sha": "b8d72baa250357cd6f7a8df6b12399330b00d7c5712d67327ff87bfea888316b"
+    },
+    "W00_068": {
+      "family": "S1",
+      "file": "instances/W00_068.txt",
+      "group": "W00_068",
+      "m": 5,
+      "n": 10,
+      "sha": "190ea793b8a178bad1cca32ea5c43a660bbaee00a61064826c153ea9da21efa3"
+    },
+    "W00_069": {
+      "family": "S1",
+      "file": "instances/W00_069.txt",
+      "group": "W00_069",
+      "m": 5,
+      "n": 10,
+      "sha": "3e4bb9f70f6675c13122227cf63a199e902015991bfc64e4ecb4ccf950dee7fc"
+    },
+    "W00_070": {
+      "family": "S1",
+      "file": "instances/W00_070.txt",
+      "group": "W00_070",
+      "m": 5,
+      "n": 10,
+      "sha": "c16fb2d8d1cdf516c86064c9fbe27612a9f18425828cd6855503a404af8fb033"
+    },
+    "W00_071": {
+      "family": "S1",
+      "file": "instances/W00_071.txt",
+      "group": "W00_071",
+      "m": 5,
+      "n": 10,
+      "sha": "c966a0a435f03e5b641e79a76d8b49f4ddcc37ede3a3b1dc8c4d5e852ea0c49e"
+    },
+    "W00_072": {
+      "family": "S1",
+      "file": "instances/W00_072.txt",
+      "group": "W00_072",
+      "m": 5,
+      "n": 10,
+      "sha": "caf19d806258c58c99d9439d31eeee7f47bd213be5461b87163baa5d6ab2a677"
+    },
+    "W00_073": {
+      "family": "S1",
+      "file": "instances/W00_073.txt",
+      "group": "W00_073",
+      "m": 5,
+      "n": 10,
+      "sha": "b9bcba532bb2aebe29019a723fd2e7991333cc44d0920ff922872d5a84d78d05"
+    },
+    "W00_074": {
+      "family": "S1",
+      "file": "instances/W00_074.txt",
+      "group": "W00_074",
+      "m": 5,
+      "n": 10,
+      "sha": "253e8dde4083b97dcc86e10a4acafb6f3af0fd8e5fe34065d7149c8ec1e2fa89"
+    },
+    "W00_075": {
+      "family": "S1",
+      "file": "instances/W00_075.txt",
+      "group": "W00_075",
+      "m": 5,
+      "n": 10,
+      "sha": "7640176a1303a4bb05bd14da1f3137610667ef7b34a1c2dd209ca892599854a7"
+    },
+    "W00_076": {
+      "family": "S1",
+      "file": "instances/W00_076.txt",
+      "group": "W00_076",
+      "m": 5,
+      "n": 10,
+      "sha": "e79b128a93463b2d95d6229a8a377e5060e9731cc1742746f09fb6139bfd9c0e"
+    },
+    "W00_077": {
+      "family": "S1",
+      "file": "instances/W00_077.txt",
+      "group": "W00_077",
+      "m": 5,
+      "n": 10,
+      "sha": "f3fb2ab30e0390d53d3ee8728984dab62dd870dec5557b13e2020208c14f850e"
+    },
+    "W00_078": {
+      "family": "S1",
+      "file": "instances/W00_078.txt",
+      "group": "W00_078",
+      "m": 5,
+      "n": 10,
+      "sha": "1188f8b4fc03999648be2bd911c8f05bb36fa99d52934a046b89c2d0f65896d6"
+    },
+    "W00_079": {
+      "family": "S1",
+      "file": "instances/W00_079.txt",
+      "group": "W00_079",
+      "m": 5,
+      "n": 10,
+      "sha": "19c5b535c243531901de7ead443d6466e8bfbd6900e3dc1ac6c96830c1866653"
+    },
+    "W00_080": {
+      "family": "S1",
+      "file": "instances/W00_080.txt",
+      "group": "W00_080",
+      "m": 5,
+      "n": 10,
+      "sha": "5b6557f171969b0a61bc3d0072abe9ac234425443087919f819232e6ff6f5ce8"
+    },
+    "W00_081": {
+      "family": "S1",
+      "file": "instances/W00_081.txt",
+      "group": "W00_081",
+      "m": 5,
+      "n": 10,
+      "sha": "1b7acbeb52bd83f306e6a6f3f7f91b1e974a4a0581ccb46c190be4c4f4949748"
+    },
+    "W00_082": {
+      "family": "S1",
+      "file": "instances/W00_082.txt",
+      "group": "W00_082",
+      "m": 5,
+      "n": 10,
+      "sha": "6a9697c741973fd8b3420d8e03d72beaa2dcb12b1f6c7a564501f46687b7118f"
+    },
+    "W00_083": {
+      "family": "S1",
+      "file": "instances/W00_083.txt",
+      "group": "W00_083",
+      "m": 5,
+      "n": 10,
+      "sha": "dfed8199b571aa993f0fa267b7fc17585dbd4934e3a80938053929b765753098"
+    },
+    "W00_084": {
+      "family": "S1",
+      "file": "instances/W00_084.txt",
+      "group": "W00_084",
+      "m": 5,
+      "n": 10,
+      "sha": "e26dad8132281f9abbcc9089aed35aa3f6caaf138f93cf88145b0110233e38f1"
+    },
+    "W00_085": {
+      "family": "S1",
+      "file": "instances/W00_085.txt",
+      "group": "W00_085",
+      "m": 5,
+      "n": 10,
+      "sha": "f453e51cbe492a69a5b4dc26c30dcc9b13551ebd0667d2c034346952cd8d5a7c"
+    },
+    "W00_086": {
+      "family": "S1",
+      "file": "instances/W00_086.txt",
+      "group": "W00_086",
+      "m": 5,
+      "n": 10,
+      "sha": "96a365b7e7b42437f56436d395670473bf3f7f661fdb8a76da85791bdbcca64d"
+    },
+    "W00_087": {
+      "family": "S1",
+      "file": "instances/W00_087.txt",
+      "group": "W00_087",
+      "m": 5,
+      "n": 10,
+      "sha": "dc03245f4605b5fed3e037cf3c8e843837ffd3e31963f44c75ace413108961f2"
+    },
+    "W00_088": {
+      "family": "S1",
+      "file": "instances/W00_088.txt",
+      "group": "W00_088",
+      "m": 5,
+      "n": 10,
+      "sha": "06fe8d0b3efd07b4bc6ae53cd3e7585d870bdba9895a23e7902956f368b46ec1"
+    },
+    "W00_089": {
+      "family": "S1",
+      "file": "instances/W00_089.txt",
+      "group": "W00_089",
+      "m": 5,
+      "n": 10,
+      "sha": "ce90f7cae4470574f4ab779bd0b5f49c4218e2082499a20373b527c9b6272752"
+    },
+    "W00_090": {
+      "family": "S1",
+      "file": "instances/W00_090.txt",
+      "group": "W00_090",
+      "m": 5,
+      "n": 10,
+      "sha": "0ae1631434f90dbf440b6129a4b2fdd051409f24128b83b0bf015d9759656670"
+    },
+    "W00_091": {
+      "family": "S1",
+      "file": "instances/W00_091.txt",
+      "group": "W00_091",
+      "m": 5,
+      "n": 10,
+      "sha": "234c57ddc44d698aba744cca165afbe6811e788ed4a73d18e307ec341ed80eff"
+    },
+    "W00_092": {
+      "family": "S1",
+      "file": "instances/W00_092.txt",
+      "group": "W00_092",
+      "m": 5,
+      "n": 10,
+      "sha": "8ebfd6bd60ac219b5038459fa4f801b2ec36173434124aa3eb73ec9355cdbe02"
+    },
+    "W00_093": {
+      "family": "S1",
+      "file": "instances/W00_093.txt",
+      "group": "W00_093",
+      "m": 5,
+      "n": 10,
+      "sha": "346d45facac33d46044cceab09b6fb788fbf3b3a83cb30a6bb390b8ccaca1e26"
+    },
+    "W00_094": {
+      "family": "S1",
+      "file": "instances/W00_094.txt",
+      "group": "W00_094",
+      "m": 5,
+      "n": 10,
+      "sha": "a809e95265a014b7ab854d0f57d2ed5b9723b77024ee53b9a9fe0b86422b2463"
+    },
+    "W00_095": {
+      "family": "S1",
+      "file": "instances/W00_095.txt",
+      "group": "W00_095",
+      "m": 5,
+      "n": 10,
+      "sha": "0af9d490d07e5ca67986b8828500aa37fab12268ade06f21324b84a8eeaec3ec"
+    },
+    "W00_096": {
+      "family": "S1",
+      "file": "instances/W00_096.txt",
+      "group": "W00_096",
+      "m": 5,
+      "n": 10,
+      "sha": "17c09eab1eb0fca01e3fa42ee69225a32cdd4df1379343b9436f59a86cf76bc7"
+    },
+    "W00_097": {
+      "family": "S1",
+      "file": "instances/W00_097.txt",
+      "group": "W00_097",
+      "m": 5,
+      "n": 10,
+      "sha": "9c331912a9c76de785e32dec2d1e38878ff49878810eabfcd06ef0a35247e7b6"
+    },
+    "W00_098": {
+      "family": "S1",
+      "file": "instances/W00_098.txt",
+      "group": "W00_098",
+      "m": 5,
+      "n": 10,
+      "sha": "f9967407f631a5341aa76dc5fe20b7ba56ff008f6f6c63b2dd102d680fcf47c1"
+    },
+    "W00_099": {
+      "family": "S1",
+      "file": "instances/W00_099.txt",
+      "group": "W00_099",
+      "m": 5,
+      "n": 10,
+      "sha": "5c461e9bf56a8394999bb7938aee1e174186c179ae08077f8327d3bac7b4e7a4"
+    },
+    "W06_000": {
+      "family": "S2",
+      "file": "instances/W06_000.txt",
+      "group": "W06_000",
+      "m": 5,
+      "n": 10,
+      "sha": "f51580b2c10dbad6505c357735fd2a1e05006fa4fce776b1ece4867556fcb703"
+    },
+    "W06_001": {
+      "family": "S2",
+      "file": "instances/W06_001.txt",
+      "group": "W06_001",
+      "m": 5,
+      "n": 10,
+      "sha": "9182831b14490ed99e75e124e7406412ebcfe1d64b21269933fe1b84a8ec3beb"
+    },
+    "W06_002": {
+      "family": "S2",
+      "file": "instances/W06_002.txt",
+      "group": "W06_002",
+      "m": 5,
+      "n": 10,
+      "sha": "bd7df88a9f7a182cf8a7caf0a717db88ce969b649c822fbcd39ed42df3665a49"
+    },
+    "W06_003": {
+      "family": "S2",
+      "file": "instances/W06_003.txt",
+      "group": "W06_003",
+      "m": 5,
+      "n": 10,
+      "sha": "50240306c566859357551bfa33b43b5caa28f154a17f9c01ee81415dc194adb9"
+    },
+    "W06_004": {
+      "family": "S2",
+      "file": "instances/W06_004.txt",
+      "group": "W06_004",
+      "m": 5,
+      "n": 10,
+      "sha": "af14a7801223ed4ee1aa4d34de7e0e94fe8dc603f6a5d16350da1fb182f7a677"
+    },
+    "W06_005": {
+      "family": "S2",
+      "file": "instances/W06_005.txt",
+      "group": "W06_005",
+      "m": 5,
+      "n": 10,
+      "sha": "13684534ce503bfa381706e7dcb064d3572261d0886fa515e5b504bd079a25bb"
+    },
+    "W06_006": {
+      "family": "S2",
+      "file": "instances/W06_006.txt",
+      "group": "W06_006",
+      "m": 5,
+      "n": 10,
+      "sha": "fa3f4024a97341b9b011f782ff941aff5248f0f1d55b53a0c244ae35c02f1ecc"
+    },
+    "W06_007": {
+      "family": "S2",
+      "file": "instances/W06_007.txt",
+      "group": "W06_007",
+      "m": 5,
+      "n": 10,
+      "sha": "ff768a490a737fce8c95673986b0a85ebaf0f525e1c5dc6851bf31061aa94e70"
+    },
+    "W06_008": {
+      "family": "S2",
+      "file": "instances/W06_008.txt",
+      "group": "W06_008",
+      "m": 5,
+      "n": 10,
+      "sha": "f95b59bbb3e4e9abb7fca584d5b88cae53a5d4238cc0681d3510974c6695e37f"
+    },
+    "W06_009": {
+      "family": "S2",
+      "file": "instances/W06_009.txt",
+      "group": "W06_009",
+      "m": 5,
+      "n": 10,
+      "sha": "945956857a32d4dd2e895ad02d54dbf4abcc4da1540f6e78c83c84bf86bf4e23"
+    },
+    "W06_010": {
+      "family": "S2",
+      "file": "instances/W06_010.txt",
+      "group": "W06_010",
+      "m": 5,
+      "n": 10,
+      "sha": "41e89794397b152ea30ad642259c8e5533a976f6036a44d35bb0c1a8ba2bbfe2"
+    },
+    "W06_011": {
+      "family": "S2",
+      "file": "instances/W06_011.txt",
+      "group": "W06_011",
+      "m": 5,
+      "n": 10,
+      "sha": "1707d3e123195c829f66afd24307a74f76c7050712bfd72f3346b9e3257c055b"
+    },
+    "W06_012": {
+      "family": "S2",
+      "file": "instances/W06_012.txt",
+      "group": "W06_012",
+      "m": 5,
+      "n": 10,
+      "sha": "add390797a67c5a8e4eccba103681bce4571a9dca06a5bae51b86ce732c3f712"
+    },
+    "W06_013": {
+      "family": "S2",
+      "file": "instances/W06_013.txt",
+      "group": "W06_013",
+      "m": 5,
+      "n": 10,
+      "sha": "e66e6471496946338c23b7176ea6a672ac6d73eafedfad46c44539033e32c0c9"
+    },
+    "W06_014": {
+      "family": "S2",
+      "file": "instances/W06_014.txt",
+      "group": "W06_014",
+      "m": 5,
+      "n": 10,
+      "sha": "017356b1da4107fdb75f3cccd52028841dbfc59878fe5732dcc383c30b0cb4b1"
+    },
+    "W06_015": {
+      "family": "S2",
+      "file": "instances/W06_015.txt",
+      "group": "W06_015",
+      "m": 5,
+      "n": 10,
+      "sha": "2a55f0d5e841264482583f64615426bbd144dda7d13ce1d3182bef44c0e7685d"
+    },
+    "W06_016": {
+      "family": "S2",
+      "file": "instances/W06_016.txt",
+      "group": "W06_016",
+      "m": 5,
+      "n": 10,
+      "sha": "32bb5a290a257c704305e17b95805761f89d51d824884950d23f6d3f220e4cd6"
+    },
+    "W06_017": {
+      "family": "S2",
+      "file": "instances/W06_017.txt",
+      "group": "W06_017",
+      "m": 5,
+      "n": 10,
+      "sha": "56b26126110e513ed0d545aee5411d48c72a58574611a7485863b8b37ea7010e"
+    },
+    "W06_018": {
+      "family": "S2",
+      "file": "instances/W06_018.txt",
+      "group": "W06_018",
+      "m": 5,
+      "n": 10,
+      "sha": "af0f9ae50fe5dc7adf67b18d3f054a8002994dce99bf66996e168ff668e46f2c"
+    },
+    "W06_019": {
+      "family": "S2",
+      "file": "instances/W06_019.txt",
+      "group": "W06_019",
+      "m": 5,
+      "n": 10,
+      "sha": "2c69ed0e51512d2d611e35f53da2087dee90edc2306c967e5239cd42070c3822"
+    },
+    "W06_020": {
+      "family": "S2",
+      "file": "instances/W06_020.txt",
+      "group": "W06_020",
+      "m": 5,
+      "n": 10,
+      "sha": "229a2dbb5d4f2e4829834d9098159b7b0f5c428d74b3fe3a292ba6d8f247bd9e"
+    },
+    "W06_021": {
+      "family": "S2",
+      "file": "instances/W06_021.txt",
+      "group": "W06_021",
+      "m": 5,
+      "n": 10,
+      "sha": "1df7b43aadcaf3e2d65435d72ab40cc3291cc43730a892f4f4c9023e21e3e861"
+    },
+    "W06_022": {
+      "family": "S2",
+      "file": "instances/W06_022.txt",
+      "group": "W06_022",
+      "m": 5,
+      "n": 10,
+      "sha": "7aeb17252b89e73e897a7914b258329608819d56db189267074a659df04fd672"
+    },
+    "W06_023": {
+      "family": "S2",
+      "file": "instances/W06_023.txt",
+      "group": "W06_023",
+      "m": 5,
+      "n": 10,
+      "sha": "38005d97c9c258f889c5b6cd3ac9218cc28c09fb7d61b3836b23e74814b9e34c"
+    },
+    "W06_024": {
+      "family": "S2",
+      "file": "instances/W06_024.txt",
+      "group": "W06_024",
+      "m": 5,
+      "n": 10,
+      "sha": "f5968dc4022928d1d2c218a4bf994e2400ff145225a96c1c204493e2a9092df8"
+    },
+    "W06_025": {
+      "family": "S2",
+      "file": "instances/W06_025.txt",
+      "group": "W06_025",
+      "m": 5,
+      "n": 10,
+      "sha": "035d501a5e23c7692741289ff97fc652d9f5a560e127c5b5a877087d268a62f6"
+    },
+    "W06_026": {
+      "family": "S2",
+      "file": "instances/W06_026.txt",
+      "group": "W06_026",
+      "m": 5,
+      "n": 10,
+      "sha": "d55d7caab5ef5671ba59cb07057553757a8e278b222a3a8935c1cc57537e8081"
+    },
+    "W06_027": {
+      "family": "S2",
+      "file": "instances/W06_027.txt",
+      "group": "W06_027",
+      "m": 5,
+      "n": 10,
+      "sha": "f22c8d2cf525d895943360e3ca41027f005ef6582284355e254f45b740cadd55"
+    },
+    "W06_028": {
+      "family": "S2",
+      "file": "instances/W06_028.txt",
+      "group": "W06_028",
+      "m": 5,
+      "n": 10,
+      "sha": "0de80a133867ccb256f83379c1894e191f1da825ff37c73468ee93b033037bd4"
+    },
+    "W06_029": {
+      "family": "S2",
+      "file": "instances/W06_029.txt",
+      "group": "W06_029",
+      "m": 5,
+      "n": 10,
+      "sha": "e5a52128093d6391341964b3b26f82254719ab7a004fafc1798c5cda756993b9"
+    },
+    "W06_030": {
+      "family": "S2",
+      "file": "instances/W06_030.txt",
+      "group": "W06_030",
+      "m": 5,
+      "n": 10,
+      "sha": "ac17d381c0fe8bead1dab49da456df2c0b814b8753308db7ba0fb2b619f5bdd5"
+    },
+    "W06_031": {
+      "family": "S2",
+      "file": "instances/W06_031.txt",
+      "group": "W06_031",
+      "m": 5,
+      "n": 10,
+      "sha": "84151ea35f72314899818631b8f4edf4a9c118f3f7bf0f6ac9042d44b210577e"
+    },
+    "W06_032": {
+      "family": "S2",
+      "file": "instances/W06_032.txt",
+      "group": "W06_032",
+      "m": 5,
+      "n": 10,
+      "sha": "5591d76a9811c5e537eea5ab3bdf75683f88b95470ae9129d9f6ad8eacec1aed"
+    },
+    "W06_033": {
+      "family": "S2",
+      "file": "instances/W06_033.txt",
+      "group": "W06_033",
+      "m": 5,
+      "n": 10,
+      "sha": "9fb19085e1004cd6c7e05dad86a8c56d3f37bf65720f371bf7ed209ef00275a5"
+    },
+    "W06_034": {
+      "family": "S2",
+      "file": "instances/W06_034.txt",
+      "group": "W06_034",
+      "m": 5,
+      "n": 10,
+      "sha": "a43b56dd1603c5ba772b2b7e9e3db9c6d4b51397f3ce948b045e1b2cb803b8dc"
+    },
+    "W06_035": {
+      "family": "S2",
+      "file": "instances/W06_035.txt",
+      "group": "W06_035",
+      "m": 5,
+      "n": 10,
+      "sha": "6ee3f1cfa0e896a98a8c80894b51c87d5bad191a5cda7668c0ab331a2066a566"
+    },
+    "W06_036": {
+      "family": "S2",
+      "file": "instances/W06_036.txt",
+      "group": "W06_036",
+      "m": 5,
+      "n": 10,
+      "sha": "7dbb0d4c5de3c17e9af32bed4d6ad8623d74b5f1888a90572520e87d7a8b46b6"
+    },
+    "W06_037": {
+      "family": "S2",
+      "file": "instances/W06_037.txt",
+      "group": "W06_037",
+      "m": 5,
+      "n": 10,
+      "sha": "ba733c449b7a52bd9a3a557ed3303be4062cd6ac459c53842d190b9376e77d89"
+    },
+    "W06_038": {
+      "family": "S2",
+      "file": "instances/W06_038.txt",
+      "group": "W06_038",
+      "m": 5,
+      "n": 10,
+      "sha": "18e9fb19b45f95c11f2c54213f534fc8340e935ca3e9829c1c3d79a4469cf731"
+    },
+    "W06_039": {
+      "family": "S2",
+      "file": "instances/W06_039.txt",
+      "group": "W06_039",
+      "m": 5,
+      "n": 10,
+      "sha": "2546ce94d47ec5d812ab9bb920724be0382d0854ba3bad15983d2c1bce7ee5fd"
+    },
+    "W06_040": {
+      "family": "S2",
+      "file": "instances/W06_040.txt",
+      "group": "W06_040",
+      "m": 5,
+      "n": 10,
+      "sha": "a69d963267e09c779c318b1ce31141da8bf29e092a1193cbb49f2148f0b02d2a"
+    },
+    "W06_041": {
+      "family": "S2",
+      "file": "instances/W06_041.txt",
+      "group": "W06_041",
+      "m": 5,
+      "n": 10,
+      "sha": "49bb8cd154d54639e7d4f92b16328a6a8ae782077048130da126f24fe363d8c5"
+    },
+    "W06_042": {
+      "family": "S2",
+      "file": "instances/W06_042.txt",
+      "group": "W06_042",
+      "m": 5,
+      "n": 10,
+      "sha": "adc6db624614329396071941118f5befcb41faaf865b067cdf522aa63ff42910"
+    },
+    "W06_043": {
+      "family": "S2",
+      "file": "instances/W06_043.txt",
+      "group": "W06_043",
+      "m": 5,
+      "n": 10,
+      "sha": "6615f65ef6ae0f39ef996ab238c1a5ae0d802bc270a823bb5c81ccac37448ee7"
+    },
+    "W06_044": {
+      "family": "S2",
+      "file": "instances/W06_044.txt",
+      "group": "W06_044",
+      "m": 5,
+      "n": 10,
+      "sha": "ab0f6656fdfbc2fa16f6ad49f3846bf512f31303cef5673456ff813794911e0e"
+    },
+    "W06_045": {
+      "family": "S2",
+      "file": "instances/W06_045.txt",
+      "group": "W06_045",
+      "m": 5,
+      "n": 10,
+      "sha": "97656811eeefc8a17205112b41c2c35d2a5290a80ef0d341e4c608d223d0d79c"
+    },
+    "W06_046": {
+      "family": "S2",
+      "file": "instances/W06_046.txt",
+      "group": "W06_046",
+      "m": 5,
+      "n": 10,
+      "sha": "05e81bcf20ca4e41bb6fa4de06b6b51cdedeb11fc7b41add1d3ccbe2c305b6b0"
+    },
+    "W06_047": {
+      "family": "S2",
+      "file": "instances/W06_047.txt",
+      "group": "W06_047",
+      "m": 5,
+      "n": 10,
+      "sha": "034cdcaf89a87afd089879e00b88ca3319954ea9113c4f87f090511fa4ae2833"
+    },
+    "W06_048": {
+      "family": "S2",
+      "file": "instances/W06_048.txt",
+      "group": "W06_048",
+      "m": 5,
+      "n": 10,
+      "sha": "398c79a655857aeefbed5cf23d8e6e8691bcc280531bb874030a85700b370228"
+    },
+    "W06_049": {
+      "family": "S2",
+      "file": "instances/W06_049.txt",
+      "group": "W06_049",
+      "m": 5,
+      "n": 10,
+      "sha": "22efa9724c68ac62c078a9f411d6f470025bcabe4579c76d006283460ca85af1"
+    },
+    "W06_050": {
+      "family": "S2",
+      "file": "instances/W06_050.txt",
+      "group": "W06_050",
+      "m": 5,
+      "n": 10,
+      "sha": "4822f2b7b5148e79b2f416d67d2d44d4f0dea9b4333e0b82d87afbb52925780d"
+    },
+    "W06_051": {
+      "family": "S2",
+      "file": "instances/W06_051.txt",
+      "group": "W06_051",
+      "m": 5,
+      "n": 10,
+      "sha": "09660803da476164a6a58749ad2d7a9d4fab914266611b2da910425f7d52e6c8"
+    },
+    "W06_052": {
+      "family": "S2",
+      "file": "instances/W06_052.txt",
+      "group": "W06_052",
+      "m": 5,
+      "n": 10,
+      "sha": "c8ffa1b1a7d2bb98d6f8f9c13b9bab211d0aaccec0f9721c68d2e7b70a42fd42"
+    },
+    "W06_053": {
+      "family": "S2",
+      "file": "instances/W06_053.txt",
+      "group": "W06_053",
+      "m": 5,
+      "n": 10,
+      "sha": "c2fba2adf5e748fc6c135837eb69ded0356eca2777a0a15da1b85477a98d8214"
+    },
+    "W06_054": {
+      "family": "S2",
+      "file": "instances/W06_054.txt",
+      "group": "W06_054",
+      "m": 5,
+      "n": 10,
+      "sha": "1797927a2de5a08abc404e8c58d8b32d4fe1162baced816481a9ed5a65635a1f"
+    },
+    "W06_055": {
+      "family": "S2",
+      "file": "instances/W06_055.txt",
+      "group": "W06_055",
+      "m": 5,
+      "n": 10,
+      "sha": "181deb4ccbc3a0fdebfba1d74a4bd7e5f70512b4f01129774b92ba4b8760fa78"
+    },
+    "W06_056": {
+      "family": "S2",
+      "file": "instances/W06_056.txt",
+      "group": "W06_056",
+      "m": 5,
+      "n": 10,
+      "sha": "d8ef5a4260c45373041a5b0e4d603a90340ab7a0aa2d56d5bb59656581301f86"
+    },
+    "W06_057": {
+      "family": "S2",
+      "file": "instances/W06_057.txt",
+      "group": "W06_057",
+      "m": 5,
+      "n": 10,
+      "sha": "b5ea44f84da833d78b97e33b51a18de6b1383c77a994d1bcf3d6874e325d8a1d"
+    },
+    "W06_058": {
+      "family": "S2",
+      "file": "instances/W06_058.txt",
+      "group": "W06_058",
+      "m": 5,
+      "n": 10,
+      "sha": "eb5a6b31228556ed33c6740ae7b2f9be6cee358e82180c53c6d96b673464e577"
+    },
+    "W06_059": {
+      "family": "S2",
+      "file": "instances/W06_059.txt",
+      "group": "W06_059",
+      "m": 5,
+      "n": 10,
+      "sha": "8235feffec224a670a4046982147f8945386352b7584f48a7a0613f557ee37a8"
+    },
+    "W06_060": {
+      "family": "S2",
+      "file": "instances/W06_060.txt",
+      "group": "W06_060",
+      "m": 5,
+      "n": 10,
+      "sha": "396dc7b730750b9b9d1585afb2bebe93f96f0dba8fd416bacea68a8077e95f10"
+    },
+    "W06_061": {
+      "family": "S2",
+      "file": "instances/W06_061.txt",
+      "group": "W06_061",
+      "m": 5,
+      "n": 10,
+      "sha": "2dcd5024d8e2168e72bb084d3fd9792875f8cea4bcf1484229b749e1e79800fd"
+    },
+    "W06_062": {
+      "family": "S2",
+      "file": "instances/W06_062.txt",
+      "group": "W06_062",
+      "m": 5,
+      "n": 10,
+      "sha": "5f23beab708db354d3f149e5765947442fdce69e5dd98efb6140ae84d43ec10b"
+    },
+    "W06_063": {
+      "family": "S2",
+      "file": "instances/W06_063.txt",
+      "group": "W06_063",
+      "m": 5,
+      "n": 10,
+      "sha": "0f4262385ec5476397281712b97ead431b78e06fb334195b513b58971386cad7"
+    },
+    "W06_064": {
+      "family": "S2",
+      "file": "instances/W06_064.txt",
+      "group": "W06_064",
+      "m": 5,
+      "n": 10,
+      "sha": "59bb728e2c0f85853925281e49189ca7499c886566650e5522dbb504ba4e90e5"
+    },
+    "W06_065": {
+      "family": "S2",
+      "file": "instances/W06_065.txt",
+      "group": "W06_065",
+      "m": 5,
+      "n": 10,
+      "sha": "5da7807047150c30a588ba8571d743644fc0cdd76c2f7d69e13995b2de1438d5"
+    },
+    "W06_066": {
+      "family": "S2",
+      "file": "instances/W06_066.txt",
+      "group": "W06_066",
+      "m": 5,
+      "n": 10,
+      "sha": "86e6923187cd840b8d1d6b6357d9b89cc1ea9831c5fadc02b51f98c069da2ce6"
+    },
+    "W06_067": {
+      "family": "S2",
+      "file": "instances/W06_067.txt",
+      "group": "W06_067",
+      "m": 5,
+      "n": 10,
+      "sha": "52bb5a71e18e97458db0c42ea9b77a3d6e5405af391748242c9f0ddde098ba42"
+    },
+    "W06_068": {
+      "family": "S2",
+      "file": "instances/W06_068.txt",
+      "group": "W06_068",
+      "m": 5,
+      "n": 10,
+      "sha": "3ffa5e2c80589cc8dc8e1622b870fe7a4484b39dc9986149647cb6ba304aa1a9"
+    },
+    "W06_069": {
+      "family": "S2",
+      "file": "instances/W06_069.txt",
+      "group": "W06_069",
+      "m": 5,
+      "n": 10,
+      "sha": "0f0b0b5df4b6cd1947331ebdd824ebc111d153384e6ec510ebf5775b750063b1"
+    },
+    "W06_070": {
+      "family": "S2",
+      "file": "instances/W06_070.txt",
+      "group": "W06_070",
+      "m": 5,
+      "n": 10,
+      "sha": "0661bfeaf7068ca7f1207c995eefac34d5e87de4b5255b1e2571995c227c4cea"
+    },
+    "W06_071": {
+      "family": "S2",
+      "file": "instances/W06_071.txt",
+      "group": "W06_071",
+      "m": 5,
+      "n": 10,
+      "sha": "10987b65ac1efb34f189bb2401757f16250b1c2a1623b8dc7a6e6fb5b2cf34c6"
+    },
+    "W06_072": {
+      "family": "S2",
+      "file": "instances/W06_072.txt",
+      "group": "W06_072",
+      "m": 5,
+      "n": 10,
+      "sha": "f2e08881214d8e439af48d3a5aab27d43f1ff39d57465434eee757d6efdb22b8"
+    },
+    "W06_073": {
+      "family": "S2",
+      "file": "instances/W06_073.txt",
+      "group": "W06_073",
+      "m": 5,
+      "n": 10,
+      "sha": "a6a92d11a920be91dadf2f70211dfc4cf8502f63b190c661a28b17d8aa340bc8"
+    },
+    "W06_074": {
+      "family": "S2",
+      "file": "instances/W06_074.txt",
+      "group": "W06_074",
+      "m": 5,
+      "n": 10,
+      "sha": "40c681ef95a8a41a75774c3b81b906028e31ed3a306bb840fb5eb9b5701a68a4"
+    },
+    "W06_075": {
+      "family": "S2",
+      "file": "instances/W06_075.txt",
+      "group": "W06_075",
+      "m": 5,
+      "n": 10,
+      "sha": "f2f2f2ab1c76e9f7abbd73e7bdf8a945751afa2a82508ad1890991ef9fdd7930"
+    },
+    "W06_076": {
+      "family": "S2",
+      "file": "instances/W06_076.txt",
+      "group": "W06_076",
+      "m": 5,
+      "n": 10,
+      "sha": "e48b0bee3710e57251b2a0380b9d0a337d936d7f77cc2188a4915fb030db2c11"
+    },
+    "W06_077": {
+      "family": "S2",
+      "file": "instances/W06_077.txt",
+      "group": "W06_077",
+      "m": 5,
+      "n": 10,
+      "sha": "ca742f04240f297ced3011df1aac29ce9934c1e8db51f5cbbed150691078b928"
+    },
+    "W06_078": {
+      "family": "S2",
+      "file": "instances/W06_078.txt",
+      "group": "W06_078",
+      "m": 5,
+      "n": 10,
+      "sha": "de59d314a8b06643ec683ee84bd33fe532412df8d15912130ccf65c1a61c0d78"
+    },
+    "W06_079": {
+      "family": "S2",
+      "file": "instances/W06_079.txt",
+      "group": "W06_079",
+      "m": 5,
+      "n": 10,
+      "sha": "26b55aecbf8121605ee45f22fa67d68bebbdf9380c8466b324f7a4f23052ac56"
+    },
+    "W06_080": {
+      "family": "S2",
+      "file": "instances/W06_080.txt",
+      "group": "W06_080",
+      "m": 5,
+      "n": 10,
+      "sha": "6d89db523f11e87d321eaa0083076e6a8362cd155960a0f5a553ceabe3880226"
+    },
+    "W06_081": {
+      "family": "S2",
+      "file": "instances/W06_081.txt",
+      "group": "W06_081",
+      "m": 5,
+      "n": 10,
+      "sha": "0556f5207b0f055ece5d1382c9a12e2cda13148f4cb7ec61a4aa9c1bc88f2aad"
+    },
+    "W06_082": {
+      "family": "S2",
+      "file": "instances/W06_082.txt",
+      "group": "W06_082",
+      "m": 5,
+      "n": 10,
+      "sha": "0f5c5a83be99e14442596272cbc50fcf28eb026e80a0c021fca6126aab1798a2"
+    },
+    "W06_083": {
+      "family": "S2",
+      "file": "instances/W06_083.txt",
+      "group": "W06_083",
+      "m": 5,
+      "n": 10,
+      "sha": "b5d533e31c3946110c3c8462e7990863e29732cdd903d151509c335b6bfb4115"
+    },
+    "W06_084": {
+      "family": "S2",
+      "file": "instances/W06_084.txt",
+      "group": "W06_084",
+      "m": 5,
+      "n": 10,
+      "sha": "ca20e2668903d355baa87f5193410f8b809833cf2ebb5ec8103ddb437603e760"
+    },
+    "W06_085": {
+      "family": "S2",
+      "file": "instances/W06_085.txt",
+      "group": "W06_085",
+      "m": 5,
+      "n": 10,
+      "sha": "3eee9787efc3fe61b62b706a016f7ea1df18b65a9f1ab7380fd65c29e56437ee"
+    },
+    "W06_086": {
+      "family": "S2",
+      "file": "instances/W06_086.txt",
+      "group": "W06_086",
+      "m": 5,
+      "n": 10,
+      "sha": "8807b176ee840889d95d43cb5e25fe915625ea9eaf313788653746f00f53ce50"
+    },
+    "W06_087": {
+      "family": "S2",
+      "file": "instances/W06_087.txt",
+      "group": "W06_087",
+      "m": 5,
+      "n": 10,
+      "sha": "53b28abe475f42b6bc2990659a93da7d3a352cdf7b515fb8f4ec5ed1e6573c42"
+    },
+    "W06_088": {
+      "family": "S2",
+      "file": "instances/W06_088.txt",
+      "group": "W06_088",
+      "m": 5,
+      "n": 10,
+      "sha": "812ba6b89c98e1a01b447ac14f19e29d6a0ca41287ddccbc0da71eab1c5ab7f6"
+    },
+    "W06_089": {
+      "family": "S2",
+      "file": "instances/W06_089.txt",
+      "group": "W06_089",
+      "m": 5,
+      "n": 10,
+      "sha": "44ea0a9e0cd025da8e181d1c698f0ddbf050785ae27e020ea8fc4c9e0d7d4963"
+    },
+    "W06_090": {
+      "family": "S2",
+      "file": "instances/W06_090.txt",
+      "group": "W06_090",
+      "m": 5,
+      "n": 10,
+      "sha": "badf382420023b39790896028bdaa9476ee3496007ee29605db6fd12d8885ebb"
+    },
+    "W06_091": {
+      "family": "S2",
+      "file": "instances/W06_091.txt",
+      "group": "W06_091",
+      "m": 5,
+      "n": 10,
+      "sha": "dc71ccd9d56e64a4b5c47a0db404a2f08952be1e4799a56a3c29741ea971fbb1"
+    },
+    "W06_092": {
+      "family": "S2",
+      "file": "instances/W06_092.txt",
+      "group": "W06_092",
+      "m": 5,
+      "n": 10,
+      "sha": "1d0cf98cfba85425948779f0978fc2155eaf9d2a46f295b13227a900d9c6ee9c"
+    },
+    "W06_093": {
+      "family": "S2",
+      "file": "instances/W06_093.txt",
+      "group": "W06_093",
+      "m": 5,
+      "n": 10,
+      "sha": "ca578b4087af972a3a983533383f4afa5fea3e3f916b409aebb3131e537ec458"
+    },
+    "W06_094": {
+      "family": "S2",
+      "file": "instances/W06_094.txt",
+      "group": "W06_094",
+      "m": 5,
+      "n": 10,
+      "sha": "81d34f38a0ed56e5a2d3b9e6538a22c58384608bfe661f85d5bba6e561aa593f"
+    },
+    "W06_095": {
+      "family": "S2",
+      "file": "instances/W06_095.txt",
+      "group": "W06_095",
+      "m": 5,
+      "n": 10,
+      "sha": "f149397a8693d1ae7502e5b725130da5b846b715f2d70f2daf41a247de882ae3"
+    },
+    "W06_096": {
+      "family": "S2",
+      "file": "instances/W06_096.txt",
+      "group": "W06_096",
+      "m": 5,
+      "n": 10,
+      "sha": "1fb7626318aedec565fada47aeaa62867ded6e4a96471e9ebf72248dab133f37"
+    },
+    "W06_097": {
+      "family": "S2",
+      "file": "instances/W06_097.txt",
+      "group": "W06_097",
+      "m": 5,
+      "n": 10,
+      "sha": "53f14a611dab92867def9d5ff7b293a84619f7032a547053d2b44d95d4d64abe"
+    },
+    "W06_098": {
+      "family": "S2",
+      "file": "instances/W06_098.txt",
+      "group": "W06_098",
+      "m": 5,
+      "n": 10,
+      "sha": "24ca4602d1738f3fef52231758e9606553dd0e35538a81d3247650a42218f1a3"
+    },
+    "W06_099": {
+      "family": "S2",
+      "file": "instances/W06_099.txt",
+      "group": "W06_099",
+      "m": 5,
+      "n": 10,
+      "sha": "045838076d32239ac502626499081f0e8501248cb01b8d5f9cb542a391e6161f"
+    }
+  },
+  "timed": {
+    "W02_000": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_000.txt",
+      "group": "W02_000",
+      "family": "S1",
+      "sha": "40960e8779250c9ae5dd321632784e0f4dc362d1b1a7fe703543ab3f9374823c",
+      "order": "53ea246e322be0aac5a7db84daba4329584d30d3d28ccd6fa364b4e8e221c03a"
+    },
+    "W02_001": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_001.txt",
+      "group": "W02_001",
+      "family": "S1",
+      "sha": "9274d58d63857247f9ad86adf8c6ab270ce2d543aa93c3e6ccbda2a249fffb2c",
+      "order": "a3c36544b7573a01e9f8210f4570d168b966edecb4c47a9d4799a73303cb8c02"
+    },
+    "W02_002": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_002.txt",
+      "group": "W02_002",
+      "family": "S1",
+      "sha": "714ad5121482c1c2df5c3ffce41176114486a6fc1fac76dc2e022d7315bcf27c",
+      "order": "39be69bad92897956997aee9a1e680026376c3eea31e1134e61bc71edd52edba"
+    },
+    "W02_003": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_003.txt",
+      "group": "W02_003",
+      "family": "S1",
+      "sha": "2d124b5247aa209799003e72f4647fed67c4831b30b8059b3d72539b914fb5e6",
+      "order": "775acfd3fbf26207900530fa00db40a930913893630029fb3f239510a0b37ec4"
+    },
+    "W02_004": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_004.txt",
+      "group": "W02_004",
+      "family": "S1",
+      "sha": "e5ca372ae262d761e5bfcfd7423d8cf0d417da2b8771a062c3ef6da339ca8169",
+      "order": "77b3c150c3b24803db446a2ba8f5a7dcabfff5a19411d79a31e550e842ac0380"
+    },
+    "W02_005": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_005.txt",
+      "group": "W02_005",
+      "family": "S1",
+      "sha": "9af5f5b74240afde68f7edf7039ec40d04000a026584514d967dbb02ae1c1ad3",
+      "order": "700cd70542e9d93af8e6a39d0c84dd3ae80e3425fe098ee0889cfd32aad86fbf"
+    },
+    "W02_006": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_006.txt",
+      "group": "W02_006",
+      "family": "S1",
+      "sha": "c7724b98bfcc6ce5b68aa0d10d3b7f199b8ee8040104b293b237f374b30bab12",
+      "order": "6fb792e41cfa0390bf551fdedb3e792135426b804fab430bf6b9d7e097ef99c1"
+    },
+    "W02_007": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_007.txt",
+      "group": "W02_007",
+      "family": "S1",
+      "sha": "3e5fb4c640eed6c76883d6955e3d32b30fddeb14be94790941e22fc6af72be0a",
+      "order": "92dcf71e716d0b53a16033ea2ca83e02d4b4833d8031579fa4e73a6aab8b3470"
+    },
+    "W02_008": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_008.txt",
+      "group": "W02_008",
+      "family": "S1",
+      "sha": "2051ca1a05c1365c65700eefec6fbcfe3a71e8444573ae18b0713215a22eabef",
+      "order": "b97e665523a6a9ce6d502ab77830eb7cd4536890c3c1294399bb5da2962b3568"
+    },
+    "W02_009": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_009.txt",
+      "group": "W02_009",
+      "family": "S1",
+      "sha": "71da7529c79b52b5c658018ff88cacac3a2725c7367d9677e3a1345bb4efbaca",
+      "order": "afc04322b29da5246eccf10f2a3ff72fa646e669244b6904c7f7bda9384abee6"
+    },
+    "W02_010": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_010.txt",
+      "group": "W02_010",
+      "family": "S1",
+      "sha": "e9655667c3d0dc5f6147ca7ab3c9dd670b3407b92985e734088b4130140cb98a",
+      "order": "35dcf7f7b9e5fb1610559ab5646a527ac1831dc53bca9e3f20b394f190b8f20d"
+    },
+    "W02_011": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_011.txt",
+      "group": "W02_011",
+      "family": "S1",
+      "sha": "d74e1169414ed62e571d035c76f52791c19a685d7e8d8d030858c444ed208ad3",
+      "order": "86ca871ed9f5f73ad41479734e305abc355a82fb68cb4e1f33a9f0dfc7380f8a"
+    },
+    "W02_012": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_012.txt",
+      "group": "W02_012",
+      "family": "S1",
+      "sha": "c5e6169a17b2bc55105f70cbf08534959cb019fa9ce3310bb0f87e0ee85a5299",
+      "order": "25f1842b2d6510f2e70fe4a330ed26c96173bd8753bf108d76d01c7702232598"
+    },
+    "W02_013": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_013.txt",
+      "group": "W02_013",
+      "family": "S1",
+      "sha": "a7524a804bd1c86f35a8c31cdecfc386f3764cd7e081b8c3ed021917774ea534",
+      "order": "1b2c0e4a3ce8f6a3f76aab65e709686def1a3f03756c3122df699025b6aecb4b"
+    },
+    "W02_014": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_014.txt",
+      "group": "W02_014",
+      "family": "S1",
+      "sha": "bd3b4e9bc10382721f90cc384cdca32d6709119d288ebad968d0120507e91a52",
+      "order": "ee5999c368315768bacadd06da30a2f1e7a315d963cd9b3792f4a3f73228a313"
+    },
+    "W02_015": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_015.txt",
+      "group": "W02_015",
+      "family": "S1",
+      "sha": "9bc5e2b2422321e38319fc3e0160d3b75adbd49125b38b364ea381608672f51b",
+      "order": "56f8a6aee00aec5411d528922ab62ad789466e9171d88c97386fce5f5e12f1fc"
+    },
+    "W02_016": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_016.txt",
+      "group": "W02_016",
+      "family": "S1",
+      "sha": "fdda8c259ea1a49ec41a523bc5dc7df561fdb65f7b79b47c71d7d059f8e13183",
+      "order": "9c6a22aafe366cb0a9fcff820550a9757e5b65ec1f589af9fef3fbd92c6c51a7"
+    },
+    "W02_017": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_017.txt",
+      "group": "W02_017",
+      "family": "S1",
+      "sha": "38825b221e23768de0d5aa7790d2a1452d61f8af51986dfa6610fa2b20198a3a",
+      "order": "d9c2db19e1f92f03ad4d06c1f0c74337073725f18cbe0aec4c1b5e847bb4e996"
+    },
+    "W02_018": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_018.txt",
+      "group": "W02_018",
+      "family": "S1",
+      "sha": "31b22bd63f0d04d3e26529fecb258599dbb693621430e090c34d3678a4bfa726",
+      "order": "4a5ac067862522f033293d4a8701a16a306cb23b8bc6e55f5ba12a51facf6305"
+    },
+    "W02_019": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_019.txt",
+      "group": "W02_019",
+      "family": "S1",
+      "sha": "208bb70328a0f785f32dfbeb2b954fb11e1ef30c7d971f5e80e88e135be2336f",
+      "order": "a3e8587b50dfce41986a5c8f07f308e05e2ea9bec36cd65ffdc729c27f14712f"
+    },
+    "W02_020": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_020.txt",
+      "group": "W02_020",
+      "family": "S1",
+      "sha": "dfa96863fdc56a4a96b18df65ca6e4b06a1f903a7221c2f376b80a9df29d788e",
+      "order": "ff1588db1609d47b102fe800d40b0cc300359bca72d1dd8139c494c5526a8421"
+    },
+    "W02_021": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_021.txt",
+      "group": "W02_021",
+      "family": "S1",
+      "sha": "4915cccd8d19f9905115d59f13f0da16af8428d916d50d3942e41bdfb73b526a",
+      "order": "e98fdb02aeca0f41a17ab4969b7cd2c6087b3e7deb0417559dc1d56ac0de74e9"
+    },
+    "W02_022": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_022.txt",
+      "group": "W02_022",
+      "family": "S1",
+      "sha": "1f76512614c042cbc81d9ac6c71dd6726c0d9305bb33227b182a88f6e5bd78a4",
+      "order": "6782e5aa20280bb456660d20be90e634ff15302d9f9f7653b16fe583c931a92f"
+    },
+    "W02_023": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_023.txt",
+      "group": "W02_023",
+      "family": "S1",
+      "sha": "34bd17a20e2e67c5a3132e01e8557e4e638d07a4f875cfd6dc7516fa74cfc3c9",
+      "order": "65474235a9ee468e121914b304a0bfd165c07a643884e0790758df4336393f94"
+    },
+    "W02_024": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_024.txt",
+      "group": "W02_024",
+      "family": "S1",
+      "sha": "3f765cdee037b9aeea9d00bb2d2d158e0656fdd1886433b225379244b18ef9f3",
+      "order": "e0283255f7788018c91b08dd5aebae2ac25a4538703a3bfa981c740959546506"
+    },
+    "W02_025": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_025.txt",
+      "group": "W02_025",
+      "family": "S1",
+      "sha": "e9075fdc6fdaf3008b7259f6e3167f0a2a1469bafb170e1a0a72a888ce7953bf",
+      "order": "4226a6c57e01530ef1e9a722d8d222eb19e366037ddb19dad41d9e064a02bdab"
+    },
+    "W02_026": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_026.txt",
+      "group": "W02_026",
+      "family": "S1",
+      "sha": "14d8fe1f159ed160d345c0879230a4cddd423f9749f4553e51516f381980f4ae",
+      "order": "fab26ca6a88d70561c220ba96d8d2d48ce725e072eea2f6f6b56e3c656253f4f"
+    },
+    "W02_027": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_027.txt",
+      "group": "W02_027",
+      "family": "S1",
+      "sha": "fa8104c3fb41612126a3d949b875e0d37f9b5afa8b78322a7e53097f299d64c6",
+      "order": "e3d3525c958c625812a6ebccf383ac28458e4aacfe0f0d0862f4151725ded9b7"
+    },
+    "W02_028": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_028.txt",
+      "group": "W02_028",
+      "family": "S1",
+      "sha": "09876675510caf731dac5ddcb160a4f1a9325f28cf308220419d3862e9441223",
+      "order": "9f0f365023979527e430da3714803ef88a870e4b75298c71cdb284893fcfe3b3"
+    },
+    "W02_029": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_029.txt",
+      "group": "W02_029",
+      "family": "S1",
+      "sha": "10c9851b20ffb676257486a24302531bbc21491e41a5d97c3d46f3e4a452c14d",
+      "order": "6513eca7cc587b5f40853bbf4765269b984689831f669879afa0b65429ca625d"
+    },
+    "W02_030": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_030.txt",
+      "group": "W02_030",
+      "family": "S1",
+      "sha": "30f01c2970b733ea6fa346de414af32772be32954188258df0e92cb504d212b9",
+      "order": "8b0a320fa2b7a2d7c7e5c4f9ee879e9a58429f7e53e6ca00f9e400ef4fa2a131"
+    },
+    "W02_031": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_031.txt",
+      "group": "W02_031",
+      "family": "S1",
+      "sha": "a5bcde7523ded48e370a1730aa8807c827cb8d546eb4b1cde0bb426d4d9cb7b2",
+      "order": "e57c086f0c3036ba0a2526ca56b2944ac29711263a45634ca40ea91422236df2"
+    },
+    "W02_032": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_032.txt",
+      "group": "W02_032",
+      "family": "S1",
+      "sha": "ab64bce3dc8b95533337a9cec7b7c1050497771a8145762da83a04d9f3af1609",
+      "order": "707e59e58ff5a9742fc47a8e345f6a82b35310177f4643f52bc119ba9fe33c88"
+    },
+    "W02_033": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_033.txt",
+      "group": "W02_033",
+      "family": "S1",
+      "sha": "56ee250fc8de2f75ff8816318a29828d5ac9a1634e10c0d29a1858383ebc1028",
+      "order": "711bfbc940c67f8a1760ead2a69098ec7ea1dac0737cbe6c1273d921588d8271"
+    },
+    "W02_034": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_034.txt",
+      "group": "W02_034",
+      "family": "S1",
+      "sha": "82808c00031b8c86da378875f8824e38c134445fb79525f95f7d75bf1c9d1ab7",
+      "order": "a9400ff7444366993d2e222c18db4c191ee4b1820950512924d008ec97b8d1a9"
+    },
+    "W02_035": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_035.txt",
+      "group": "W02_035",
+      "family": "S1",
+      "sha": "13afdb77dc49fd3c8ba82cb8aeccad77dc2af7d589bdd7eb32099c4661de481d",
+      "order": "d140f57ecc4b0e2e9e9e004a772e6b606d4a530bc8d1096dbeaf94d234ae8d08"
+    },
+    "W02_036": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_036.txt",
+      "group": "W02_036",
+      "family": "S1",
+      "sha": "40648735a04bffc5061aa5e53dd712f5781d19b6daa56055ce84ef72a0054a39",
+      "order": "64d13c8ac34888ca65d853dbee81e683a69ab0abfc8dd0f2bebfd3275a0a60e0"
+    },
+    "W02_037": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_037.txt",
+      "group": "W02_037",
+      "family": "S1",
+      "sha": "3eb07297f73c08c10a4553a88ac042f93e75b95ba99848c1300f3823eef8fb45",
+      "order": "251d6c8117357dec9856d041143120ceef5b8fa05a170df8dcb5b84dd33f5e2a"
+    },
+    "W02_038": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_038.txt",
+      "group": "W02_038",
+      "family": "S1",
+      "sha": "b8a8f58d034ffc76e350e46e81395340c6868fa485bfe36b00047a87582d15a3",
+      "order": "37389520427859626657ae1705eab2c276a990fbd5fa5e060d3dd40f95a372e5"
+    },
+    "W02_039": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_039.txt",
+      "group": "W02_039",
+      "family": "S1",
+      "sha": "4dfbc34c5fa187eeac0a5d403bb8f75858273577c1b8798e1663f0cbf9b36fa9",
+      "order": "c75fb4dbf93e6533bbc15729113ca12896e75d884926c76792f4a92b34885180"
+    },
+    "W02_040": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_040.txt",
+      "group": "W02_040",
+      "family": "S1",
+      "sha": "6d2d6311438c862e97401f46c2a92cf588470ab0485ca442c63c378646a34634",
+      "order": "0f9568c5eafe2437812ef2778c5fb403bc39a2d909327e63d172bdd0fbadbe76"
+    },
+    "W02_041": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_041.txt",
+      "group": "W02_041",
+      "family": "S1",
+      "sha": "c97fe2fa97669ee9ffd8484fb222d69ab8672d94dbaf1cf47f06dea11953189f",
+      "order": "66384457ab9a20aabfe27fd455cc82c831e750641f64acca1d645a22cb9b075f"
+    },
+    "W02_042": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_042.txt",
+      "group": "W02_042",
+      "family": "S1",
+      "sha": "278b92253e1935b8c3ec6c0f0b9bf40d00185207ca144b30f97cc1d6471f4b5d",
+      "order": "56c715394ae1afb36fcf9658e6161fd6d0b00165219424d15ab303790f25c141"
+    },
+    "W02_043": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_043.txt",
+      "group": "W02_043",
+      "family": "S1",
+      "sha": "80cb33bff4e1be8a4388c52b9bdb680db66831c4a847d5fb9229c296bec19133",
+      "order": "b5312897397cb89a4ec1baecd0cd77dfb31a6438896407c78e1d785f021bb7cc"
+    },
+    "W02_044": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_044.txt",
+      "group": "W02_044",
+      "family": "S1",
+      "sha": "ce4666b3b8636cef478e4bb4f8eb4e6853294c6dcd64c7d5fe91e926ff52a352",
+      "order": "2c22e87d5d96fb4246bb2a4e8d490226aa2ae7a48e98ac7b3515786cf60f4969"
+    },
+    "W02_045": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_045.txt",
+      "group": "W02_045",
+      "family": "S1",
+      "sha": "e47325fb4a938edb2540101f3423d5fa76ee865e4eddbe344d4e9b5feb6957f7",
+      "order": "db20e3079c5d276079db4f9bfec60618b57a898aa08d666896d48e734e34b145"
+    },
+    "W02_046": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_046.txt",
+      "group": "W02_046",
+      "family": "S1",
+      "sha": "a397cf3639be445c722be7f9093bdd371771eafee53bc330c65a484a0f95d637",
+      "order": "311da820fcf793135240d590df727f7d1c5c0889462575bb82c84822e4292a46"
+    },
+    "W02_047": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_047.txt",
+      "group": "W02_047",
+      "family": "S1",
+      "sha": "ab740a8571e854181ead0b2882f6e70469d30446373a6225d2cf359d117f5382",
+      "order": "c817cd769bea11f883801f84dd59cadb8dbc7197c6d8a581cc5b7f50126f39a2"
+    },
+    "W02_048": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_048.txt",
+      "group": "W02_048",
+      "family": "S1",
+      "sha": "539e1d9a4d0521b678906a20dad4135c97d3b33bc4cd7ab0bcedc707f482d33c",
+      "order": "fcd069c61d721904ce7079dbd77693e624b506195458f6ecee48d2c1226ddc5a"
+    },
+    "W02_049": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_049.txt",
+      "group": "W02_049",
+      "family": "S1",
+      "sha": "4d3b911073d6dabdad57c53b8c0acd7ef4788fec28aca8fff9fa7e454bf29fd6",
+      "order": "8150cfb9516b7b0d35f6505fe45a2206e19e400cbef043280dfa0d8fd5fb000b"
+    },
+    "W02_050": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_050.txt",
+      "group": "W02_050",
+      "family": "S1",
+      "sha": "80a0fff80d52ede411071e4b019f8f553127c21dc6569ffb063978e21de2ba8b",
+      "order": "e0cf3cc609d7b35ae064dd9b5134a4e6d1b73d37ce2dc4a513fa44a3687cd179"
+    },
+    "W02_051": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_051.txt",
+      "group": "W02_051",
+      "family": "S1",
+      "sha": "032bd08d6bc44baaf3e59cbd382cbfac8130e9b4c1d7c5f1dd5ab233d87d6c61",
+      "order": "f3ca471042c298f24d27bbf72c560d124d945f953881bad8d617f5af570e0718"
+    },
+    "W02_052": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_052.txt",
+      "group": "W02_052",
+      "family": "S1",
+      "sha": "e09a8e4b509eac230b4d49822c5b10da06001e8dda5bb7a083aaa4f543df545f",
+      "order": "e549ea343cdfebf0355997e5a847a024913c16a69ed3444dfe64bc90d27277e6"
+    },
+    "W02_053": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_053.txt",
+      "group": "W02_053",
+      "family": "S1",
+      "sha": "1152fb693166d5632c0e288625398fbe46da428852dbd05bbbb5fb794121c5b0",
+      "order": "2e8bc1c3a9b3593c12c7c12237f1a60a6538042ba19c9359cf7b0bac23922555"
+    },
+    "W02_054": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_054.txt",
+      "group": "W02_054",
+      "family": "S1",
+      "sha": "2eadcef1a7919ee6f4bc9c1a3088638a986deef882bb49e7e3d123208e98a2aa",
+      "order": "8a79e28f3ebcb953cd8c9e027f61d42ce1a00511792c88af986861f33945f757"
+    },
+    "W02_055": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_055.txt",
+      "group": "W02_055",
+      "family": "S1",
+      "sha": "d4fed909245e0912d24470b131a476c951ff34f6e8017c2358bc8b0e14ce12b1",
+      "order": "4fa929f71b3ce140c800619591a84e880cb59f75829147ae965198de3dab33be"
+    },
+    "W02_056": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_056.txt",
+      "group": "W02_056",
+      "family": "S1",
+      "sha": "864d9a10bc56ce35a0c3d16602a0207a4587e6f72ca770097508b67517e68e3e",
+      "order": "11fb14061c6e9043aa327e9326c1601183e973b3042cbc6f6a073eee2b36305a"
+    },
+    "W02_057": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_057.txt",
+      "group": "W02_057",
+      "family": "S1",
+      "sha": "e8d74dd8a0a074b2a173ff76af6020b5a6c9714129bae2906d942294ffd47289",
+      "order": "8152dda319a6ef9c938f22fb2d61bad8772f736c24ba90d543b6a981b96c1499"
+    },
+    "W02_058": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_058.txt",
+      "group": "W02_058",
+      "family": "S1",
+      "sha": "453cde3890410e55787c4f99cab24cc64ac2ce4261d4c9f6fa8c38137d958651",
+      "order": "deaf82cc8015ec6a4bd35360d17ae1c10ce0fbe5d13cb10688bb13a3bac2eb0e"
+    },
+    "W02_059": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_059.txt",
+      "group": "W02_059",
+      "family": "S1",
+      "sha": "13a6ab92e00911c79bb2f321d2364cc425b7f63a150735c15798a2926a398d81",
+      "order": "fa57fca0b187a6ea03e8135b0748837f9b3449970e578695343a68cd23917f54"
+    },
+    "W02_060": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_060.txt",
+      "group": "W02_060",
+      "family": "S1",
+      "sha": "16a606a7234955cb66cdcab73b01cc715cc66033377e13de9eacceb84d073048",
+      "order": "bc879cffc85ab2d391afe363a0e2590991056cc46085b22de29b3ebaca3cfed3"
+    },
+    "W02_061": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_061.txt",
+      "group": "W02_061",
+      "family": "S1",
+      "sha": "be9e232ae9a62aa555d329eab213347c0e650b1386cbaf1407d5e60e25044a60",
+      "order": "f7ceb66f47c1114420b271a44cb6a088b0f7415cd3ec16936dc746d9e81b31ac"
+    },
+    "W02_062": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_062.txt",
+      "group": "W02_062",
+      "family": "S1",
+      "sha": "81bf77fe28ab3b9164d1502664270b39b8342cd641cc7714068589df494148e7",
+      "order": "b4b794d9806ffed104c6befaa370ce131e6681fdeeb61582fef87c4b24658482"
+    },
+    "W02_063": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_063.txt",
+      "group": "W02_063",
+      "family": "S1",
+      "sha": "ff9b3f8e1d57cd2eac39f899c140570aa0ef76f631cd3b06712f248ebe11cf4e",
+      "order": "602227f35f66130234eb62cd5762754b299cd0e93a4e73b1a60c944511799eac"
+    },
+    "W02_064": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_064.txt",
+      "group": "W02_064",
+      "family": "S1",
+      "sha": "dc8914d4002e2634484a9b4302ee3e7fe633b6976e6343de8432848819e917c0",
+      "order": "46d708a2823f64db703287936f50c4ecc9a3e5e09a288a0d55f6860094600602"
+    },
+    "W02_065": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_065.txt",
+      "group": "W02_065",
+      "family": "S1",
+      "sha": "8467606863f40d09faa5a5170bacd0772c67463710b83a8ac9b856e4ae5bc1de",
+      "order": "55d7cb499466fe1638424d4b363f43a933c2b34f8590b0fd7d81612bcbb257d4"
+    },
+    "W02_066": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_066.txt",
+      "group": "W02_066",
+      "family": "S1",
+      "sha": "57a5701582bd62421859c17b849941178a41ebc0c2a44da8cb6776ce01f29a86",
+      "order": "169876b9145f74a015b1a850378961bd676f69741cf5be6ead12b0ba3461eade"
+    },
+    "W02_067": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_067.txt",
+      "group": "W02_067",
+      "family": "S1",
+      "sha": "56f44a75beef3e28fabd03a0143b81acca28e75b60e2f55d50a119a56e771e64",
+      "order": "13e9283217d201b672685fee1e1d92fe31914c623efaeb97a9f6aa4a06eaf351"
+    },
+    "W02_068": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_068.txt",
+      "group": "W02_068",
+      "family": "S1",
+      "sha": "b897e01e13e174fa32e0b86ef72e711f48e84ca909fcec885ecd41e2b9b73d14",
+      "order": "ed298c6630cf29c34f5d11c91f9be8fc29821279a631cc1dd829b467ce1c6620"
+    },
+    "W02_069": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_069.txt",
+      "group": "W02_069",
+      "family": "S1",
+      "sha": "d407e4266f1a6fea576f14f538d9ad2b7bab9ca56c2cef753f254b134528350c",
+      "order": "3a0bf08c090e5bac01874499a355a812e94965a92de73a3bcde8ef3211c40f4c"
+    },
+    "W02_070": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_070.txt",
+      "group": "W02_070",
+      "family": "S1",
+      "sha": "640c492b24730d4983028da32c89c2ad1d66a89a452a0c51a01bc16d2eec1673",
+      "order": "3f6ffecdb91d46b4cf33a99499bdcd5dfba48fa64f30ae474b508caf23f6c7f0"
+    },
+    "W02_071": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_071.txt",
+      "group": "W02_071",
+      "family": "S1",
+      "sha": "034b41f0a544dca8a715f7b7f09b8c556ef6ad8c4057ff1699ec2e65ab5a5093",
+      "order": "9290a51163daa7775941fb9094450dc0f685048d813ee9f39166a795a481b421"
+    },
+    "W02_072": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_072.txt",
+      "group": "W02_072",
+      "family": "S1",
+      "sha": "25ab1f30e1af36ccd4b9ecc820f6b0698730d8ca36cece4228c31bd8f0d7cf0d",
+      "order": "696eeb9ab1362e9a2605ad5dbd81cdc79400cb0299d8994efc875e7428b047ee"
+    },
+    "W02_073": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_073.txt",
+      "group": "W02_073",
+      "family": "S1",
+      "sha": "972438eeb9b8a6089109e0128453b91c391394f4082b27d4fa353390afa53e73",
+      "order": "8105e5390383fe604e492fffb26e6e1fcbcd13c4a6d87ddaf4d4728a89ace93c"
+    },
+    "W02_074": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_074.txt",
+      "group": "W02_074",
+      "family": "S1",
+      "sha": "9953045ab792ba6807b9d1be23195751a2d24e36e0c3df45c4227a816b9d61c6",
+      "order": "0a89301ba071cc8ffc1fb4829fe7d5783446699ba64b5aa8a2faea1541161aaa"
+    },
+    "W02_075": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_075.txt",
+      "group": "W02_075",
+      "family": "S1",
+      "sha": "49e3791abc47c3c2fcc558500cb4ef6084f417adcb542c7e2df9669b645c6cf7",
+      "order": "5a74ccd3aa2d4cad7f7add489bd6205fb10853ecd829eff0b63d318e37345451"
+    },
+    "W02_076": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_076.txt",
+      "group": "W02_076",
+      "family": "S1",
+      "sha": "68ab649ff01ec2e3323cb21850b00220adfdc20a44a21f0cdf894a6ddd4e0dd3",
+      "order": "06b5ce26a01b6ef16a429ba7260f0fe772d6a9846072c0cc3afcec2e9bc198da"
+    },
+    "W02_077": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_077.txt",
+      "group": "W02_077",
+      "family": "S1",
+      "sha": "6e96614230e29ab29c1f66c0d421a62a8fbcbc1ac789b4c18f63d481467bc932",
+      "order": "b5fdf0eeae129ea7e28e71759e2b6a27ad0a70e57deffff4ebbc6bc218bfc58e"
+    },
+    "W02_078": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_078.txt",
+      "group": "W02_078",
+      "family": "S1",
+      "sha": "973dce90f36c94ca489bd1836ab345f105025d185d1e1edfe496733c0bb38212",
+      "order": "a4138cb3ca228a68332ecf0bcdc2a898e52995f76fbca53d931661498117024b"
+    },
+    "W02_079": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_079.txt",
+      "group": "W02_079",
+      "family": "S1",
+      "sha": "1512fb0510b0b08cbe55fcebbace2c2954f6a2072ba5f8dbdbd20077ee15cbaa",
+      "order": "fb869fb279ab9259275d5e57b0d197ed05d6c231365779dd1d772ee4e7109ada"
+    },
+    "W02_080": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_080.txt",
+      "group": "W02_080",
+      "family": "S1",
+      "sha": "2bb738778adad75a064c34772909ad37ea2c9e3b51ac2bcc0b5b74432813d08d",
+      "order": "f97956ed64cf5b06594d68b66cd83a78ffeeae7a49ad7ead24657ce9c1e8075f"
+    },
+    "W02_081": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_081.txt",
+      "group": "W02_081",
+      "family": "S1",
+      "sha": "a9795f39d2a9dc129016a232b86d90594991e8e1c22ad126c6928ff5fb04bc76",
+      "order": "7c183b0b773b24b0ded28b007d2118ef2ac2ca8992844e1745ee97d215c71707"
+    },
+    "W02_082": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_082.txt",
+      "group": "W02_082",
+      "family": "S1",
+      "sha": "9eb07172fef8fcc6f8b3b3cd47d08eff49409a2596afce828c7cb9d9d3d77f62",
+      "order": "73b1cdb6b47aff2061fc0194f8a1e87e18fe806f401080da5918ea32b566f32c"
+    },
+    "W02_083": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_083.txt",
+      "group": "W02_083",
+      "family": "S1",
+      "sha": "d6c38ec861431695e05402ce28cfccba10d8c8cde144357851abee945d7e0d57",
+      "order": "be9fcfe10a07469747c394a56a02fba6e3a2a5843c07d71948e430d56b6b77ec"
+    },
+    "W02_084": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_084.txt",
+      "group": "W02_084",
+      "family": "S1",
+      "sha": "d1d78fe04c772e697ce98710818b14cadbf49efc34670146af5049538601d4e3",
+      "order": "9170f5e248d919d4ae3f64b78126407b9428a304a91f54177f028f1c0d2d4794"
+    },
+    "W02_085": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_085.txt",
+      "group": "W02_085",
+      "family": "S1",
+      "sha": "60d598250af219dc5f2ae7b8fdbed43649a1a67bf5d9b21e41a904ee6bca76ec",
+      "order": "4b984624267f29cb1d7ed7e9da9804945bb3a3ab73afe0d5dbc1df99e25c82db"
+    },
+    "W02_086": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_086.txt",
+      "group": "W02_086",
+      "family": "S1",
+      "sha": "8b82226993705a07b623c764aa09ce97d52aefe0de96b94a6439aa05f57c7492",
+      "order": "00a63dd4d9d91b5cec6aa46bea35eb164e794d2807cd3aca657adaf53aabfa53"
+    },
+    "W02_087": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_087.txt",
+      "group": "W02_087",
+      "family": "S1",
+      "sha": "1f07ff05b26eec918c4d6411cffb55016ce7058bbcafaa23abe3b02e6cb30a28",
+      "order": "d2fb1da476e6e57ff9df2667a8c57fbfb705a067b761187f810e1a35b71abc71"
+    },
+    "W02_088": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_088.txt",
+      "group": "W02_088",
+      "family": "S1",
+      "sha": "1faadb4440ed083b047d2b8d1498ed240ed29c08c8367beccacd9861cd0b1464",
+      "order": "c7f2ed9e2298e86fbcefc6d0479b386014b31c23c693d502c0a348e6fc0cce10"
+    },
+    "W02_089": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_089.txt",
+      "group": "W02_089",
+      "family": "S1",
+      "sha": "22ab7de763158e6bbc319222750755b5743790fec7747bcd229a119253651ce7",
+      "order": "99ab4e94cfbea6df4453ec6e6a56526d2672e9098c7a3ee636945f47fec78cec"
+    },
+    "W02_090": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_090.txt",
+      "group": "W02_090",
+      "family": "S1",
+      "sha": "a1cd0a91e0a9afb48e093229599654f8b95fc0e175a445c821d06d24e619e844",
+      "order": "a44e61f3864cf12971d408ea9ab4835284346bfb041b29c9d896b4d9bbcc20e5"
+    },
+    "W02_091": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_091.txt",
+      "group": "W02_091",
+      "family": "S1",
+      "sha": "8d3a6bfacaf79fb94cbdbcdcd26dfd4a84586f66c3eb3dd7f6ac489c2f57bb03",
+      "order": "3ff82c4f3705a33e57414a8cee351a6b6ef57b1717268847556ec4a17d5daf53"
+    },
+    "W02_092": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_092.txt",
+      "group": "W02_092",
+      "family": "S1",
+      "sha": "36a95e19fddfd3f55af9e3f273f24d47aac325e7a7ca1cd4844d8f60245a2104",
+      "order": "71d05b7a1bafd031170339b71229a8578e8f6df229d3f470360515c82efb3fa0"
+    },
+    "W02_093": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_093.txt",
+      "group": "W02_093",
+      "family": "S1",
+      "sha": "9adcbcf67cf3c409ad22481934e028c9bf4a9e68eed320b91acfc5a24d7d66e9",
+      "order": "cc394a95a504799b08f9641ac258fdf85cfe1a3ffb253de03eb6048b11ee2a35"
+    },
+    "W02_094": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_094.txt",
+      "group": "W02_094",
+      "family": "S1",
+      "sha": "2fe24881421e1811a5876a58958ab043c545c77aac8e91a1639f8d42697750a5",
+      "order": "c094d1bee5f30f948b4593bc7edb92b8a183c232ab961b9205bec69eb621b1bb"
+    },
+    "W02_095": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_095.txt",
+      "group": "W02_095",
+      "family": "S1",
+      "sha": "79dbfa849180ad624423645ebeb69bfbdf70169b333a349e99b4c8e4d341b47e",
+      "order": "2440bddad5a52ac634e8d78d5c072c60861cc134dcaf7e1c9aaa5f30928296e9"
+    },
+    "W02_096": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_096.txt",
+      "group": "W02_096",
+      "family": "S1",
+      "sha": "cef0b86b404049b680ec71f7d96ba0305521986770a4e241a8d9d2d23116e27a",
+      "order": "e9cb3de041e08ed0b5fd5d4dda671548d3786abc7f159aec6de78bef2b95a11a"
+    },
+    "W02_097": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_097.txt",
+      "group": "W02_097",
+      "family": "S1",
+      "sha": "14947e441d2d002408ab4121207654d0da3353d6e23ffeae0e9e79384f7454fb",
+      "order": "b19fde73a9f5b2de6b2259c23b90b016787e9688ff9b0fbcf5fea79e5c4701eb"
+    },
+    "W02_098": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_098.txt",
+      "group": "W02_098",
+      "family": "S1",
+      "sha": "c2e1d3b844944dd892a8dd00ffae5a3fdccadef8db280be2da9a1db1abfaa0b3",
+      "order": "177c93fe53eb2628984db45387a1de581769cada9e14b12952d526de6bc1292b"
+    },
+    "W02_099": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W02_099.txt",
+      "group": "W02_099",
+      "family": "S1",
+      "sha": "7b62d0d4bd4fde52f8ebba1ac958a83ce7a660983f41d838a3668172427805ca",
+      "order": "49df9d32bba4ddde743701dc762a1e849ecdc563b5f0b466d9a2654fbfcb15a7"
+    },
+    "W05_000": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_000.txt",
+      "group": "W05_000",
+      "family": "S1",
+      "sha": "fce7702afd41e2adb9689b9f207dc6848890e668d3580984f2d82f8f50592d43",
+      "order": "2a4f15a6fc1d0bab3526f90ef6ad3a8eef4133948d3a06ff2b3e363ab0ff534a"
+    },
+    "W05_001": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_001.txt",
+      "group": "W05_001",
+      "family": "S1",
+      "sha": "02e0103b4f23711d0d810f5f31c3fadcb2a1bf63a6f1de0466580a30a1697e88",
+      "order": "08ff5c1adbfda0c4ceec5f45a2b9e608817c232f9ac913e937d5a9a57336e805"
+    },
+    "W05_002": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_002.txt",
+      "group": "W05_002",
+      "family": "S1",
+      "sha": "d2adc3cb7dec05f14fb009bc63d8b499e50aa3ca6e31e98f1e92419850c07c1f",
+      "order": "5a4a90b92f0d0fd16634ec5445e54cdbc3c02f92942b86b935d8ae45f7c0ed49"
+    },
+    "W05_003": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_003.txt",
+      "group": "W05_003",
+      "family": "S1",
+      "sha": "6924243fb30d1320413fd34a0a4c6565369d13380387bd594d46571b9faa1961",
+      "order": "413363eeb9dbfdf63c4084a9ba0009109e5ab84f48647c13740fa976d55f3847"
+    },
+    "W05_004": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_004.txt",
+      "group": "W05_004",
+      "family": "S1",
+      "sha": "1f386e1df705e05c2a9fdb3420871c4b92903e8a28cf0cb85cdf9a1ef4a21b5b",
+      "order": "f49bddb2e9b90c2698f9ed7e42c696dee9a7773c38be90dfef0ac94f7f8fede7"
+    },
+    "W05_005": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_005.txt",
+      "group": "W05_005",
+      "family": "S1",
+      "sha": "52e94006edfab18ac02621af72955550fb38d62da697676f5b60d6939d97b9ec",
+      "order": "55f689277bc2d06bd5df4042fc44ebaab163532c28fb7eff553a9a42e66b66a0"
+    },
+    "W05_006": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_006.txt",
+      "group": "W05_006",
+      "family": "S1",
+      "sha": "f7673ff0c75e10853779df82b308009c2aee26bac9d5e71ac4ef1d3215b9b0d2",
+      "order": "43e251779fd62a8e867340e506238b3201821b4156fe401af8f5c5a38ca9cfbc"
+    },
+    "W05_007": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_007.txt",
+      "group": "W05_007",
+      "family": "S1",
+      "sha": "4afc76e2302d0a3ed79d3adc494fd475cedd226fdcbc48d416ea9cdc7706fd83",
+      "order": "baa77c1c4bae6afcc8d61ba60228cddd0c8bf69a87f2a163da15c89447d4a8f3"
+    },
+    "W05_008": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_008.txt",
+      "group": "W05_008",
+      "family": "S1",
+      "sha": "7ff4e55e74b81cb79e0845760c3e506f88763098b14675c45786c691375676dc",
+      "order": "3c76c11653f377f6b736ec244661ce2a8f6b5540be10c8bae62837375f840145"
+    },
+    "W05_009": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_009.txt",
+      "group": "W05_009",
+      "family": "S1",
+      "sha": "24555dbe0a130ede82c9175f3c0f54ea75dc0702ebfd2b3fc301b8a1cde97ed9",
+      "order": "e6f029fdcccc81acf40e4823665d5b324e07ce7aa22a90b8346e1a5b376f22d6"
+    },
+    "W05_010": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_010.txt",
+      "group": "W05_010",
+      "family": "S1",
+      "sha": "3dcb0dd778eadfc5096cd9130333b3420b27e8b6579a74fea71af088381032c6",
+      "order": "ba3f906cd4925c67244a708eca689228c70b01fc59c0b01625c149c63f4b1ebe"
+    },
+    "W05_011": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_011.txt",
+      "group": "W05_011",
+      "family": "S1",
+      "sha": "45166648ad9a2753d59d98ec4b95db3d31ea4e7a0317699783ba597393458255",
+      "order": "57baf2077bfd7cd63a4fe630cdc4d473bd712ff507aeaa44c4886ec6fb3ce9cc"
+    },
+    "W05_012": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_012.txt",
+      "group": "W05_012",
+      "family": "S1",
+      "sha": "7568c1ddaed5c71e33fb9379c810909d7a05df7f5b6e17cc52fb9f5217801242",
+      "order": "bdb8152b75b7fd5b554804623d24fd60a8a9881da77517cecd6c7690f83862e4"
+    },
+    "W05_013": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_013.txt",
+      "group": "W05_013",
+      "family": "S1",
+      "sha": "ce955566cb86913b13811f6e8d7fd3842adc07afdfa4b94879a13067a8967c95",
+      "order": "cd1551e895e18f652f39316b44f728ddc0ad4aa1c49f3ad18305ef7671c32772"
+    },
+    "W05_014": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_014.txt",
+      "group": "W05_014",
+      "family": "S1",
+      "sha": "4dc8fdab70ef919ad1ee27cffaa86bf2d92c2b88d2f15de7c9161c3e0d91c713",
+      "order": "ebd6fd7d7ed6a4007b164844debb41cbb6ae37280106eb5ee9d10b61259c3619"
+    },
+    "W05_015": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_015.txt",
+      "group": "W05_015",
+      "family": "S1",
+      "sha": "dd0db897f135da41c4722fc7c322aacfe4b4ae9be3be52bbf7a9596722c06961",
+      "order": "0eaf90dd0d392d97971b4ba1048d78553713ba5573286e37c7629a987a019e5d"
+    },
+    "W05_016": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_016.txt",
+      "group": "W05_016",
+      "family": "S1",
+      "sha": "cd2418ae885c89a9cf7f302f728f614cd90293d6513b8e788c32c302f0a2225f",
+      "order": "dbf23c3aa10759e9dd677c519a6d37655fc73250215ff759075489667131e685"
+    },
+    "W05_017": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_017.txt",
+      "group": "W05_017",
+      "family": "S1",
+      "sha": "87f01a835b26203809f1d33bb1e182aaa5f1596a1f4fdd8b6a8eb33d4aefdb77",
+      "order": "3ff3badacdb80a697963e59f4321b3666ee21f925dc4d7c641712bf4d87e1004"
+    },
+    "W05_018": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_018.txt",
+      "group": "W05_018",
+      "family": "S1",
+      "sha": "05ae7f86c13895d5fac365b8704117f2a85cd4f99dd116f246ee972daa1849da",
+      "order": "ba642ce49a1cec6cfc12512a63db5226977c29301df45834364dabd14c90361a"
+    },
+    "W05_019": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_019.txt",
+      "group": "W05_019",
+      "family": "S1",
+      "sha": "f7cce8ac61020b3a1bdf8399f6bc2564825db7b80c9786ca3efbffbafc2562d3",
+      "order": "c79e7b4db6fef0fa58d3bb95fab4b14c639bd462eecd2176f99d39a93ee6a9ed"
+    },
+    "W05_020": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_020.txt",
+      "group": "W05_020",
+      "family": "S1",
+      "sha": "f9feb8bbe8746154c9f944aa15a9824c2257719f2de9c6a6bf98d1af3933d054",
+      "order": "f699ec2cc5b579a571c0182ad94c8ed50f718c4f0ee4ac6001ddc9910b7f7744"
+    },
+    "W05_021": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_021.txt",
+      "group": "W05_021",
+      "family": "S1",
+      "sha": "ed0234e2a425b1139ba5985c8d6993e7aa43481b4cfcc0ff8de63aed55d51ce7",
+      "order": "d6cc7af2c18003e86c08008d2bb1b112d94a1b671cd5b5febf3d603d42e8ecab"
+    },
+    "W05_022": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_022.txt",
+      "group": "W05_022",
+      "family": "S1",
+      "sha": "5b0b88e68ebf4890622d4f046c7dc3d04da2cab16a668908e823ceed74a7bce1",
+      "order": "f360f1a0d5c100992e3b8e84e73468c9b0e3f874fc88731131ab56ff30697712"
+    },
+    "W05_023": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_023.txt",
+      "group": "W05_023",
+      "family": "S1",
+      "sha": "1c1eb391f84860ef2f301c150ced4cd244f861a898c3e2aed51acc970e39cf12",
+      "order": "ae8a169ee77cc67ca72b7e6f10b821c5b8177ff51d97287d44c6017f84c8f4a0"
+    },
+    "W05_024": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_024.txt",
+      "group": "W05_024",
+      "family": "S1",
+      "sha": "8ed01757d2797b403b6cb5e07e309eb0e77d8a210441d3ad90193f67b3112f5a",
+      "order": "c9943c336d372a7111fde0e12992dd6264f39b8224111481bae11ebcf52d77dd"
+    },
+    "W05_025": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_025.txt",
+      "group": "W05_025",
+      "family": "S1",
+      "sha": "89e0850c55c5d6274e67c3498aae110d50d51e6c51a7c74fa7df556cc75214a7",
+      "order": "bf11e8b2eb80a9cb8d681784ae62f17911d1a252d655139168bafc52f02ce475"
+    },
+    "W05_026": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_026.txt",
+      "group": "W05_026",
+      "family": "S1",
+      "sha": "5a4f0cba09c2a31680d3038b35781cce44f84fb00bb8772b764511f7be811490",
+      "order": "007fe98478e1ec343fb83a2759e406b61003287e4fa8e16be72654aef4d269a1"
+    },
+    "W05_027": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_027.txt",
+      "group": "W05_027",
+      "family": "S1",
+      "sha": "67a46542f5f6421c1cb48d9736c7d945f6a5715e17882a6c644049c9a5a2d52b",
+      "order": "7783c57aede6f52996f87b9102323254f592983cfc70d47bcf45e5f3f4a63d14"
+    },
+    "W05_028": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_028.txt",
+      "group": "W05_028",
+      "family": "S1",
+      "sha": "01e07c6805fc7349072fbd8f015413d90268e83c5d38901c4befeac502983b86",
+      "order": "3a54c0a2d13216efc69fa1353870024dfd1557ad415bd6b44effd1c1317b1828"
+    },
+    "W05_029": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_029.txt",
+      "group": "W05_029",
+      "family": "S1",
+      "sha": "8de803fa846eb2f25ce3d5f04a77fcaeb88ce63d000f71974e5ee7fd65c9e164",
+      "order": "ab9946d85c0ae65368a962ce9ee2222de440f3d2e5a6917b2246406c9a6fb1c1"
+    },
+    "W05_030": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_030.txt",
+      "group": "W05_030",
+      "family": "S1",
+      "sha": "4212ecced41424adbf7b038baf8c0dff22ded2344ef186d2c61760dadbb7eef1",
+      "order": "59e81f5953348a35fce1ee109677b5d656c0939bb05610367f3fb755c9b5da64"
+    },
+    "W05_031": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_031.txt",
+      "group": "W05_031",
+      "family": "S1",
+      "sha": "5a3b4932c142830820e2922b95b7a745a35c5093a3254e39aac2e6af95972cd3",
+      "order": "8cfb56a841a9bba5d7dd5e6779eb214f0a816371b6f8e8b4131f2b4414c58615"
+    },
+    "W05_032": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_032.txt",
+      "group": "W05_032",
+      "family": "S1",
+      "sha": "1f410f8ca4823d8a7a19144704ad8b8c43de0a3a5ebe1bb9c899e6c464920057",
+      "order": "756ebb891a110df1713c42dd37f97e4aae20dc4e25b40c49084167daf44f4b32"
+    },
+    "W05_033": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_033.txt",
+      "group": "W05_033",
+      "family": "S1",
+      "sha": "d2d157240401ad4aa05b92bb998580aceb6bbc1af89bf00b3412c75bb357901c",
+      "order": "16b7992bff378f9d2fffe07b6d90d07fe69860d2fe320004a42f49e7f5722f69"
+    },
+    "W05_034": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_034.txt",
+      "group": "W05_034",
+      "family": "S1",
+      "sha": "613869df1d6f79e6e1063c757f5313bf25eac1955321ea4f1e8a75ef2f525b17",
+      "order": "3146c52c473afd0fff14d77373e477077232c32c8de23ba6c3c741795cb0c946"
+    },
+    "W05_035": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_035.txt",
+      "group": "W05_035",
+      "family": "S1",
+      "sha": "26d8e8bd03e5fc6af6f1dab1e1f449526e75d06c09ecd2398ea6c2cae5d1e96a",
+      "order": "819662ecb63fab60ec0fd01c339bca60c91b0f1c2b92bb7229ab94a7844c6a66"
+    },
+    "W05_036": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_036.txt",
+      "group": "W05_036",
+      "family": "S1",
+      "sha": "3f89037bf9a7dafd2f14f8f97b328635ad079bbd5ca3beaea1e16e0945b1e568",
+      "order": "af4a4adb76ce198d7a356e3013a8235637f13ed753653f078e89228934f55db4"
+    },
+    "W05_037": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_037.txt",
+      "group": "W05_037",
+      "family": "S1",
+      "sha": "f8251dc3571cc34784f23f2454ffc822cf3bc01e7adfeb77c6429084a7402853",
+      "order": "abdd4d2549208e4d776112e31db090220acbc9fd24f1a8bc73a2a99466ea5614"
+    },
+    "W05_038": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_038.txt",
+      "group": "W05_038",
+      "family": "S1",
+      "sha": "6f5598d2dd74539bd9576f4b7045d1edd0eb20aa2b1e9779251cc2e231343128",
+      "order": "4c4d598ab1ab0a2f35199747691973c18dad439c630e4f76b862b4388e6e163f"
+    },
+    "W05_039": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_039.txt",
+      "group": "W05_039",
+      "family": "S1",
+      "sha": "46f145925fd3510eace3b97e284625a7935a699daf4fc9c08f78952fb72deda3",
+      "order": "dee8972c351f2f37b705363b7ddad1c91eca68e2fc46656671dda6d34c297590"
+    },
+    "W05_040": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_040.txt",
+      "group": "W05_040",
+      "family": "S1",
+      "sha": "885fec6ae6e9c2f1a3a08453d267184704be79488217a82c62ddf6b99611c5be",
+      "order": "d3c37f68128ab6a7cbdff195af3f5f1c406f36599d0b691e09009e8bbe4ec133"
+    },
+    "W05_041": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_041.txt",
+      "group": "W05_041",
+      "family": "S1",
+      "sha": "635427f0d9979ca8bb908324dc05722582eadd1257d590d0ebda2e642a5717a9",
+      "order": "55869531747cc76535fee702cf0f5667a0030ce63f985f124facd7e211afe16d"
+    },
+    "W05_042": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_042.txt",
+      "group": "W05_042",
+      "family": "S1",
+      "sha": "64a87ea181233d139f3e352a10223b62b9b402b5d74e036a3cdd8c66330f3c94",
+      "order": "2c0c42ba20196d9dad08e0025dbcc987a198bffe900fa30bdd33c72b2e8c6427"
+    },
+    "W05_043": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_043.txt",
+      "group": "W05_043",
+      "family": "S1",
+      "sha": "b94ed10c5894e23cd29f8d61cc9b7c0f54a0b5c0a1d0b52ff0cf88fdfbdb3025",
+      "order": "d39b0fbf5d4303028dd8e07df4d7ad703f680d1e95ee8a6796ea7a58fb76a93f"
+    },
+    "W05_044": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_044.txt",
+      "group": "W05_044",
+      "family": "S1",
+      "sha": "e1d2d018475afba1b7b59f9adb49a129ec4ca14ecec5c3e78dad0ad1df84317d",
+      "order": "b1778558b340176c96a6816d26b318de73b5191b9646ca079ec2b30c7ae56ac2"
+    },
+    "W05_045": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_045.txt",
+      "group": "W05_045",
+      "family": "S1",
+      "sha": "d41d252f5ebf3b455c3ca33b98cc898273659d74e739c6c0c67e2f6148b8cbb0",
+      "order": "0d08eb7facd7c03afdd1cb8fb447e8fd6a744d77708e14b01381404f76c4ca23"
+    },
+    "W05_046": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_046.txt",
+      "group": "W05_046",
+      "family": "S1",
+      "sha": "59b8604763dfe323693b0d18e36d6342c2a2dd9191b6737224776fc0cdfd8b9b",
+      "order": "fadf06aeb678897b63420540a258481a8d86c6439dbc533d6fa1b582cbbc1297"
+    },
+    "W05_047": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_047.txt",
+      "group": "W05_047",
+      "family": "S1",
+      "sha": "5b89179240b7a961116d77463d46a4e401dc7f03a1d16f06568e5aa5f19266ba",
+      "order": "cdf2902dedc2398a0269970e77f3cc22ab29a1b9a52a447eb5ed7abf4fecaab5"
+    },
+    "W05_048": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_048.txt",
+      "group": "W05_048",
+      "family": "S1",
+      "sha": "48886acde13f9ec954846e43c057ae8c7877bfb4105affc95713b144c7a0191e",
+      "order": "8376b301bf25661a03322ecbffa2a5304271290b66645019bb994e23507ce5f2"
+    },
+    "W05_049": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_049.txt",
+      "group": "W05_049",
+      "family": "S1",
+      "sha": "2aeb8af4c713c712307b4bf706eeba7a71719cb3963ea9a27f4d08e3cf4b85e4",
+      "order": "3f508e60e96dd484bf0b6b5073608da60161b2979cd058adfc987b8c2dbfd582"
+    },
+    "W05_050": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_050.txt",
+      "group": "W05_050",
+      "family": "S1",
+      "sha": "ab7d4ad3393afba4346cb9f5e8ca072469c83892e58dca1ccb4a626848274723",
+      "order": "317babd21d066f71db3f168b3fb7fba9c593e83e118219809a8e1dc7433726e0"
+    },
+    "W05_051": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_051.txt",
+      "group": "W05_051",
+      "family": "S1",
+      "sha": "deb80103c41d0ccbf18856fe3bbf219b104e1c5c6a6fcd980d8e12524d86e867",
+      "order": "2d0cc9d71b48a06bcaf163447de16ab95f95231339c653950558f07239500821"
+    },
+    "W05_052": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_052.txt",
+      "group": "W05_052",
+      "family": "S1",
+      "sha": "be18b8dad49b5a4dd010918e73bd3a5f3c2eee63ad4acfb4eb341b143aa6a414",
+      "order": "e5ab4126a421282c413b997fa43ec639766e23c9d51608440b2bb692c517e1e7"
+    },
+    "W05_053": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_053.txt",
+      "group": "W05_053",
+      "family": "S1",
+      "sha": "8e1b3783a9789df626050c59babfd3b7a1e832cb7245874cf28e1c4b3db3bb57",
+      "order": "943c08480169c4a244775ae07db1001d9ffaefc0872a688b7e3da9d44144d78f"
+    },
+    "W05_054": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_054.txt",
+      "group": "W05_054",
+      "family": "S1",
+      "sha": "1594e8443db9a40d1ed0be9b0d8459e37c6c8cb028e9ea64364be125dc67f03f",
+      "order": "faa60527e4ec5b75c3f92e4a4371ec1321108d9a6a0333158ab699994160648b"
+    },
+    "W05_055": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_055.txt",
+      "group": "W05_055",
+      "family": "S1",
+      "sha": "e73e86efaee2c971df14d9ff34b76f9262ae7ca28425eeeb92eea3659f0fe072",
+      "order": "4789a0e7baa52de00566bc8543e850683385c244888842f81399dfc5d48025e2"
+    },
+    "W05_056": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_056.txt",
+      "group": "W05_056",
+      "family": "S1",
+      "sha": "a2d2ccb8061503fb9999dba6046ab654b58b93c8b6b026f173fd04e1e683e978",
+      "order": "5ec24442c1f73f4b08b22b408d7fc97be7a474ac4c22281d1f3a54864e432171"
+    },
+    "W05_057": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_057.txt",
+      "group": "W05_057",
+      "family": "S1",
+      "sha": "e628dfa59c7a3af16ea4fc94f95860e894a5bbcf22aeb642b1ce22f49ad6e73c",
+      "order": "d870da1f8dd387474f1b31f291819aeecaa090c2cee6ad06faaa2b462218efe7"
+    },
+    "W05_058": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_058.txt",
+      "group": "W05_058",
+      "family": "S1",
+      "sha": "75cb856ff7ca76ae99877eeebd4bd9afba07e78a9825f90d37ac5dd78ae655ee",
+      "order": "0ef0552d6182059da18cc663d118f1bd86f42da9389022b049ff8b2a678ac2d3"
+    },
+    "W05_059": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_059.txt",
+      "group": "W05_059",
+      "family": "S1",
+      "sha": "635f856185ea4708aa633faa710f3d5df552e0fd0a59b2e15f7fe7c11c20f1b9",
+      "order": "3cbdb9534a5db063ff71cf4f327b42a415a5a0f122b34622273aa677faa4b218"
+    },
+    "W05_060": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_060.txt",
+      "group": "W05_060",
+      "family": "S1",
+      "sha": "496d3b67d6ce25e8d866aa564b236657ba5f823ed9918cc2642305f2f747a346",
+      "order": "bc3e3c9fb0a465dac0786ae42f6b069ab31835401284df0f2932a358fffd226e"
+    },
+    "W05_061": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_061.txt",
+      "group": "W05_061",
+      "family": "S1",
+      "sha": "62d5f0026ff86a0a23997c54e8af409ada3f3669be685ee04392350a78826830",
+      "order": "05b3b6f1b22cf0f8db4d3a0feec4766848117742bb82da7841edf25f29d5efe2"
+    },
+    "W05_062": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_062.txt",
+      "group": "W05_062",
+      "family": "S1",
+      "sha": "2eaa5c86e5012728d91f3e77679de429023ea320c87fe14dd56b38c327536a23",
+      "order": "ca779d7113ca239f3311864acf42b6fa8076d7ed290b91403326f75160306201"
+    },
+    "W05_063": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_063.txt",
+      "group": "W05_063",
+      "family": "S1",
+      "sha": "86e660a557f0950346c5f4ab5690e3f520c01abadc053e204d107997b06183eb",
+      "order": "4150d80a56e5d42958860df2a1c1da19d800223c0199f1146c109811b0d4755d"
+    },
+    "W05_064": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_064.txt",
+      "group": "W05_064",
+      "family": "S1",
+      "sha": "59028f156991e4946ef37f87ca744f3a4a3ccb64805a887f5429bbe6d59f965f",
+      "order": "ec3f1268dd90d392c8e045abb4f137268250f43c6e1e6cc9162610914dcd877a"
+    },
+    "W05_065": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_065.txt",
+      "group": "W05_065",
+      "family": "S1",
+      "sha": "f3dab91a2612eab6066eb90eb10602123acbdcb105cc3d0f4b6757e7c6a49ad5",
+      "order": "b83b91942d8995005a6d378b2c141a91bfe632098a53c18aa3ca9421146c72d2"
+    },
+    "W05_066": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_066.txt",
+      "group": "W05_066",
+      "family": "S1",
+      "sha": "64892a0991fec815e2f0a737b04ae613ffb63a1474b23e5039dac986f699423a",
+      "order": "9072f875b9e8912f3b0c3f454a02664a05bcad4f6ef4f4d7a5cbbbeea2ebf086"
+    },
+    "W05_067": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_067.txt",
+      "group": "W05_067",
+      "family": "S1",
+      "sha": "da790fcf7a56df18183e2848777b56cfcc853265f542b90262b61924581709ce",
+      "order": "925768d01ce26dc1538fa3b04229d3a59b94dc65872b4fd86d79531eb72e280b"
+    },
+    "W05_068": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_068.txt",
+      "group": "W05_068",
+      "family": "S1",
+      "sha": "08f2e81adb056574974a098bbdecf4c1fc07ce75796803a8066b463ffb488a08",
+      "order": "40d141ade6b28fa9f83ba22640fc3a3e331ee1c7c72825c6c9416be254bed383"
+    },
+    "W05_069": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_069.txt",
+      "group": "W05_069",
+      "family": "S1",
+      "sha": "10c0a74680bcbf6cc0967f8edee536a17c106464bfe386a3ab75e1fa30d4247e",
+      "order": "9c298dc253562c8ffc0e27866f405c5e96c139258ab1a401cf7166cd90507519"
+    },
+    "W05_070": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_070.txt",
+      "group": "W05_070",
+      "family": "S1",
+      "sha": "59179b5dfe4e635a7518555aef3cb207a5b5e8348d7bb10b190057cf006e330e",
+      "order": "2e0625124fa01d854227ec315db7ac14affbb987ef046473aa3c25e57c04762f"
+    },
+    "W05_071": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_071.txt",
+      "group": "W05_071",
+      "family": "S1",
+      "sha": "51968a34b7143209a1eef32b30f2f9d31e21f399523abf1ad95df1a984449738",
+      "order": "d1aac4ef1e99d64d5977a3710282bbee85ab998deb39e44d4defb01739fdda4b"
+    },
+    "W05_072": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_072.txt",
+      "group": "W05_072",
+      "family": "S1",
+      "sha": "2c206075534d8c83ef84f46c431e904ff8a1b6aa96f877bcfc279cbb106301cf",
+      "order": "2acb3625f841f844645cfcd2bf4fa0d5fce3d54c5dfacff85671b669460aa1b3"
+    },
+    "W05_073": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_073.txt",
+      "group": "W05_073",
+      "family": "S1",
+      "sha": "368c380e81da72c74bb84f149a7c6727795c354c0b81d43eaf026ba659c03bcc",
+      "order": "5aa175fb717558aa9a1519a2451dce127f8b32fd1467991189efd465a632eabe"
+    },
+    "W05_074": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_074.txt",
+      "group": "W05_074",
+      "family": "S1",
+      "sha": "ad1f28ecf8d32fbca9cdb7e63f0fe05d2d055a8f052eccd4d699e321e4a33818",
+      "order": "a69d8045d6a9d1cd710b5b2f58176d58fe897bff83949db0854c990c078b4bb8"
+    },
+    "W05_075": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_075.txt",
+      "group": "W05_075",
+      "family": "S1",
+      "sha": "b6fbb08b4c9bf9fdc6627d2a5f68ce5110afcc54a1a384248fee2819ee223506",
+      "order": "2dc98f21199922fedf3aefdd067f7288efd837beaaf83c250095da1f396ab67f"
+    },
+    "W05_076": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_076.txt",
+      "group": "W05_076",
+      "family": "S1",
+      "sha": "8f902b6dc99974b361b3605e888ac6c69e7d481c0b5cc2e5401b893323d508e1",
+      "order": "d4f53785b24172c6b83efdc01d41beba86942173dce37067d86e03333f962989"
+    },
+    "W05_077": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_077.txt",
+      "group": "W05_077",
+      "family": "S1",
+      "sha": "755d220267972801bc62aecbd12761733d76fffeb499b291eeb812740872be49",
+      "order": "4aaef755b2832d81705b90c546ec0f6091e827a49207e7f809b1279794590ca0"
+    },
+    "W05_078": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_078.txt",
+      "group": "W05_078",
+      "family": "S1",
+      "sha": "7f7ec23585be91ef68b3c4b36676a8f4ffcd6c5067acc6c9a040939b6dcd7d4f",
+      "order": "ad06bea6e8fc9ee28e020ed2dc0ddd6ca21cc2e70c534653103968787421db36"
+    },
+    "W05_079": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_079.txt",
+      "group": "W05_079",
+      "family": "S1",
+      "sha": "3a1c7d0c26f53e8bfcdae38dc84e5122e77fe58270a90b7f03aab168cff12205",
+      "order": "99afcdcd8d06af33e9ca27f8e0d27b6a13f66cfe8312cabefbec078df120e90b"
+    },
+    "W05_080": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_080.txt",
+      "group": "W05_080",
+      "family": "S1",
+      "sha": "ad102770dea866bc285b23d5c04d339792dcf57411742391e30820398fb8868b",
+      "order": "40035295c3a120cc9c88d0035c52721d2eb61773672904f858eb532525cc0723"
+    },
+    "W05_081": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_081.txt",
+      "group": "W05_081",
+      "family": "S1",
+      "sha": "cd83d9b34263b1253edaf282a6164aea6d8df9e6413439be352e42f1b1fe89b4",
+      "order": "8a1989a3fdf3c9a10d1287e0ab662f9a05453e6fe3a010ab95fb53eb6a9d86b1"
+    },
+    "W05_082": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_082.txt",
+      "group": "W05_082",
+      "family": "S1",
+      "sha": "b55bb19c34a1fc22a493df25a5a8e651fdc45f52bee051fcfa822376fb60f132",
+      "order": "b9aa5a9424fce1d07e6c3579724616bf95743fb20aa667c77309b57f23c31bca"
+    },
+    "W05_083": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_083.txt",
+      "group": "W05_083",
+      "family": "S1",
+      "sha": "7400162df9a2db1c8e880ee4063527fe8448f63797bebbef3a420a4a8e036b40",
+      "order": "1319d6351fc3bfd505797fd483ac5a1d6a5754cc9c186c574db2f9c828dc96d9"
+    },
+    "W05_084": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_084.txt",
+      "group": "W05_084",
+      "family": "S1",
+      "sha": "9ee91066a46771fe9eed94462bc8b575c66ffe7efe9900dac5003801e0559998",
+      "order": "f263b9925669d13275e56dcaa21104ad88c46d808c53ddc4620a4dd1f5251b61"
+    },
+    "W05_085": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_085.txt",
+      "group": "W05_085",
+      "family": "S1",
+      "sha": "d65e4aa95a24acdef25199e6ce0a101c165ae4c76feea75a4da96903eaf0fb32",
+      "order": "2ea18dcbdb6401b4f5b0535d735078d995d9335f00f2b3f1a610966ca9521e7f"
+    },
+    "W05_086": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_086.txt",
+      "group": "W05_086",
+      "family": "S1",
+      "sha": "fd41ce70ae8ac759309a537128d2034388b4a2642df0be39cde7e3e4093942c7",
+      "order": "f42761a7f6b4178cdc9cd3b74d8187deac35aa689c9d98af3cce14df5b4e5ac8"
+    },
+    "W05_087": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_087.txt",
+      "group": "W05_087",
+      "family": "S1",
+      "sha": "d4e7ebe50b838889ae0fd757c7f34c2a92c3ca5fcfd78e7c848b15ed24dfcb64",
+      "order": "a2e2c2b6c846dfc547cfd65f53e8adeb61735e5ab1ae7b8cfde76753d4a4fd86"
+    },
+    "W05_088": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_088.txt",
+      "group": "W05_088",
+      "family": "S1",
+      "sha": "02284e808ba36f816f18afc483a0b069ccdbfa923115edfda7c80a0b18855088",
+      "order": "94e2fdcb3b726df5ac79075cb7d45b970b493ddffa0da9512681d9432c7dd5a1"
+    },
+    "W05_089": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_089.txt",
+      "group": "W05_089",
+      "family": "S1",
+      "sha": "6ec772a1a7ca2aacdfe75a2c10051c20eb1f0500553a2dd40f9d183e03b5968f",
+      "order": "e5d782c9cfe1b013edf19ac3a078e72ccdb8375cceb01d8330de7e02af466749"
+    },
+    "W05_090": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_090.txt",
+      "group": "W05_090",
+      "family": "S1",
+      "sha": "4040d731eabb656bad2eb5211d5bac5cc0cc1ff99a94f1ae1a2139b47c2bd690",
+      "order": "ee5b9eeccec7d5b0f08f89ddc173eff5fefd51b2cc8ac1765163e4a3926300da"
+    },
+    "W05_091": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_091.txt",
+      "group": "W05_091",
+      "family": "S1",
+      "sha": "adbf558f95e01d15362f9cbe5f1c22de91544e0bfd976ca258a9fc504c61c8d8",
+      "order": "d1dd3b213882200f06621037635d31f77d3cc034e4dda6fc88e21e6076486c4d"
+    },
+    "W05_092": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_092.txt",
+      "group": "W05_092",
+      "family": "S1",
+      "sha": "e221d853faeb3f17b1413ea41f002d64babe7580a56e0f86a4b42ce6559ee745",
+      "order": "8b4b9cada9b0ace3e8cac80f083546525366c150bb87a755d209427ef7a0f89e"
+    },
+    "W05_093": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_093.txt",
+      "group": "W05_093",
+      "family": "S1",
+      "sha": "6b063be9a7d52fd4c6f8ccad673ca74f13327a628072cf9773ea3073fe75f97f",
+      "order": "84fd0a2d2afccb6258914615c369024a472ad40f29f38c5c8ba07de126656b88"
+    },
+    "W05_094": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_094.txt",
+      "group": "W05_094",
+      "family": "S1",
+      "sha": "a1c51f3c9a95a6658afac9aa746e2aa04ed259db9fe69f35fe9abdce8960dbf2",
+      "order": "2984ef10efaa49de18446b38be1e2a73f3c1e79bd54df495c04f481c9d33bd80"
+    },
+    "W05_095": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_095.txt",
+      "group": "W05_095",
+      "family": "S1",
+      "sha": "99b25cf5f7e148b772d6b60453e0066b5d1d940c34500a350288f5fbcfb03e23",
+      "order": "c9c471ca0b37292b3d2c31f3d718e4e5803855610431fc80197bcc6cafb7d889"
+    },
+    "W05_096": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_096.txt",
+      "group": "W05_096",
+      "family": "S1",
+      "sha": "edbb030bc7f252e3577cdd1da4842c46d6cd6882a8e4ea15b59c90d9176c9a74",
+      "order": "ebc80d27aa2faf579a3ae2e4418438fdf3250d2f9e0a50200d55c73e0762132a"
+    },
+    "W05_097": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_097.txt",
+      "group": "W05_097",
+      "family": "S1",
+      "sha": "802cfb3fd462cb76d4434d3e5c1d510028ef46ac1fc610334948d8c3af36f33c",
+      "order": "effe75a96616f9311311c460ff26b644dc1879a5d7411bc4054b21d7a56ae309"
+    },
+    "W05_098": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_098.txt",
+      "group": "W05_098",
+      "family": "S1",
+      "sha": "151a01044298e9caaedc1912f1d375c6e8803b17fc98134e47e3ccb4de3c593f",
+      "order": "8e946fb2941ff9704bcd59b15878225a815c8deaa9789a5f4787426bc0903399"
+    },
+    "W05_099": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W05_099.txt",
+      "group": "W05_099",
+      "family": "S1",
+      "sha": "3ff9670c1549af4094df634c279432094e5e4801a72d7167b9399572470ced5e",
+      "order": "b8f2c6cbf5713e153a7a462fd1d6763c709fb5e38d9708e27ad72b10c5a22a30"
+    },
+    "W09_000": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_000.txt",
+      "group": "W09_000",
+      "family": "S2",
+      "sha": "4575687a3fd2941c92216585b6b3471d1b9d9c60f9e73e67af1125ca486974cf",
+      "order": "98e7995fbddb3c77f2211a45f513fc6f98d1b2d4a0f9587ad8f9b9fa4c76f872"
+    },
+    "W09_001": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_001.txt",
+      "group": "W09_001",
+      "family": "S2",
+      "sha": "b0d16e7598392432116f32e087b0ade181d84fe3c77d992b9adf147b8fce2737",
+      "order": "791c26426c48043ec9707538fe81e0e57bf889517abcb72fc82484121d4660e0"
+    },
+    "W09_002": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_002.txt",
+      "group": "W09_002",
+      "family": "S2",
+      "sha": "bb940c087ea3eb02177d0056fce5810d728e74294bea3f7ae7088b2ed20ea086",
+      "order": "c11bff1a7397b6a77e46aa30c0f2a2a068410493f8c1c58eaaf08efd4db3636f"
+    },
+    "W09_003": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_003.txt",
+      "group": "W09_003",
+      "family": "S2",
+      "sha": "8cad189cc2811d1781a3057c904346c94c60cf19498399332e64868d5f7805bc",
+      "order": "f416a624be43b394662e1e8ed7cc4481f5c808e816cccc9c1cf32cb016d10a60"
+    },
+    "W09_004": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_004.txt",
+      "group": "W09_004",
+      "family": "S2",
+      "sha": "410c4c0349b1c27031f6734c97813cc00ca16a393d1129ae117a7bd618e01236",
+      "order": "6bce94d638bf50ca4207ece850fccc0e671c0e0d706cc779aa0a853a13642645"
+    },
+    "W09_005": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_005.txt",
+      "group": "W09_005",
+      "family": "S2",
+      "sha": "d9e3071d9659cfeaa6ba33f2180f4dda350e12f521b2c3c4a22cab7e391b4210",
+      "order": "9136bdbf9459be8dbbe8343da9d98f962bb591e987545cc5094c9eececbec5f2"
+    },
+    "W09_006": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_006.txt",
+      "group": "W09_006",
+      "family": "S2",
+      "sha": "47822e9755ab363a5bc51e08fc6a04c409e28affb6949f0d8373189c307b2bfc",
+      "order": "b4c71c65f521d93f179f551dfc1809175e074d3a5a0555ed8431fa138544b42e"
+    },
+    "W09_007": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_007.txt",
+      "group": "W09_007",
+      "family": "S2",
+      "sha": "8de84ea8b2fe80469272245fd86e7e09ee9e2d9ada3f60aae81f3b10faa9b71a",
+      "order": "212679a22f64f2d584abbd84e6895dbd6368b20bb7fb0a9ee912ad6d7fc19ed3"
+    },
+    "W09_008": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_008.txt",
+      "group": "W09_008",
+      "family": "S2",
+      "sha": "d9187f301fe554f378bc1bf3d0caa01dc3923b07394a6ee959ef54726fa2d944",
+      "order": "51a57a54e6f1378bd2dc6ccd9915c15091cb56c049bc578f036a4959dc862e24"
+    },
+    "W09_009": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_009.txt",
+      "group": "W09_009",
+      "family": "S2",
+      "sha": "ed5788987494af6b2434a0c2e929ef0f58b8f75ac9af5c0b5a13586d9f03476b",
+      "order": "50076110bcbb4230da103bdc212c75241f49768e2a2e8e33d2905652cc53b715"
+    },
+    "W09_010": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_010.txt",
+      "group": "W09_010",
+      "family": "S2",
+      "sha": "0f181e1f0ecd4adabdd07d48c9fdd3a75ff287a0319f1f300a83b87d93008a0f",
+      "order": "80cc63fa912e2358ced9f0782b96663cc49727f5d8a8fdbf0b6bd22e2b91e84a"
+    },
+    "W09_011": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_011.txt",
+      "group": "W09_011",
+      "family": "S2",
+      "sha": "ee5a2cbe01b2cd5511a69daf8b93774d67e1a6e4a66e5fb06c756073cda72c92",
+      "order": "315367c29e9287450c1e5ba01797cae27d2c1741a5995e008ff7bc347be4915c"
+    },
+    "W09_012": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_012.txt",
+      "group": "W09_012",
+      "family": "S2",
+      "sha": "3cf1ffeeeb5b614febc1981917c29d714cde8c586406d672a1d49cbebeff3a1b",
+      "order": "f1d47285256db40117843365dd18f7ae75758a6ff39ee71f239e575290d06ae2"
+    },
+    "W09_013": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_013.txt",
+      "group": "W09_013",
+      "family": "S2",
+      "sha": "7dd22ce28096ae2cf1b260c9f642e94654ad3a44505ce132a3be75b31fe54f4d",
+      "order": "568666dfdf0913c681028c950ae74f5eb33c28ab7707b47a2c0c38dc5935298c"
+    },
+    "W09_014": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_014.txt",
+      "group": "W09_014",
+      "family": "S2",
+      "sha": "aad6bb5b9f201f8bd12d68c9df27cb6f1b4481aa3eb02af3b13484c4823ae873",
+      "order": "49370ada994ba17fd539cade733d9aadc6c8d61dd5eca97e226dbea562171a73"
+    },
+    "W09_015": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_015.txt",
+      "group": "W09_015",
+      "family": "S2",
+      "sha": "d5cdf870f65a8367c676af8402b3e2eb44aef1d5b5d0f65c8c13bb4d397fd9c0",
+      "order": "68c2349578a1da13ea12d3cd95990aeafdf9430cc0fb0cb86b566e9881804e7d"
+    },
+    "W09_016": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_016.txt",
+      "group": "W09_016",
+      "family": "S2",
+      "sha": "976c5766ec4c5c02e0cc7bae5efc5ed0f60880f96e8a692ff91c51533c8ddd81",
+      "order": "d263c5ff012756d517395fb969283b66250d8567d52d93d16d38cfea01f7654c"
+    },
+    "W09_017": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_017.txt",
+      "group": "W09_017",
+      "family": "S2",
+      "sha": "e4aee47b9cb78e711a3bdadf1fc0b4f31fec0b90954e68e826f72718823ec073",
+      "order": "bdb769018b739f725f3cabd529b346b9c1802b64d476bb435b823168b1a3f7bd"
+    },
+    "W09_018": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_018.txt",
+      "group": "W09_018",
+      "family": "S2",
+      "sha": "bff7d37c47943a348f92b9b5e905cdc01e6e5ff83fc1f10b9e4bace0fbc5478c",
+      "order": "8d3b2752fc99e4101dd46490cbb02a795bf35e6bd803d45661e88ef9072ed85f"
+    },
+    "W09_019": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_019.txt",
+      "group": "W09_019",
+      "family": "S2",
+      "sha": "572ef58d3c53123148a6888c51b16f1ec4c84f94e27594fef20a27e2e4ebdfe7",
+      "order": "88ad1c33f2d710999dd4e4a03c6ea889704d2039121f0daef747aabc0a42e9bf"
+    },
+    "W09_020": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_020.txt",
+      "group": "W09_020",
+      "family": "S2",
+      "sha": "512e13698bbf176dcd6724e6ee0d239589a456b0227d11ff3d45f6e75672733a",
+      "order": "aea77770f58975801cf56aa24744dcf550172c50f7fa10ab2135b485ace2d82d"
+    },
+    "W09_021": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_021.txt",
+      "group": "W09_021",
+      "family": "S2",
+      "sha": "88dfbb814cfd7b40bb4c062f37639c39f91fcc11f6c241678472822a2bb52bd6",
+      "order": "bcd9439027b9cdd7022ca9bf4af3df6a3d0e055b0143f25181ee63f2ad9a1fb9"
+    },
+    "W09_022": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_022.txt",
+      "group": "W09_022",
+      "family": "S2",
+      "sha": "fef13e73e4e97ee868047954bc20970e7ac270c1df3fa93811191379e7ee5b4b",
+      "order": "ccb1d93598cadbaf48068d27d91e0278457216ab04b12aed370a6161accc7b42"
+    },
+    "W09_023": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_023.txt",
+      "group": "W09_023",
+      "family": "S2",
+      "sha": "853b88198c3c811c417be575654e9111ac5167d999e5f90bde1de596b9f78b22",
+      "order": "a9cf3a598948f817d9f980d67d1ea186674ab9ab1057e957c212053e8779b7d7"
+    },
+    "W09_024": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_024.txt",
+      "group": "W09_024",
+      "family": "S2",
+      "sha": "8f6d13dc6b96955de3ed441150e88e6c4db811672aa46badf25e02b3b2730919",
+      "order": "da329aa2ae33173cdce1859b3da555e1653a3e6a83abee00b7ca65194ea59e1f"
+    },
+    "W09_025": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_025.txt",
+      "group": "W09_025",
+      "family": "S2",
+      "sha": "af42823286ca467c83ccf5e010ad4816173306733a37530bdd7bd2701b9155ce",
+      "order": "5e628a4666e3a31c8cbd7a7202260a323455e2a77ef84fd08b90c0b89de72d6e"
+    },
+    "W09_026": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_026.txt",
+      "group": "W09_026",
+      "family": "S2",
+      "sha": "d78fd58fdeb40afdae57b4e26fea008d966515d7c8fcf6e3d762141ccfcead50",
+      "order": "3256e231b7e2324720c668cf9a267f23239e651424d4c6cbd47d2c9d70e5cafb"
+    },
+    "W09_027": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_027.txt",
+      "group": "W09_027",
+      "family": "S2",
+      "sha": "5f4fd30fdd541277db5b0a9102388801e0263c66473fa5a9a47e1531c7fc4f67",
+      "order": "7a1375187d170529a1fa8befc0e01758e4c63c942e3e7ed6b85a2d730b8ea4cc"
+    },
+    "W09_028": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_028.txt",
+      "group": "W09_028",
+      "family": "S2",
+      "sha": "32f95a3c0a4604884a82e70098e3ea3ecac8d0bc9bc3e3bd53afe242a1159c2d",
+      "order": "c96867143f15f16c8bd0122f17464bf0bc12f5434c6846bee6d4d7e8d9761aba"
+    },
+    "W09_029": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_029.txt",
+      "group": "W09_029",
+      "family": "S2",
+      "sha": "f7f95156aa032901a8525fab7972c9969cfd7e57aff0affc5e4141a38c3ae926",
+      "order": "2d3434775ee6bf83d750e6912254617dcdc97e529f411718a5433e640351d101"
+    },
+    "W09_030": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_030.txt",
+      "group": "W09_030",
+      "family": "S2",
+      "sha": "9d506c037f65cbb19635d7c81ddeb46a0f0e912b8e9f1fd9120bd769fcbd2b31",
+      "order": "6ec7b6fdbb02382550c673fd87e1bddbdbd46572c5f1af2b75b36ae548507cac"
+    },
+    "W09_031": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_031.txt",
+      "group": "W09_031",
+      "family": "S2",
+      "sha": "fbec44c061330f8f91066777ff7007df8d66a9a9fe9fee918d34b375a0b717a4",
+      "order": "7906a9ff8270a5a10aa1cdba81f095947c0472171f7cb048d58f6fd0b40a71a3"
+    },
+    "W09_032": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_032.txt",
+      "group": "W09_032",
+      "family": "S2",
+      "sha": "65f1f63c5b41a80c941e12dde897c296a3c295adc8ca0f2ca4de3866d8e549e9",
+      "order": "78b421bf46bf5ba15d45d8599a343d4abb3c63153357a75dabee1e71ae793f21"
+    },
+    "W09_033": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_033.txt",
+      "group": "W09_033",
+      "family": "S2",
+      "sha": "7357c0177f342c85680d50591f521025f798be13a9115a5ead5457b450b6d518",
+      "order": "8e0ccfbf583c23323dff0987dc99f720a5fd05ef79107a3f7a5a6dc12520e748"
+    },
+    "W09_034": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_034.txt",
+      "group": "W09_034",
+      "family": "S2",
+      "sha": "48850ad6cc8eaa94e8eee854f9855a423b795bb2f9462cfd1fac69a54dffcd39",
+      "order": "018ea7b3ba5c7feafe37b5be91243dbd8c72533ee8d20c476126f44a505586d6"
+    },
+    "W09_035": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_035.txt",
+      "group": "W09_035",
+      "family": "S2",
+      "sha": "0c4827d9ca7b4dadae46e7c9391de0e552e6f7340db9b5be1392109b5c416b29",
+      "order": "37ab1139ee45deef079ffa50a51924ad5864acd5d2d7fc13646dc5c49c778af4"
+    },
+    "W09_036": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_036.txt",
+      "group": "W09_036",
+      "family": "S2",
+      "sha": "671d5906c533a77fd7c996827e94f66a22ba2bfb3698c8d1ba2c519a517b6b65",
+      "order": "cfd153ed19b024b70334bc580160349087aa5afc15d4b1a337339fe3d2c78d85"
+    },
+    "W09_037": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_037.txt",
+      "group": "W09_037",
+      "family": "S2",
+      "sha": "b18e15244642fc2a5ea3840125b187d96b8540f92792ee9b9017f9b07d2116f9",
+      "order": "0f4180143ea62ddd7457f5612f6403324e814728fdae70f449cfebccbbc0a88d"
+    },
+    "W09_038": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_038.txt",
+      "group": "W09_038",
+      "family": "S2",
+      "sha": "a9c6ac623994318fc464e0cd8cecc5568abe5823966b61f62e99e724df036874",
+      "order": "7fdad93f21e7014024dab9bae0bf84bb9e330aac5ecf9115710a6f3d3716f0f5"
+    },
+    "W09_039": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_039.txt",
+      "group": "W09_039",
+      "family": "S2",
+      "sha": "20f067e3d0585dfcd39bc43bcf017984ddcd7a1264bfdb01f8bcf4c7e5285a32",
+      "order": "5967fa872ee1331e7db603c4ebc6ff6140f3ae01f7c7542f4371c76a67d3d46b"
+    },
+    "W09_040": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_040.txt",
+      "group": "W09_040",
+      "family": "S2",
+      "sha": "b840d2194f180daa4011df7cb05af3ade1d39b98f669c4dc66d5ae512aadf44b",
+      "order": "8f02e6785013d872ad0c90e247b5aedaf684fcb0fce2a10ac42883d13eb27434"
+    },
+    "W09_041": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_041.txt",
+      "group": "W09_041",
+      "family": "S2",
+      "sha": "90879e39c1ffd48670a43025de9c65e08b2282cb06d6df317b619bf8ae68d5fa",
+      "order": "cd7b89b90b9468434267a9d3ea6b924d957d56599cc0d1e0c2b838b69d11430c"
+    },
+    "W09_042": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_042.txt",
+      "group": "W09_042",
+      "family": "S2",
+      "sha": "7512c826b037fdf5c563dcf3dc47c5d9a4930dc045efc800a37f61d0b324433e",
+      "order": "69b920b1411836cc322bc474762a661f65492907935e1aa5b45f58eaaee45a33"
+    },
+    "W09_043": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_043.txt",
+      "group": "W09_043",
+      "family": "S2",
+      "sha": "0588277696613b8b2c8a9d5642f9d2612015c7c955682abae92b3851f226509f",
+      "order": "3ee9904434eb619307c41bc8cf8fd79c0136151ac2fb27cc76c842e7207d3bbe"
+    },
+    "W09_044": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_044.txt",
+      "group": "W09_044",
+      "family": "S2",
+      "sha": "f8b2aed86b75956c0858f9e211af393784e373b3d246b1a3a47ff48a68ce4120",
+      "order": "0bd01b26f41b91da84d7806862b14fdf022aae04350a7d8e48b6e0e5bd0a38ac"
+    },
+    "W09_045": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_045.txt",
+      "group": "W09_045",
+      "family": "S2",
+      "sha": "9840b12d8c4fcb31c1fb6c780c891d9fe02a883f900e75aec0cae40a25a81c24",
+      "order": "f72e75fc8a91da32832241e43eddc27703b80bb40e4c8f618056c6222a0b9d17"
+    },
+    "W09_046": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_046.txt",
+      "group": "W09_046",
+      "family": "S2",
+      "sha": "1e0459b93507a3589d84173253ef532e0b3f50787211ef3738334fbad45220ca",
+      "order": "140c212c874179c08e2d71e15e67ce426d2ff6824d6552f61841adce2833fe64"
+    },
+    "W09_047": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_047.txt",
+      "group": "W09_047",
+      "family": "S2",
+      "sha": "f57c9f9fbd96d0aeef04b9916407988c8344712e344a23af71df62d5765d2300",
+      "order": "49fc2069e8aafe98ceb079307a8eb767f740dbdae73d012cb2c2745ea68fbe65"
+    },
+    "W09_048": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_048.txt",
+      "group": "W09_048",
+      "family": "S2",
+      "sha": "e99d52ff42173a69e87660eeaf607d7b453d53bb6a28a81bc86c295a2ea4ab98",
+      "order": "329e2488d17ea95d75df3e08d2713a3ba12d5e863038516d771291952fb6e5db"
+    },
+    "W09_049": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_049.txt",
+      "group": "W09_049",
+      "family": "S2",
+      "sha": "779dbf62296c760c728df684279f5bb9ffdd462e37992446ad292961e4b75212",
+      "order": "87acc83cad9afaeeaeb9c05af725fc09a64477fe3f054b05d7d1505957044d8e"
+    },
+    "W09_050": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_050.txt",
+      "group": "W09_050",
+      "family": "S2",
+      "sha": "38d90ff7f365b8b2dc3e628d3813aea871c0acc8b05fa811efad01d7e462d549",
+      "order": "b6b51bb675707cb58d2c9a1d8c0bddcea94c8563e896beb03f9a763df48cd320"
+    },
+    "W09_051": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_051.txt",
+      "group": "W09_051",
+      "family": "S2",
+      "sha": "44e12bc9f6a10ddcd73aa7bcc926df8ef9715ecf5260d40c731d9e8de62a6c73",
+      "order": "c9eca349735a7514652c9b8476706a1577c33efab4b2dd8b57ac3789b69da367"
+    },
+    "W09_052": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_052.txt",
+      "group": "W09_052",
+      "family": "S2",
+      "sha": "8e8c1de7f01f88f393298ec0018efce427bd8a8ed95413e9aecf976bde4e48e0",
+      "order": "e709a94fdaffc3247bcc7f1b91c72aae4e37c68181a243f990937b23536e94ed"
+    },
+    "W09_053": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_053.txt",
+      "group": "W09_053",
+      "family": "S2",
+      "sha": "5a06a48682b4bb54af032e773dcb89b292fa40b85a19e7268db65e636ba4eba5",
+      "order": "936b414caef3da981ce40fe0cfb7dac12361a3dcf85bd87a70969ea6ca0b4a24"
+    },
+    "W09_054": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_054.txt",
+      "group": "W09_054",
+      "family": "S2",
+      "sha": "ea9a16a3e0c855d178288a5f9ae026818e62e321379b0a387703c5b403e3b443",
+      "order": "4d8162389518880ad51f2a4eef25dbdad0fe62271e302a4ae2fa223845e7da7d"
+    },
+    "W09_055": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_055.txt",
+      "group": "W09_055",
+      "family": "S2",
+      "sha": "91aa5ec4ac22aa06ecf917f71b4b60aa58bb3017a4fec69715c4d9cbb92cd103",
+      "order": "4544cdb6582a8040d2ade9713e2d5d78008a242bd5d0a8bff5f11cd7df5f8859"
+    },
+    "W09_056": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_056.txt",
+      "group": "W09_056",
+      "family": "S2",
+      "sha": "233aa55681cde52d0cce6cfb738bd5d8d60d2db6b7f018baf987c99255b70e04",
+      "order": "bcf3e4d2054601a231156baa59a947d43ba183ec6b270f93d7ff24f1b416f603"
+    },
+    "W09_057": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_057.txt",
+      "group": "W09_057",
+      "family": "S2",
+      "sha": "9228645417e0ae1a408c42260694e467d854f81441ec5d5844bf7d16cecd905a",
+      "order": "8aec1c7ab53d971d071c17e8f8168cadc2d412348916d70a8b74b1f80d8d941f"
+    },
+    "W09_058": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_058.txt",
+      "group": "W09_058",
+      "family": "S2",
+      "sha": "7d19dfc4246691ea93e6a304a93d324d9a30c06b7fca0d3383f63d8eb4c7ff2a",
+      "order": "26180082eae5a43de9b4045cb7fa22c110b0c74cd67c6690c66b0fc20cd4b82d"
+    },
+    "W09_059": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_059.txt",
+      "group": "W09_059",
+      "family": "S2",
+      "sha": "42dec1b56dd9e96a9296be3fb5ce8c98c46138ddd533dd3dadf8cfff0d75fab4",
+      "order": "cc761cda59631c05d3aac0cf767117e88ce0f71e1f98b02e563693e5ae4bdbe7"
+    },
+    "W09_060": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_060.txt",
+      "group": "W09_060",
+      "family": "S2",
+      "sha": "bd8d4772bcf7bad301f5f319e3b5eac92b436bb28ad0b75ce9284649799aa2ac",
+      "order": "ec7189e4158b38c5957cb77d0f33b59e0265469fbc140a0baeb6a65fbc02862e"
+    },
+    "W09_061": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_061.txt",
+      "group": "W09_061",
+      "family": "S2",
+      "sha": "7f9ee1bdebd3c45729623611de00ed5d5b95df17dc1f21637aee3be54964c822",
+      "order": "c015dc11f48087669a6c7013cab0c66b80f879352d1f1847d3b93ed9d6dce080"
+    },
+    "W09_062": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_062.txt",
+      "group": "W09_062",
+      "family": "S2",
+      "sha": "5575ef4be4cf66695ab7ba695d998cc1bf1803c83a7f13dde3d18344279cd331",
+      "order": "f8b3c90545bc07a028cd09e8705c1eb1e84721436bb4e48201b646d3adcdb86c"
+    },
+    "W09_063": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_063.txt",
+      "group": "W09_063",
+      "family": "S2",
+      "sha": "83d6ff9c4e4aea2430f9a77e4fb943cd18afa70fa605803afe86b015902eaf97",
+      "order": "4c3ed6af24d4c113e90be9b3376c2cacbb4c34541622b15394de10cb7958f434"
+    },
+    "W09_064": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_064.txt",
+      "group": "W09_064",
+      "family": "S2",
+      "sha": "29b9bd8f8d4305a37009d3cbe0cfb465944874f6a490354f228b447b0e3b0158",
+      "order": "4d08a3e740e736f1d5a876762f96ad7ef21b6d8b9a762ad0edb3c526efc3ae3a"
+    },
+    "W09_065": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_065.txt",
+      "group": "W09_065",
+      "family": "S2",
+      "sha": "29896b8046b0663ee97cb5d6d601917c2bb603e25f20064367ea87e5ae4bbf32",
+      "order": "c260d238794127eaba81b29a9551ea5617f34f55e7e576dcd08dea478fe64afb"
+    },
+    "W09_066": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_066.txt",
+      "group": "W09_066",
+      "family": "S2",
+      "sha": "400cc012910580578e2daa7aa985104eb1e558be8c36b1067f208e804d60e418",
+      "order": "be4b7bb137add1e2b5d5a8a7eeb3267515134e199de79d9ce2b97741594e3f70"
+    },
+    "W09_067": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_067.txt",
+      "group": "W09_067",
+      "family": "S2",
+      "sha": "48e791f1829e15892fcb31da27838c1f83c95175b1938edc935bdbb4d2830bd3",
+      "order": "736b50b3c694c927897cf8fa875bf9105be0d4e4b0758b18b6b400732b63d4bf"
+    },
+    "W09_068": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_068.txt",
+      "group": "W09_068",
+      "family": "S2",
+      "sha": "7b162228264371fa5165e16a4b430015568dbba0f3a8de699c47b14a5e8f4160",
+      "order": "6b984ef3083ca8a09744cb034229cb2d23df661826e08e6236dc64a3c3efba96"
+    },
+    "W09_069": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_069.txt",
+      "group": "W09_069",
+      "family": "S2",
+      "sha": "b77a639a58a4a059164a930e7656510b5b656500acb16c077bef5f15356e6edb",
+      "order": "00003eeeeba4eae46a65963f16ae0151ac334a2a57b914f64557dc1d9509e3f9"
+    },
+    "W09_070": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_070.txt",
+      "group": "W09_070",
+      "family": "S2",
+      "sha": "e7e77a3722cc312b75711ebdcafc6d0f4dafe3b5374e36d76d2486b8cd3d6a40",
+      "order": "39a9341c52dc890dcc072e4ac2448cda44e6306ac67ad829de87a7d3b65eb821"
+    },
+    "W09_071": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_071.txt",
+      "group": "W09_071",
+      "family": "S2",
+      "sha": "3b7bdd96ac6aa7aa29281be77b2f2d7638013a882d89403648daf713adbe17ff",
+      "order": "bc90e63919b257889437c4b31b2ba47c5e4f4c1ae3b86ff65fd109c1a013d68f"
+    },
+    "W09_072": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_072.txt",
+      "group": "W09_072",
+      "family": "S2",
+      "sha": "f9004600eaee7d639d438a328d804da7bfb6b4b99a0a36b9f3b757e00548c5a2",
+      "order": "4f55244272484249ad46b7983f2cab621643cd9512d612f60616e2143a7b50b1"
+    },
+    "W09_073": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_073.txt",
+      "group": "W09_073",
+      "family": "S2",
+      "sha": "ed51d3ee8cb5fc9db8b5cdd8193a62ff3b20fa1818e7d40411b420f5593ea56f",
+      "order": "184f0cecbc40b462b66e1351985b6857675844a2f2d8ef98bf2bf89632c7f5b1"
+    },
+    "W09_074": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_074.txt",
+      "group": "W09_074",
+      "family": "S2",
+      "sha": "548c4a1bf308ce6f881224cafca39f417addc96bcdca9867188e340c58f91169",
+      "order": "ac257c9218869f3571d96f25a2c4e37dfadd904f0d9fcd8a2a98d681d129af5f"
+    },
+    "W09_075": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_075.txt",
+      "group": "W09_075",
+      "family": "S2",
+      "sha": "10860096ee44a9b143baff63d94a355f319f60e42ec29d4510c430bcc4a1b12e",
+      "order": "61107a5a9e9d392cf8fb0d20c2d4bb60dde65c5e6a9ec2df9f44ce0713d2c813"
+    },
+    "W09_076": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_076.txt",
+      "group": "W09_076",
+      "family": "S2",
+      "sha": "bef82b0b525f2d9b82aa699492ddfd575b529d92ba9fbec7113d961f0a047a6e",
+      "order": "f798f708cfdef0d9e3b70b0b779de8ffcb1c7cd6850a3343440705d74a11ced9"
+    },
+    "W09_077": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_077.txt",
+      "group": "W09_077",
+      "family": "S2",
+      "sha": "8abe1d53b32abfefeeb8244b58dd3a6219810e55bf4bbc05d8bcdda93553a0b8",
+      "order": "f445fd1f5033dc80e5fa60793875aa555b8ec046b088dba36b49cd92d89e7568"
+    },
+    "W09_078": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_078.txt",
+      "group": "W09_078",
+      "family": "S2",
+      "sha": "87592134bb92d638a4d27257a3f0e7186f055d354a2b2f80c483c644137728f4",
+      "order": "dd7250bfac9ba75d556fdd6bea3ad18bc4a5ff484d9af4b2ffc0e21699f2dc68"
+    },
+    "W09_079": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_079.txt",
+      "group": "W09_079",
+      "family": "S2",
+      "sha": "92f3006783cb4ef34bbb622b00d3f3e3ce168cf0d5a624ed8705aa0343167e6a",
+      "order": "d94282c6ae106abeab15bc7177da3170cb5a259f1ed1e5b83e5e7e6735a0534b"
+    },
+    "W09_080": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_080.txt",
+      "group": "W09_080",
+      "family": "S2",
+      "sha": "cc3a9991fd358f06d691c79263e860ce398fa02bc881b27b66400844aea43595",
+      "order": "a1a4d64b1ded1dc161c55644bad0a06dc48010a71d5c985898eaeb750c415447"
+    },
+    "W09_081": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_081.txt",
+      "group": "W09_081",
+      "family": "S2",
+      "sha": "cf671aac99e3e7da050418515bbb28a0a24635dc5f596a450ec995fc51e59b7f",
+      "order": "261842fcc1fa2c228a58775f86e392f6b667c5448ef744d51bf9a19e4dfe378c"
+    },
+    "W09_082": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_082.txt",
+      "group": "W09_082",
+      "family": "S2",
+      "sha": "cdc0d5b81ed08cdeb366bf6bc7159c5b0db8be7c5f6284940bd9d46a43e1ca7d",
+      "order": "3e81b5ac46de8540fcd7441f330af99f8940e1b6fa805ef72d2832837ca166e7"
+    },
+    "W09_083": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_083.txt",
+      "group": "W09_083",
+      "family": "S2",
+      "sha": "7ca616d2f932605cc2f8c61e29aa0908b9a066ed516c584faf5d04d166318207",
+      "order": "bc10246aa947f4df2de56a5257c60c9e732dadbb96cd14e1cac5a9eec6cb6c14"
+    },
+    "W09_084": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_084.txt",
+      "group": "W09_084",
+      "family": "S2",
+      "sha": "e67205ea0b8023f80793266d17719c942702eb6f2d0d3330bc36b5c5d6ddd18f",
+      "order": "350394435bcc8bfc69ebc4c25b3e2fa3658571735ca0211acfcb7138af58b72b"
+    },
+    "W09_085": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_085.txt",
+      "group": "W09_085",
+      "family": "S2",
+      "sha": "0d9617520db3c55a14d8978f8d665806020231aa6cb2b0e0ac74ad43e8d582ea",
+      "order": "fe614df160771c6268b5782cbf993d864a799db7a0444d833d0c87e34bcc490f"
+    },
+    "W09_086": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_086.txt",
+      "group": "W09_086",
+      "family": "S2",
+      "sha": "3306f3bcfa3e78843ad92c75cc8623c0dfbf3e203987133dc7a7b615c90bb234",
+      "order": "9bab1dbdc2a709dce2af13c987d5be1a0dcd13d8b3d560f15c2902c4d0c9b731"
+    },
+    "W09_087": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_087.txt",
+      "group": "W09_087",
+      "family": "S2",
+      "sha": "91f61ca0813346cb9ef945270082909bb2ce39cae9d4e9efb568292d72c62313",
+      "order": "29dd8e862d0d8217add76945e40a61cdea660e97d12ccbeb7922efa76622df47"
+    },
+    "W09_088": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_088.txt",
+      "group": "W09_088",
+      "family": "S2",
+      "sha": "734afa13fdb573936cd5fca00536db9fc5d317aff3081546529fcc8087cc1186",
+      "order": "6b8a682718f0b5df620368ee92ec6fbe6859c68ecbb22e400db54d7f4c3840b0"
+    },
+    "W09_089": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_089.txt",
+      "group": "W09_089",
+      "family": "S2",
+      "sha": "b0f6bcd3ce4e84c82aa2e042ac84213362c5249cc5c9150bed9657a09c2b6f70",
+      "order": "78b9caecfd236f20057c045cfc4d2e413002da2b6d9cbbed65b00974626f0986"
+    },
+    "W09_090": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_090.txt",
+      "group": "W09_090",
+      "family": "S2",
+      "sha": "21d42802ce0b81688ac40ab7b9746fc0bcd36e2946e4617510386994530b0001",
+      "order": "fe5eed6a2f53f89129293d956d91145eed91afd3c802355d55780f2f693e10ff"
+    },
+    "W09_091": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_091.txt",
+      "group": "W09_091",
+      "family": "S2",
+      "sha": "5b0cb9c465bbb31b426069d0594b0f9f3bdebedb1a6c63b84939b67650ffdc2d",
+      "order": "d9fed12c869a6cfaa0da7b22d69ee722f034e1c23e044aed7468c306770c37dc"
+    },
+    "W09_092": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_092.txt",
+      "group": "W09_092",
+      "family": "S2",
+      "sha": "85e1552b68864f9329b2d9a8449249a6dda4b3cee88c741080c8a97596cbcca9",
+      "order": "aa5f3d18ee855c338bab2579663ada1ecafabeac88439a239929793a14faac0e"
+    },
+    "W09_093": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_093.txt",
+      "group": "W09_093",
+      "family": "S2",
+      "sha": "d1826e76735ca0059a0febb78ff7f86acb0a852bc855ba9745ec09e40c3bfed9",
+      "order": "d8b3b2d54cc642a192c6c4c6ba08987cfbab978d16cd3e0e0e3c0ae0cb424c70"
+    },
+    "W09_094": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_094.txt",
+      "group": "W09_094",
+      "family": "S2",
+      "sha": "dd9aa3782efa110e1b642ae3868c88ab3ac2aa176077dffe92e70df94a3a7c9e",
+      "order": "ced7d412f9c2aa6f7e2ed66386a74ab8671a16f234d6d958b089434b165ac4b7"
+    },
+    "W09_095": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_095.txt",
+      "group": "W09_095",
+      "family": "S2",
+      "sha": "d824afd1e84ee17f2726c63f145e2545d1b3453e0a4942482485c49a7146dae6",
+      "order": "ad88cdee74bc935ac13c86d9fb9a5b3de38ce2b425bd9116c177e9f833cb4156"
+    },
+    "W09_096": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_096.txt",
+      "group": "W09_096",
+      "family": "S2",
+      "sha": "091dbcd656adb15d5fbaa8f8be70cc6404cb4d6d77376e6507c57043f159c9d1",
+      "order": "1dab18810d14297e71bb642d261592941c8ce9e24b98a2d83921cb0afaeea0a1"
+    },
+    "W09_097": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_097.txt",
+      "group": "W09_097",
+      "family": "S2",
+      "sha": "7060bba768b4acfda3737c9ce34282f394fc3a690f0e4d00bfa558ff613bdd4f",
+      "order": "40ce707cbf534995f1eff2e110cab8d3ed8fa442d89bdb2998906d92b78463de"
+    },
+    "W09_098": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_098.txt",
+      "group": "W09_098",
+      "family": "S2",
+      "sha": "c6dc0e07f467ab9a1ffbf23d99464984f78275732476dade0ddf0cdb9f23aecd",
+      "order": "4d4e065e8cb901891a10d11d9a5f7c9e37b80cecb4352a96c6c2c5691778bf18"
+    },
+    "W09_099": {
+      "n": 20,
+      "m": 10,
+      "file": "instances/W09_099.txt",
+      "group": "W09_099",
+      "family": "S2",
+      "sha": "6a28f78a2a4ef25531c569a4dff4331632545c553003043eeb7c6dcabc2a7bb7",
+      "order": "f4e45cc4ba628454daf0a15b57f78a1184c829a5e5b56d0c894a3b490ae463ed"
+    },
+    "W12_000": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_000.txt",
+      "group": "W12_000",
+      "family": "S2",
+      "sha": "78b7aa6434494f3d92250dd84ebf0a2e298e8f98461f2bbe1a59a797cd7b3807",
+      "order": "3cbd90aca023b80e1242f81eee97fdef0aaf6a3e6d6e1a93544bc3556847133c"
+    },
+    "W12_001": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_001.txt",
+      "group": "W12_001",
+      "family": "S2",
+      "sha": "29f6e47d6c85184b29d1d4dcc296aa16be650f0cd491a57e438e664cb35f5565",
+      "order": "818aa8c46eb1a917f6f813e29aac50c1d70d04df66f0546b3d27c86ef8b6e236"
+    },
+    "W12_002": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_002.txt",
+      "group": "W12_002",
+      "family": "S2",
+      "sha": "97540a5e3216486dd583abf39833e4f50d9067b4888ed9f1f621d5641bc69a55",
+      "order": "dc5f681495cfd8cbce8d0e264f7e226af6432ace2022333615b041de496db29b"
+    },
+    "W12_003": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_003.txt",
+      "group": "W12_003",
+      "family": "S2",
+      "sha": "2903c25e80f54c75d2b86e91b650dd884c40e2d12b4fc96ae1cd75775a378361",
+      "order": "8c9981e854a0f073737ad20ae2573d24f88f227bb4c9a373515fd511d96133ea"
+    },
+    "W12_004": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_004.txt",
+      "group": "W12_004",
+      "family": "S2",
+      "sha": "acac12d243f38fb87449dd75d15a881d469149f5a7cce58260ba7f607948e236",
+      "order": "a5c9f3c67c322404de7777d59d2b47048debeb3795a80096412fdc8ef086650d"
+    },
+    "W12_005": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_005.txt",
+      "group": "W12_005",
+      "family": "S2",
+      "sha": "57c86670140bdded778904ed3c08915dcfc4314be8ed6a3208cda0f9d846b48e",
+      "order": "258eba90f808fef135cef92fbeb8209d065081568b7dd4929c24a8867617e26d"
+    },
+    "W12_006": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_006.txt",
+      "group": "W12_006",
+      "family": "S2",
+      "sha": "456f64f54a0228e1b2771e33110ce459a4138017f041c234a3de313146be030b",
+      "order": "61cbb441531dc1a0e395837000fe69832e0ff9860851c15ad01eab3d41abc22e"
+    },
+    "W12_007": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_007.txt",
+      "group": "W12_007",
+      "family": "S2",
+      "sha": "7e441f2f64972092de101d66eba6f532d38c67b3cf36b6538aac82020215363f",
+      "order": "4ecb8847db9fd1063b800fa9826381578b969c34bbaa3e8dd35c720b3860490d"
+    },
+    "W12_008": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_008.txt",
+      "group": "W12_008",
+      "family": "S2",
+      "sha": "3eae0f6dc10dd5bc51b7a2cdf3557c3105bb910b2b5a1e9dcc51e73e5bbc79ac",
+      "order": "d814f3ba457549c8f7909090ca3b41e8ae01215fb46b14d9bf90e830a23f8966"
+    },
+    "W12_009": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_009.txt",
+      "group": "W12_009",
+      "family": "S2",
+      "sha": "ca4bcf2b1bfa07851562a6d084cedd4fe9898dfda89aa0448547b3c81e766ed9",
+      "order": "390140e9f7ace30f8f91c22d60666682c3d119876257e27d4616a9ff9ba1d8dd"
+    },
+    "W12_010": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_010.txt",
+      "group": "W12_010",
+      "family": "S2",
+      "sha": "a8979fd7e8b4fec9b3ca0599792d49a5c9c4348caaaa332dd3843e7d6f4f046a",
+      "order": "ea276800803eab64f5f88423d445e76d9596a7cc4a333512cf8387796a4a149c"
+    },
+    "W12_011": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_011.txt",
+      "group": "W12_011",
+      "family": "S2",
+      "sha": "52524929cb77d54caaa1d073a70738aa622059b15d5257fe2efe2809a4ecd09b",
+      "order": "f5b76bd70ff629e3bd2d5fbd8999ab75784211470a4ec327a523414664ba4575"
+    },
+    "W12_012": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_012.txt",
+      "group": "W12_012",
+      "family": "S2",
+      "sha": "c5731e1369c9ab39b24693c79ce36838873ab08483138b4cb9446962c3a72210",
+      "order": "2c87059d2d98792e493abdb5a697b522d53a18c4901a3ecd1f66587cde42075e"
+    },
+    "W12_013": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_013.txt",
+      "group": "W12_013",
+      "family": "S2",
+      "sha": "ae6c35eb3a6786d42fe536a9562688aed6e30e5bf47b0407522ae334d6ceacfc",
+      "order": "e94c387be25fd70faafcf14176f16796a55b6d87e860eff2e72d424ad067c914"
+    },
+    "W12_014": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_014.txt",
+      "group": "W12_014",
+      "family": "S2",
+      "sha": "cdf633b041b5df7fc497565ca48490f6553647a82872bdab065df1dcb3ec3741",
+      "order": "0753572295facf85c4ddfe998810f5bbad56c0162b55b5c397d006bf56c9ddda"
+    },
+    "W12_015": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_015.txt",
+      "group": "W12_015",
+      "family": "S2",
+      "sha": "5205e8cfe29a4fd8f060d629cf1f7b406728b900e3602b6db4f7867e6e182a86",
+      "order": "63dec010bb4328fee13f1aabd738491b3409d9d8b927ed4f01d80d7af1073354"
+    },
+    "W12_016": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_016.txt",
+      "group": "W12_016",
+      "family": "S2",
+      "sha": "ca56cff8c11814c73ae278b1896dedf9f242270232bfa808aa3ab3e6e34d7934",
+      "order": "06500575d04d4a064ad99838e307bdbb4fc9414da751edc0a71c1b95171e599a"
+    },
+    "W12_017": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_017.txt",
+      "group": "W12_017",
+      "family": "S2",
+      "sha": "fb08905cb7b639149f6578df1770347ee0a5047d489f4fffa656ad12e145a451",
+      "order": "241f4198817a75220238afe46559cac14163ded0329873ee8e9fa93b0538422b"
+    },
+    "W12_018": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_018.txt",
+      "group": "W12_018",
+      "family": "S2",
+      "sha": "e236944fe92a865605021a7e626a1a0355e8d735112c03c9620da5b2dcba4011",
+      "order": "9fc289affe43ea8f430095fccd123ef59ce396e810b0e4a91140a4fee85a92d7"
+    },
+    "W12_019": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_019.txt",
+      "group": "W12_019",
+      "family": "S2",
+      "sha": "a0d7e1c1d932a668d0ab76662def3789eec9ee4ccd1531efc4c1761d7af8eefe",
+      "order": "042dc690b404275cadcdabfd58f177f447fdfe1c63a5aa13dfb36733f30ca695"
+    },
+    "W12_020": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_020.txt",
+      "group": "W12_020",
+      "family": "S2",
+      "sha": "c93d9277a474138b57dc3497788ab50b430036fc5271c6e7dc0e019b9a6a2ff0",
+      "order": "a13a038ae71db6093c01c20baab991003ded0d8b3697b6101658a06b97c3f180"
+    },
+    "W12_021": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_021.txt",
+      "group": "W12_021",
+      "family": "S2",
+      "sha": "0f86af0c8f9474832dd0060149f78fb19ec36a0d4968298e915387e4b13266b9",
+      "order": "de96de5c5350e9e9f9eeea54a341a6279d643c471bd9354e73fc399e5de8efa6"
+    },
+    "W12_022": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_022.txt",
+      "group": "W12_022",
+      "family": "S2",
+      "sha": "b13d48a16069bad7f20e99ad8ebc4f40dee472861303b3db184429095fcdee0a",
+      "order": "2894c68be6b360db02642ebf3208518a788befa6c0b6bb2d2c1826e69f805930"
+    },
+    "W12_023": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_023.txt",
+      "group": "W12_023",
+      "family": "S2",
+      "sha": "745c5b449a04c0d03a3270f112451ce5ca328ed997f35254448149859f3444cb",
+      "order": "6c2b9ee037e9e7b92f89946660b64671dff01bfb46957d21d5f623efb3b96d77"
+    },
+    "W12_024": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_024.txt",
+      "group": "W12_024",
+      "family": "S2",
+      "sha": "107d2e8e4418ec86ecb062d209ef0026dd38d1a70947b1fbfd6421f39b782dfd",
+      "order": "fef14aedf8d801a81b0cd4234d8e92ce2879d12574860678d82baba1a2c979b5"
+    },
+    "W12_025": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_025.txt",
+      "group": "W12_025",
+      "family": "S2",
+      "sha": "e3daa218f936486122652cae4ed0648af3a3320f5e666286850688ee435e4e2a",
+      "order": "77eb4ef8dfd4c519c744ab3234f58ac7227d5d659953778cacd98cd2533f802c"
+    },
+    "W12_026": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_026.txt",
+      "group": "W12_026",
+      "family": "S2",
+      "sha": "0b5d005f6cc54ef7275127d0adf2647f1d23ba85affd805104b213d096bb639f",
+      "order": "b4833ffa0064ee8e4d9f987aac04aed05a1fc373f94d94c9fbf8a5235c687c9b"
+    },
+    "W12_027": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_027.txt",
+      "group": "W12_027",
+      "family": "S2",
+      "sha": "4402f9a7d35faaba02ba2c0c845bc2aba88e0fdf5fdbee5802963ba90ca1cc4d",
+      "order": "99b1d37b3dd183dc046f5724db99a8100c7707849f2b923d66f362757a63e933"
+    },
+    "W12_028": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_028.txt",
+      "group": "W12_028",
+      "family": "S2",
+      "sha": "6257f34d4dffb9ed5ec110fa81acc4e5303c03749469f32dc5184a18f8965945",
+      "order": "bdcc2d9a47e443ad6483e069bd20155a2e4d6f5f941a64c699cf50abcbcaaaee"
+    },
+    "W12_029": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_029.txt",
+      "group": "W12_029",
+      "family": "S2",
+      "sha": "5e9be579131dba2588583c42354cb082aeef0103aecf5a4da782bab140aaf801",
+      "order": "b7d438dadf09570f415e78f83f18ca61d87fa49b6f6194bfe83243e2e4d06f06"
+    },
+    "W12_030": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_030.txt",
+      "group": "W12_030",
+      "family": "S2",
+      "sha": "c48b168d99100ce474c25cb29006db1cd58aca722b2600a502321aee402235e1",
+      "order": "caa87e0484f88a0e826376fd2f4405789e146dfadd17295a190d093a9596008a"
+    },
+    "W12_031": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_031.txt",
+      "group": "W12_031",
+      "family": "S2",
+      "sha": "b67388a0fc707727d44cd28c539d1f9e650ff40e35d16783f774fe580f3b5deb",
+      "order": "9825cb9636fd3cee22516d7376cf86a7f33984a0d651390d7e1eaa36e4387d89"
+    },
+    "W12_032": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_032.txt",
+      "group": "W12_032",
+      "family": "S2",
+      "sha": "9538e1f994b67e67f82b10713aebf6b14d9425695625228d4c0fbf09dbfdfad6",
+      "order": "ce3f64e971761cee0b7852c9add2fb15378012a95d8efd118e3be8bf125d1cd5"
+    },
+    "W12_033": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_033.txt",
+      "group": "W12_033",
+      "family": "S2",
+      "sha": "f426ca7e601377b8b454595ac65cd920c36a3d4c731930a4b01be2ccc04aad19",
+      "order": "39fd8ff019c6580513ec9a4e8e5be5095282486e66e298882930be0277fe55c5"
+    },
+    "W12_034": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_034.txt",
+      "group": "W12_034",
+      "family": "S2",
+      "sha": "9b92c11b22f14e3ed1097ac4ab2cb2af35afb428d929b5873221bde3fc75891f",
+      "order": "ff7c56dbeec5560821d58ecd6076558e9de2ac3e78839eb9a2a156d22800ec08"
+    },
+    "W12_035": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_035.txt",
+      "group": "W12_035",
+      "family": "S2",
+      "sha": "b85f86aa1eb385066dba4d1f1e768fa8d1e5c553c742da93d925437cc1f28479",
+      "order": "626368b5e13476aa21c1b9da1df8b10eff43813f2dd29a46f06d3444ee7a2027"
+    },
+    "W12_036": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_036.txt",
+      "group": "W12_036",
+      "family": "S2",
+      "sha": "f1cbfd55a01daffa4e82d6d5f8cb41b0f30e4d994fadccf6ed683b34c822281a",
+      "order": "e93aa8125298a0cd9691ed8274c575c0103a2d5fe13245be0e267a9bcf472403"
+    },
+    "W12_037": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_037.txt",
+      "group": "W12_037",
+      "family": "S2",
+      "sha": "18a5e89080a232493bc21182c8bf5da833cfe6d681572da55cdd1b768e9674ba",
+      "order": "06e49151df0057a9a63eb283f0606f42873f75ff8c7c607944baac28765bacac"
+    },
+    "W12_038": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_038.txt",
+      "group": "W12_038",
+      "family": "S2",
+      "sha": "228095979e7c2c5a7da471becd8ef7de06b886882d32e63f31bf7db5df21043c",
+      "order": "ba6a3e31f09467cfce934df25126231e843bcd514d09ad3ae39a095cf74bab22"
+    },
+    "W12_039": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_039.txt",
+      "group": "W12_039",
+      "family": "S2",
+      "sha": "b8b8bfd76dc4184bebe34247acbbba5078c160818ff2dc85af9e0fbf794f65c3",
+      "order": "bba0d7f465b403435965ebf412f40aea422170fa9a9a9978f0bd7982ad1456b1"
+    },
+    "W12_040": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_040.txt",
+      "group": "W12_040",
+      "family": "S2",
+      "sha": "59ee0b620dabcfcdc09b26e4d37b3acba5f8a4677b7919ad5200aef0acf0c514",
+      "order": "a63041033284f43ec736903a7d1259ea63f25750c73ef3e3127caae20b57b522"
+    },
+    "W12_041": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_041.txt",
+      "group": "W12_041",
+      "family": "S2",
+      "sha": "bcec55e11498aaa40789a9e00a369c03f4b4a9260055686e224a7b620dda3a8a",
+      "order": "1786a3b0a072a9381e6663ec45964607dd46e7022612bab8a92324021fd7936e"
+    },
+    "W12_042": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_042.txt",
+      "group": "W12_042",
+      "family": "S2",
+      "sha": "cbe35b776be007e3027d85b396b5c98e13e067817591c23345ad2aca07989012",
+      "order": "2822614e55639a791e5841e67f8d7a47985f33692a8db457f26d287d46f58d20"
+    },
+    "W12_043": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_043.txt",
+      "group": "W12_043",
+      "family": "S2",
+      "sha": "d401bedfc133e2a369fa11cc0c5f152aef10dc397cd76d319d274cf74546edef",
+      "order": "d80f79dbe9b879df40fd584cc3f901d15429fcd7312cedd8493e7a8f398aa117"
+    },
+    "W12_044": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_044.txt",
+      "group": "W12_044",
+      "family": "S2",
+      "sha": "cc52b399754e8a55e3986e9b81a86b6798db3c425106608f099ec6fc1d18f33e",
+      "order": "a32068a458a34d37f29c6f335a6b9472c44e36f9de81effd416448cb10c1e75f"
+    },
+    "W12_045": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_045.txt",
+      "group": "W12_045",
+      "family": "S2",
+      "sha": "4214a5f17fd92f52310eef4ba745520cf9617441b3cb383f4b6fc6c7ef560bb2",
+      "order": "9c2da7b483c19523020a8c87a54f1e7722981682279bc910d8941fe66f25adc3"
+    },
+    "W12_046": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_046.txt",
+      "group": "W12_046",
+      "family": "S2",
+      "sha": "4cb135bde4839c2f378d88b306f5c21fb7a253257af883623a6cdd072467d1e3",
+      "order": "d188c7a9acb9e383aa009dd06dbe412655ef2da38622c082dcbab6a5cf353801"
+    },
+    "W12_047": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_047.txt",
+      "group": "W12_047",
+      "family": "S2",
+      "sha": "e0da649a226038063d3687352f16c707ea544a5a86fa05b586339490e8ba4584",
+      "order": "a595d744302d8de361985ecce5fbbaedb227e067e4e119f6bf576bc6dffa34ae"
+    },
+    "W12_048": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_048.txt",
+      "group": "W12_048",
+      "family": "S2",
+      "sha": "7056ddfa24fbb30c605db48e68a99f7cf9f4cffc3b051885f1fb3f5d6bf865d4",
+      "order": "f13988c99924db33d355e7e425e050e5db3ec810e7c3f8d6b40e67ae76aff143"
+    },
+    "W12_049": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_049.txt",
+      "group": "W12_049",
+      "family": "S2",
+      "sha": "e3eaa94e0d914e549fbd8f5582bf6d1bbd9e17f226b30600a1e6ea88628b8af8",
+      "order": "8932292e850139142b84dbd17a64eab7e820720e2b631d6fbe3867fab1bcc43e"
+    },
+    "W12_050": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_050.txt",
+      "group": "W12_050",
+      "family": "S2",
+      "sha": "09869be7ea4e216d46a8ca90a6b3001972ffcd12bac3d39f3e1fa11516daee77",
+      "order": "6bd7fc109e30dda2bdf4e7a0c9b185b451cd322404fd66c3139d71be232420a5"
+    },
+    "W12_051": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_051.txt",
+      "group": "W12_051",
+      "family": "S2",
+      "sha": "9780a50075e0d5be3cc8dcdac8b7707cda330d6e4b4edfb32ef1a88b9883ae42",
+      "order": "7f3ca5bf7922538cb7ad913be1455c13dd6eee6eb28edb4b20867a5f4a2216c9"
+    },
+    "W12_052": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_052.txt",
+      "group": "W12_052",
+      "family": "S2",
+      "sha": "f7088b013e4a7e3500400c4fe2a81d35d409333f4b1681029151675e25d7ef5f",
+      "order": "1162940b0fbed97f9ba7ac3bcc44762bc0a61dd5a4031367ae0e00b448c92f03"
+    },
+    "W12_053": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_053.txt",
+      "group": "W12_053",
+      "family": "S2",
+      "sha": "5d058bf1478898b1808132f25156cdb7a9eee8a6dc9dad32bae83d4e2934e381",
+      "order": "1453501f5514ebc7c588f1fc490418aaf9725c6c9a3b08e1086e12c08a5082f5"
+    },
+    "W12_054": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_054.txt",
+      "group": "W12_054",
+      "family": "S2",
+      "sha": "573f2c4dbd0f44b7a60cea78cba304094a0082ca0be106c458266029237cf8e8",
+      "order": "10759a6cb2d36630ee62390a0294921eb57627264d2a888a7beeec2c8ae2cb03"
+    },
+    "W12_055": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_055.txt",
+      "group": "W12_055",
+      "family": "S2",
+      "sha": "c95e322312ef88f58614bf0f3c0f4b2b66ce11e0b359efd09f6b7e6be3bedbb1",
+      "order": "0ef1b4310f55595fb8a1c06e4ef5c6a739644b119a3b0d4a7c7030c623600fd6"
+    },
+    "W12_056": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_056.txt",
+      "group": "W12_056",
+      "family": "S2",
+      "sha": "81bbd508735136f0af6629ec907eb73b1f34b602f558e4cc689c3d8166bd4cfa",
+      "order": "3c7c76a4692ed1c8e947f03bc66459fde36ac475d6eee39fd9c2ba6d16a9298b"
+    },
+    "W12_057": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_057.txt",
+      "group": "W12_057",
+      "family": "S2",
+      "sha": "3834c07b64901d28763421741cd4a8e856b8f04239db05dfabb8aa913794c2f8",
+      "order": "99fe96af4492cde4eb6b61b6db6bf6ee11aa11cd2dfea5b8726fc36abd49a344"
+    },
+    "W12_058": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_058.txt",
+      "group": "W12_058",
+      "family": "S2",
+      "sha": "e3d1bf416329501f11b00d0d2b0d6aebd238081d669656b9fa96beda4dbe8a79",
+      "order": "1d459ede24e3a0bece69392ba48ae430fd45589f3b359f46f434f74ddfaf5202"
+    },
+    "W12_059": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_059.txt",
+      "group": "W12_059",
+      "family": "S2",
+      "sha": "e75dbf5e9bf111b1782547d01b54543a0bd2276e38a08f358e4b3450a73bb3a3",
+      "order": "4ea792269a20f390b15efcb3b9ec68de8e2f3e9feab2ec0f0cdeaebfb7e716ef"
+    },
+    "W12_060": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_060.txt",
+      "group": "W12_060",
+      "family": "S2",
+      "sha": "0d5b40f15960c6244a2a004dd413280754b8cd4e5ebee3e70004e0207a8077e7",
+      "order": "5797a546da931aa2ef559412cf48c1ac3402fab5cb62ca1b294f401f0ec0a438"
+    },
+    "W12_061": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_061.txt",
+      "group": "W12_061",
+      "family": "S2",
+      "sha": "6374b0f5375b57401aec4d4c8914b0b83b30e7dd7d080503efdee080fa572aa1",
+      "order": "83d98bfc9f06c5dbc46cc3bb35b18d15f1740fbad488613aae53a294468e0b02"
+    },
+    "W12_062": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_062.txt",
+      "group": "W12_062",
+      "family": "S2",
+      "sha": "de3d48a9d01ba6f6b1aedc3abd22132b6b1f2645e6e3d4a976510aaa3256a69a",
+      "order": "3a08142c21b99702354c7425ed8961ab008bf9525d986dce00e42932a3a081d0"
+    },
+    "W12_063": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_063.txt",
+      "group": "W12_063",
+      "family": "S2",
+      "sha": "b9a0a90d1a6aaa2fda95f69383ab61bd319f737da64bda93c0862ae8c784c8d0",
+      "order": "2bec5f45a52e9f91a66160af58cb9ab59eac7ff27eff4bd2c0da5ed7fd024961"
+    },
+    "W12_064": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_064.txt",
+      "group": "W12_064",
+      "family": "S2",
+      "sha": "e3a37b93af38f9b2889aed1f86b4f750e5078644db2b33222dd09449ff5af1c0",
+      "order": "95b577094b159e8f7db8dbcd7c4bd1f38dff1daa772386e19487de810e4935c8"
+    },
+    "W12_065": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_065.txt",
+      "group": "W12_065",
+      "family": "S2",
+      "sha": "d9e43920565778a089fc70af48d0b3e048ed9bc256baa8cc4107b31ce4c0e79d",
+      "order": "b3848c5c53d9d561a982acdabf28108127b2d0fb5c3345fa4e2448cb7917fefd"
+    },
+    "W12_066": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_066.txt",
+      "group": "W12_066",
+      "family": "S2",
+      "sha": "0bba33ffbbc756b6bb9b434169d9de7c9c1d992157669c95140bc0312ddcc6f0",
+      "order": "fbd1ef89a17730cee05d0f3206d14b755087e9646f482e539bbe041b682cfab3"
+    },
+    "W12_067": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_067.txt",
+      "group": "W12_067",
+      "family": "S2",
+      "sha": "a3c6f90ec59b42290a8bd590c0a643c4e63e0a46c0c1fc74e019b4972edcbc9c",
+      "order": "606a1bc3f44f98a7319b65b072cfa24b9afe9ed0cadfb89be6dfa1374add9c71"
+    },
+    "W12_068": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_068.txt",
+      "group": "W12_068",
+      "family": "S2",
+      "sha": "5c19499c9db3c716cb2304266f5cfae7f91d3809c4211a7b762b2eaafb28cf28",
+      "order": "506aa1ac147096435482917bf45cbbcd741227532be8225200768faf7a3e13c9"
+    },
+    "W12_069": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_069.txt",
+      "group": "W12_069",
+      "family": "S2",
+      "sha": "dd7e4728720522dde87b326afb19d02e1e4b45193b1708e8d2fad0b6e6be93db",
+      "order": "4de2bcf7082cbdb25659975430d6fa3ae84f425aa6aa554dbd39008b91a45429"
+    },
+    "W12_070": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_070.txt",
+      "group": "W12_070",
+      "family": "S2",
+      "sha": "b16d130680927da7025b776a6c36cac74bce74f6ac69631e392648800538a147",
+      "order": "f2dbd74edf28e8872257dc54a9c1058a0d95682ccb59ba4e3766a9a5d48ea237"
+    },
+    "W12_071": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_071.txt",
+      "group": "W12_071",
+      "family": "S2",
+      "sha": "7de7b37ac60e95aef0cadc3f0e3e167989b83ad85ec78a02aeba0d65d8caf5be",
+      "order": "ac35972eae67161d038c973f0065fea2b46d591bd95440b8e0f37e41837bb4be"
+    },
+    "W12_072": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_072.txt",
+      "group": "W12_072",
+      "family": "S2",
+      "sha": "034be544e0c647fea62848378585460aecb88993c8809b919a0f07a1676740fa",
+      "order": "9cc59814fcd59cde3bbc523e1f225c29760e0624a09db44899c13aa5a01f7fc8"
+    },
+    "W12_073": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_073.txt",
+      "group": "W12_073",
+      "family": "S2",
+      "sha": "d45acba56d13c5b07eb5a38c485299b95c7403d80f33e92afe1df0a6bd5f2200",
+      "order": "f11dea8a399e16dc4837ae165c6737b1b001d9770abefbd1cdf2c66e217af9ad"
+    },
+    "W12_074": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_074.txt",
+      "group": "W12_074",
+      "family": "S2",
+      "sha": "0c880cba2aba1b5cc158837ff54050254dc9dac0573d84ca5e6bdde77efdc47d",
+      "order": "8e0e50252f30f0de6e0cf66a1dbe4e1bb4990e860447daa4f0ba1ebe3bd907e9"
+    },
+    "W12_075": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_075.txt",
+      "group": "W12_075",
+      "family": "S2",
+      "sha": "59876090d2b07242bd9ae1e642ffd3531c2cb029a1857cee836ceb7a2a9c983a",
+      "order": "6cec6ceb59d5bc1b93065a2135b76125aad4ad799a8f6d4790b2048d0d930117"
+    },
+    "W12_076": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_076.txt",
+      "group": "W12_076",
+      "family": "S2",
+      "sha": "0ca5288392fbce30a9d621200827203d7aa185addae38eb93ea9ab931b57a912",
+      "order": "de435497cc2c4098326a515bc7d6dab3d9d176259d4118cebecf88cfdafb776e"
+    },
+    "W12_077": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_077.txt",
+      "group": "W12_077",
+      "family": "S2",
+      "sha": "aafb688c6849fee3b4a9e8a94cd65d44ab7df6cb8f27ce59ad5d2b848ff99f17",
+      "order": "0e84361b623ae53bb7fbf4df28b7a3a939e682787ce6fbf8874f0a1ca931bb51"
+    },
+    "W12_078": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_078.txt",
+      "group": "W12_078",
+      "family": "S2",
+      "sha": "6ef016727217ddbc40b7d708de55652618474076e4777de23ff52cbc3255d05a",
+      "order": "75321c1952b11de4ed897602e0cceb253ca69544ba574e55a65c4e533617ecaa"
+    },
+    "W12_079": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_079.txt",
+      "group": "W12_079",
+      "family": "S2",
+      "sha": "fd436782f4762fb66e416401f303cdb96a99536562e9192167df4de161ec3efc",
+      "order": "3f7d67abf6962eeced71e7e371ae78680d2624cfabbe5ad6e87ffda4fdd74b6b"
+    },
+    "W12_080": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_080.txt",
+      "group": "W12_080",
+      "family": "S2",
+      "sha": "a990d0fb60ccdce7b30a7c8af73a40f89486d9734ed37b454bcdb886d5c7921f",
+      "order": "7d939e352496a18172adfcdf4b673523579ef33ceab6001372be7e3f73ee56ca"
+    },
+    "W12_081": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_081.txt",
+      "group": "W12_081",
+      "family": "S2",
+      "sha": "836daa9f04220e0562ea0a065f65aff5ab381f77e95fcfde4de6ddedef8bfce1",
+      "order": "f2d21413d782091849f44e33d868089c5b5df57267d39f55182598666aaea901"
+    },
+    "W12_082": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_082.txt",
+      "group": "W12_082",
+      "family": "S2",
+      "sha": "8f6719a9cc99ba593c0e029e48b54c1d18f4490cf0e6c6ef9726334c4da720fe",
+      "order": "1b9cb2eaac87c89a3b127e69809018197714c76dd45e3796794d7fea997fda6f"
+    },
+    "W12_083": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_083.txt",
+      "group": "W12_083",
+      "family": "S2",
+      "sha": "2135585c88aff02aa4b0f14fbd873a77579b89b8e044cc71a6bdb21955bae39f",
+      "order": "5d05e92ce3dd75d50c6195209d79b6675c6ee5228477d7790542f67b723a1ca7"
+    },
+    "W12_084": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_084.txt",
+      "group": "W12_084",
+      "family": "S2",
+      "sha": "41e2a7839c6df06fb644448280d1fa511c4c812782cfdef6080c38a7bdeb42d4",
+      "order": "424d13c1c4c552304ff3ac3173884edb198dd5894fe4c90a36dba42b486b55be"
+    },
+    "W12_085": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_085.txt",
+      "group": "W12_085",
+      "family": "S2",
+      "sha": "4cdb2a5f974b36a8c00c9f6e5ff8f203ddd1f84c0376511e9963495ea65998a8",
+      "order": "f20b942d716a932ab2bfdb2d077f158e97e1b787934c5744fb446eafad307ace"
+    },
+    "W12_086": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_086.txt",
+      "group": "W12_086",
+      "family": "S2",
+      "sha": "2538eb3749c44c1dafeae07e8524c59badfb0556fae73bff33913b45f977560e",
+      "order": "1bf5700fbbebd717fb9e3bd63fd0305ec80db3a47843ee3791ec4aaee7e01033"
+    },
+    "W12_087": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_087.txt",
+      "group": "W12_087",
+      "family": "S2",
+      "sha": "94214918de0f182243ef961a011795481593209b8130a1c4d2402a43daed9439",
+      "order": "c0a44ee8a24fcbe8eb4c2450295c3939da9883a6ae3a99446543d0b9cf46d161"
+    },
+    "W12_088": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_088.txt",
+      "group": "W12_088",
+      "family": "S2",
+      "sha": "a7ba93bcefbf8b5802961a27ceea2442196041b21eae4287a3fee3a9eab7c363",
+      "order": "dd1239411165f95677df3262f32a3566444cd7d63b7141e01e3890f223ea7e1b"
+    },
+    "W12_089": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_089.txt",
+      "group": "W12_089",
+      "family": "S2",
+      "sha": "16ebe1453093db4e93efc9b129db8730adfbe92ba2e39aa41dd5182484b71cc2",
+      "order": "b0f59a0eff90282c70251f1df9d1a142f1682c0921a79276cc85e1265a403cd1"
+    },
+    "W12_090": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_090.txt",
+      "group": "W12_090",
+      "family": "S2",
+      "sha": "243bd837d43bfb39949e91ed48dcb93b7c82d3d451fe579e31b7c5def1de426a",
+      "order": "498aa892d3716aee87cbfe9b8b5bc0a3194d11ac77c8a2e158d7b557422f787e"
+    },
+    "W12_091": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_091.txt",
+      "group": "W12_091",
+      "family": "S2",
+      "sha": "19f7dad6eae879f05b99a7452df97231d507e9f79c2962bf77776d47d0cf8843",
+      "order": "e6dd55aa0b050d7880e6bd58cd02184284fc7f7114c4558ff1dd1054e68a450a"
+    },
+    "W12_092": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_092.txt",
+      "group": "W12_092",
+      "family": "S2",
+      "sha": "1f630d1e5eb3257ae6cbb9eb5a0507b0e0f07108584e61d3c35c88116fa4fb5d",
+      "order": "4ee9a5d9b3d391aa7125dd8e914b36529133649b8f10477a36c1e055fe31594c"
+    },
+    "W12_093": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_093.txt",
+      "group": "W12_093",
+      "family": "S2",
+      "sha": "35ef3e04a83672622dfd71edde3f85279fde2b1e4557f9f421cdc60c30baceb0",
+      "order": "08409caf89f8edcda2d2ab85a0b0054adf073eceaf508d61360813bdfa23ab6f"
+    },
+    "W12_094": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_094.txt",
+      "group": "W12_094",
+      "family": "S2",
+      "sha": "8f851acd1ff808f09ee8b325a94c45a43ab207c70274aee22ab0a2e43728d96b",
+      "order": "6f8a33834137a9f6d942d6f1d84a9d5e2ae30438ad5b4b14e6d76994bb3808f6"
+    },
+    "W12_095": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_095.txt",
+      "group": "W12_095",
+      "family": "S2",
+      "sha": "15e3fc27f66e6248d94055089ad4107e7bf7ac46067e813ecfa14c843c2602d9",
+      "order": "7a07f8d2d0355c3efa5962b8b905553b4da007d7ffa335282bea3801d9d99074"
+    },
+    "W12_096": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_096.txt",
+      "group": "W12_096",
+      "family": "S2",
+      "sha": "8c68eae0f3bb7b2ded06081c132dfb46c5e7a0d14505fa05b6b92256a4eff59b",
+      "order": "98b3fee357e9bf6e2792d77ce0d514b1eb49810cb2c68f218324168df433f187"
+    },
+    "W12_097": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_097.txt",
+      "group": "W12_097",
+      "family": "S2",
+      "sha": "8036cb965c61f6b94179a6457191182e8771c2c482c0a6576547afc6d97e5ee0",
+      "order": "d541054011d819121b8014f83f5c5fc613e4ff963fc4558a69cab10b799d5e51"
+    },
+    "W12_098": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_098.txt",
+      "group": "W12_098",
+      "family": "S2",
+      "sha": "7bacd9225b797837fef4fa8177b8e858d1e9b6399f40d3c2ea3bad8332777259",
+      "order": "8e097128058d2422f13819d40d3fb5bc05e21ab3aac8529c0e2f61f543738327"
+    },
+    "W12_099": {
+      "n": 40,
+      "m": 10,
+      "file": "instances/W12_099.txt",
+      "group": "W12_099",
+      "family": "S2",
+      "sha": "cbc33b6dfe9cd334db27c20a1a200dae65760396dd319c47895bd7e1f5866cc3",
+      "order": "3a8ad8109a74aae7bcb53d68c18e486be2091e805a1144d0bfcf588ffc939e86"
+    }
+  }
+}

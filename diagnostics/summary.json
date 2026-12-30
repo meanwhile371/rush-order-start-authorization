@@ -1,0 +1,214 @@
+{
+  "exact": {
+    "by_route": {
+      "OPTIMAL": 3985,
+      "SANDWICH": 573,
+      "one_timer": 1382,
+      "reuse": 2412
+    },
+    "empty_window_states": 394,
+    "empty_window_zero_direct": 67,
+    "positive_direct_fixed_prefix_records": {
+      "BSTR": 4,
+      "STBY": 5
+    },
+    "regime_records": 8352,
+    "states": 1392
+  },
+  "moves": {
+    "cyclic": 270165,
+    "endpoints": 1087120,
+    "legal": 402309,
+    "lost": 12272,
+    "positions": 672474,
+    "promoted": 234,
+    "removed": 30076,
+    "rows_by_suite": {
+      "mapped": 1392,
+      "stress": 576,
+      "tiny": 99
+    }
+  },
+  "timed": {
+    "R_40_S1_10ms": {
+      "model_only": 591,
+      "no_model": 9,
+      "solver_invoked": 0
+    },
+    "actual_runs": 38592,
+    "cells": [
+      {
+        "A_rounds": 108248,
+        "U_rounds": 80273,
+        "excluded": 5,
+        "family": "S1",
+        "full_pct": 1.18522843,
+        "matched": 526,
+        "ms": 10,
+        "ratio": 1.34849825,
+        "size": 20,
+        "without_fallback_pct": 2.03566122
+      },
+      {
+        "A_rounds": 1285438,
+        "U_rounds": 878592,
+        "excluded": 0,
+        "family": "S1",
+        "full_pct": 2.63657657,
+        "matched": 532,
+        "ms": 50,
+        "ratio": 1.46306591,
+        "size": 20,
+        "without_fallback_pct": 2.63657657
+      },
+      {
+        "A_rounds": 5888873,
+        "U_rounds": 4037779,
+        "excluded": 0,
+        "family": "S1",
+        "full_pct": 2.86587696,
+        "matched": 532,
+        "ms": 200,
+        "ratio": 1.45844361,
+        "size": 20,
+        "without_fallback_pct": 2.86587696
+      },
+      {
+        "A_rounds": 188127,
+        "U_rounds": 146081,
+        "excluded": 2,
+        "family": "S2",
+        "full_pct": 1.91656078,
+        "matched": 440,
+        "ms": 10,
+        "ratio": 1.28782662,
+        "size": 20,
+        "without_fallback_pct": 1.91657769
+      },
+      {
+        "A_rounds": 1621120,
+        "U_rounds": 1286414,
+        "excluded": 0,
+        "family": "S2",
+        "full_pct": 2.52066041,
+        "matched": 442,
+        "ms": 50,
+        "ratio": 1.26018529,
+        "size": 20,
+        "without_fallback_pct": 2.52066041
+      },
+      {
+        "A_rounds": 7147545,
+        "U_rounds": 5655459,
+        "excluded": 0,
+        "family": "S2",
+        "full_pct": 2.57238207,
+        "matched": 442,
+        "ms": 200,
+        "ratio": 1.26383111,
+        "size": 20,
+        "without_fallback_pct": 2.57238207
+      },
+      {
+        "A_rounds": 10374,
+        "U_rounds": 8380,
+        "excluded": 9,
+        "family": "S1",
+        "full_pct": 3.15699171,
+        "matched": 538,
+        "ms": 10,
+        "ratio": 1.23794749,
+        "size": 40,
+        "without_fallback_pct": 0.33445609
+      },
+      {
+        "A_rounds": 437114,
+        "U_rounds": 299609,
+        "excluded": 0,
+        "family": "S1",
+        "full_pct": 4.11402126,
+        "matched": 550,
+        "ms": 50,
+        "ratio": 1.45894816,
+        "size": 40,
+        "without_fallback_pct": 4.11402126
+      },
+      {
+        "A_rounds": 3355024,
+        "U_rounds": 2129886,
+        "excluded": 0,
+        "family": "S1",
+        "full_pct": 4.61272,
+        "matched": 550,
+        "ms": 200,
+        "ratio": 1.57521295,
+        "size": 40,
+        "without_fallback_pct": 4.61272
+      },
+      {
+        "A_rounds": 25007,
+        "U_rounds": 20172,
+        "excluded": 1,
+        "family": "S2",
+        "full_pct": -1.31334068,
+        "matched": 466,
+        "ms": 10,
+        "ratio": 1.23968868,
+        "size": 40,
+        "without_fallback_pct": -1.31628414
+      },
+      {
+        "A_rounds": 791603,
+        "U_rounds": 580743,
+        "excluded": 0,
+        "family": "S2",
+        "full_pct": 3.6317196,
+        "matched": 492,
+        "ms": 50,
+        "ratio": 1.3630866,
+        "size": 40,
+        "without_fallback_pct": 3.6317196
+      },
+      {
+        "A_rounds": 4706659,
+        "U_rounds": 3397532,
+        "excluded": 0,
+        "family": "S2",
+        "full_pct": 3.7811312,
+        "matched": 492,
+        "ms": 200,
+        "ratio": 1.38531705,
+        "size": 40,
+        "without_fallback_pct": 3.7811312
+      }
+    ],
+    "fallback_check_late": 5,
+    "fallback_check_late_by_arm": {
+      "N": 2,
+      "R": 2,
+      "U": 1
+    },
+    "initial_insertion": 38575,
+    "late_returns": 2275,
+    "late_returns_by_arm": {
+      "A": 128,
+      "E": 132,
+      "K": 127,
+      "N": 141,
+      "R": 1610,
+      "U": 137
+    },
+    "no_crossing_slabs": 1152,
+    "no_packet": 17,
+    "packets": 389813,
+    "ratio_50_200": [
+      1.26,
+      1.58
+    ],
+    "reused_rows": 4608,
+    "score_rows": 43200,
+    "slabs": 7200,
+    "strict_score_changes": 639,
+    "subsequent_improvements": 351238
+  }
+}
